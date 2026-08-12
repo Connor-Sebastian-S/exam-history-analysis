@@ -1,0 +1,2272 @@
+{
+  "document_metadata": {
+    "document_id": "SED_1904_LC",
+    "year": 1904,
+    "title": "Examination for Leaving Certificates",
+    "publisher": "Scotch Education Department",
+    "publication_date": "1904",
+    "price": "One Shilling",
+    "total_pages": 64,
+    "total_candidates": null,
+    "total_schools": null,
+    "total_papers_taken": null,
+    "state_aided": null
+  },
+  "subjects": [
+    {
+      "subject_name": "English",
+      "subject_code": "ENG",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "Lower Grade",
+          "level_rank": 1,
+          "date": "23rd June",
+          "time": "10 a.m. to 12.30 p.m.",
+          "duration_minutes": 150,
+          "instructions": "Every Candidate should answer nine questions (AND NOT MORE THAN NINE), namely, Questions 1, 2, 3, and 4, and one other question in Section I, two in Section II, and two in Section III. Before attempting to answer any question, candidates should read it carefully through. This caution is particularly important in the case of Question 3.",
+          "passage_for_dictation": {
+            "canonical": "Instead of being scattered in a town, the students of Oxford and Cambridge are united in colleges; their maintenance is provided at their own expense, or that of the founders; and the stated hours of the hall and chapel represent the discipline of a regular, and, as it were, a religious community. The eyes of the traveller are attracted by the size and beauty of the public edifices; and the principal colleges appear to be so many palaces, which a liberal nation has erected and endowed for the habitation of science. My own introduction to the University of Oxford forms a new era in my life, and at the distance of forty years I still remember my first emotions of surprise and satisfaction."
+          },
+          "sections": [
+            {
+              "section_identifier": "I",
+              "min_questions_to_attempt": 4,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Write out, and punctuate, the passage for dictation.",
+                  "question_type": "dictation",
+                  "tags": ["punctuation", "comprehension"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Write an essay, of about two pages, on one of the following subjects: (a.) The Newspaper: what are the chief kinds of reading that it contains, and for what is each valuable? (b.) The life of a rat on board chip.",
+                  "question_type": "essay",
+                  "tags": ["essay"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "The Newspaper: what are the chief kinds of reading that it contains, and for what is each valuable?" },
+                    { "subpart_id": "b", "text": "The life of a rat on board chip." }
+                  ]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Express, in your own language, as accurately as you can, the meaning of the following passage, and show how the illustration bears out the main argument: 'But we, frail wights! whose sight cannot sustain The Sun's bright beams when he on us doth shine, But that their points rebutted back again Are dulled, how can we see with feeble eye The glory of that Majesty Divine; In sight of whom both Sun and Moon are dark, Compared to his least resplendent spark! The means, therefore, which unto us is lent Him to behold, is on his works to look, Which he hath made in beauty excellent, And in the same, as in a brazen book, To read enregistered in every nook His goodness, which his beauty doth declare. For all that's good is beautiful and fair.'",
+                  "question_type": "essay",
+                  "tags": ["paraphrase", "poetry"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Parse the words italicised in the foregoing passage. Make a general analysis of the second stanza of the foregoing passage, from 'The means' to 'and fair.'",
+                  "question_type": "analysis",
+                  "tags": ["parsing", "syntax"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Write short notes on fire of the following words, showing how each of the five chosen words illustrates the history of the English language: - riches, songster, myself, ought, former grandfather, forlorn, apron, aside, naughty.",
+                  "question_type": "short_answer",
+                  "tags": ["etymology", "word_history"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Write ten short sentences, each containing one of the following words correctly used, so as to bring out its meaning: - embody, leeway, appliance, automatically, judicial, guerdon, satellite, insinuate, pertinent, wreak.",
+                  "question_type": "short_answer",
+                  "tags": ["vocabulary", "word_usage"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Point out the faults in the following, and re-write each sentence so as to remove all obscurity, absurdity, or inaccuracy: - (a.) I shall have great pleasure in accepting your kind invitation; we will be happy to visit you. (b.) I meant nothing less than to compel you to come. (c.) Mutton and rice-pudding constitute the leading features of our dinner. (d.) He seldom looked at the picture, which he frequently did, without shedding tears. (e.) Freted to the memory of John Phillips accidentally shot as a mark of affection by his brother.",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["grammar", "style", "correction"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Give an account, with quotation, of any famous description, in verse or prose, of one of the two following: - (i.) A horse. (ii.) The delights of country life.",
+                  "question_type": "essay",
+                  "tags": ["literature", "description"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "II",
+              "min_questions_to_attempt": 2,
+              "questions": [
+                {
+                  "question_number": "9",
+                  "question_text": "Give some account of the reign of one of the following kings stating his claim to the throne of England, and showing how the question of the succession affected the events of the reign: - William I, Henry IV, Richard III, James II, William III.",
+                  "question_type": "historical",
+                  "tags": ["history", "kings"]
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "Write short papers, of about a page each, on two of the following: - The Celtic Church; Roman Civilisation in Britain; Danish Settlements in England; The Loss of Normandy; The Causes of the Hundred Years' War; The Decay of the Feudal Baronage; The Growth of Popular Control over Taxation; The Part taken by Scotland in the Civil Wars (1642-48); The Causes of the American War of Independence; The Alliances of Great Britain in the Eighteenth Century; Catholic Disabilities; The Crimean War.",
+                  "question_type": "historical",
+                  "tags": ["history", "essay"]
+                },
+                {
+                  "question_number": "11",
+                  "question_text": "Give some account of the part played in history by one of the following statesmen: - Burleigh, Clarendon, Bolingbroke Walpole, Fox, Palmerston.",
+                  "question_type": "historical",
+                  "tags": ["history", "statesmen"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "III",
+              "min_questions_to_attempt": 2,
+              "questions": [
+                {
+                  "question_number": "12",
+                  "question_text": "Describe the natural advantages and disadvantages of Great Britain in the struggle for industrial and commercial supremacy.",
+                  "question_type": "geographical",
+                  "tags": ["geography", "economy"]
+                },
+                {
+                  "question_number": "13",
+                  "question_text": "Describe and discuss the various routes and methods whereby explorers have attempted to reach the North Pole.",
+                  "question_type": "geographical",
+                  "tags": ["geography", "exploration"]
+                },
+                {
+                  "question_number": "14",
+                  "question_text": "Draw a sketch map of Korea, and explain the importance of that country to Russia and to Japan.",
+                  "question_type": "geographical",
+                  "tags": ["geography", "cartography", "korea"]
+                },
+                {
+                  "question_number": "15",
+                  "question_text": "Say where ten of the following are situated, and mention anything for which each of the ten is remarkable: - Amiens, Auckland, Banbury, Bayonne, New Caledonia, Corinth, Dawson City, Esquimault, Fez, Fontainebleau, Gothland, Greytown, Hakodate, Interlaken, Jaffa, Juan Fernandez, Kalahari, Kiel, Kurrachee, Lhassa, Lowestoft, Missolonghi, Nankin, Naseby, Ottawa, Perckop, Peshawur, Pisa, Quetta, Reykjavik, Rotorua, Saghalien, Snaefell, Sokoto, Tananarivo, Tokay, Ulundi, Valparaiso, Yemen, Yucatan.",
+                  "question_type": "geographical",
+                  "tags": ["geography", "places"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "23rd June",
+          "time": "10 A.M. to 1 P.M.",
+          "duration_minutes": 180,
+          "instructions": "Every Candidate should answer nine questions (AND NOT MORE THAN NINE). Every Candidate must take Questions 1 and 2, and three other questions in Section I. Higher Grade Candidates should take, also, two questions from Section II., and two from Section III. Honours Candidates are not required to answer questions from Sections II. and III., but may do so. The full number of marks can be obtained from Section I. Before attempting to answer any question, candidates should read it carefully through. This edition is particularly important in the case of Question 2.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "I",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Write an essay, of about two pages, on one of the following subjects: (a.) Friendship. (b) 'All the living do, and all they be, Proceeds from what the dead have been, or done.' (c) 'Two voices hast thou; one is of the Sea, One of the Mountains, each a mighty voice.' In this address to Freedom, Wordsworth implies that free forms of Government flourish chiefly or solely among the mountains or on the sea coast. Illustrate and discuss this statement.",
+                  "question_type": "essay",
+                  "tags": ["essay"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Friendship." },
+                    { "subpart_id": "b", "text": "'All the living do, and all they be, Proceeds from what the dead have been, or done.'" },
+                    { "subpart_id": "c", "text": "In this address to Freedom, Wordsworth implies that free forms of Government flourish chiefly or solely among the mountains or on the sea coast. Illustrate and discuss this statement." }
+                  ]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Express, in your own language, the main idea of the following passage, and show how the illustrations serve to enforce it: 'Say not the struggle nought availeth, The labour and the wounds are vain, The enemy faints not, nor faileth, And as things have been they remain. If hopes were dupes, fears may be liars; It may be, in you smoke concealed, Your comrades chase even now the fliers, And, but for you, possess the field. For while the tired waves, vainly breaking, Seem here no painful inch to gain, Far back, through creeks and inlets making, Comes silent, flooding in, the main. And not by eastern windows only, When daylight comes, comes in the light, In front the sun climbs slow, how slowly, But westward, look, the land is bright.'",
+                  "question_type": "essay",
+                  "tags": ["paraphrase", "poetry"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "From the above passage select five words which are borrowed from Romance sources, write a brief note on each, and give their nearest Saxon equivalents. Discuss the comparative value of the Saxon and Latin elements in English.",
+                  "question_type": "short_answer",
+                  "tags": ["etymology", "linguistics"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Trace the gradual loss of inflection in the English language, and mention the principal inflections which remain.",
+                  "question_type": "essay",
+                  "tags": ["linguistics", "grammar"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Explain fully the meaning of five of the following: - truism, periphrasis, epigram, analogy, peroration, refrain, dilemma, emphasis, epilogue, elegy.",
+                  "question_type": "short_answer",
+                  "tags": ["rhetoric", "literary_terms"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "'The laws of composition are not immutable laws: what is right in conversation may be wrong in a letter; what is right in a letter may be wrong in an oration; what is right in an oration may be wrong in a sworn statement of fact.' Discuss the above, with illustrations.",
+                  "question_type": "essay",
+                  "tags": ["style", "composition"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Point out the faults in the following, and re-write each sentence so as to remove all obscurity, absurdity, or inaccuracy: - (a.) I shall have great pleasure in accepting your kind invitation; we will be happy to visit you. (b.) I meant nothing less than to compel you to come. (c.) Mutton and rice-pudding constitute the leading features of our dinner. (d.) He seldom looked at the picture, which he frequently did, without shedding tears. (e.) Erected to the memory of John Phillips accidentally shot as a mark of affection by his brother.",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["grammar", "correction"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Quote any English sonnet in full and give a very brief account of the author.",
+                  "question_type": "essay",
+                  "tags": ["poetry", "sonnet"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Is the effect of dialect in literature always comic? Give instances of its successful use from Shakespeare, Scott, or any other writers.",
+                  "question_type": "essay",
+                  "tags": ["literature", "dialect"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "II",
+              "min_questions_to_attempt": 2,
+              "questions": [
+                {
+                  "question_number": "10",
+                  "question_text": "Give some account of the reign of one of the following kings, stating his claim to the throne of England, and showing how the question of the succession affected the events of the reign: - William I., Henry IV., Richard III., James II., William III.",
+                  "question_type": "historical",
+                  "tags": ["history", "kings"]
+                },
+                {
+                  "question_number": "11",
+                  "question_text": "Write short papers of about a page each, on two of the following: - The Celtic Church; Roman Civilization in Britain; Danish Settlements in England; The Loss of Normandy; The Causes of the Hundred Years' War; The Decay of the Feudal Baronage; The Growth of Popular Control over Taxation; The Part taken by Scotland in the Civil Wars (1642-48); The causes of the American War of Independence; The Alliances of Great Britain in the Eighteenth Century; Catholic Disabilities; The Crimean War.",
+                  "question_type": "historical",
+                  "tags": ["history", "essay"]
+                },
+                {
+                  "question_number": "12",
+                  "question_text": "Give some account of the part played in history by one of the following statesmen: - Burleigh, Clarendon, Bolingbroke, Walpole, Fox, Palmerston.",
+                  "question_type": "historical",
+                  "tags": ["history", "statesmen"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "III",
+              "min_questions_to_attempt": 2,
+              "questions": [
+                {
+                  "question_number": "13",
+                  "question_text": "Describe the natural advantages and disadvantages of Great Britain in the struggle for industrial and commercial supremacy.",
+                  "question_type": "geographical",
+                  "tags": ["geography", "economy"]
+                },
+                {
+                  "question_number": "14",
+                  "question_text": "Describe and discuss the various routes and methods whereby explorers have attempted to reach the North Pole.",
+                  "question_type": "geographical",
+                  "tags": ["geography", "exploration"]
+                },
+                {
+                  "question_number": "15",
+                  "question_text": "Draw a sketch map of Korea, and explain the importance of that country to Russia and to Japan.",
+                  "question_type": "geographical",
+                  "tags": ["geography", "cartography", "korea"]
+                },
+                {
+                  "question_number": "16",
+                  "question_text": "Say where len of the following are situated, and mention anything for which each of the ten is remarkable: -Amiens, Auckland, Banbury, Bayonne, New Caledonia, Corinth, Dawson City, Esquimault, Fez, Fontainbleau, Gothland, Greytown, Hakodate, Interlaken, Jaffa, Juan Fernando, Kalahari, Kiel, Kurrachee, Lhassa, Lowestoft, Missolonghi, Nankin, Naseby, Ottawa, Perekop, Peshawur, Pisa, Quetta, Reykjavik, Rotorua, Saghalien, Snafell, Sokoto, Tananarivo, Tokay, Uundi, Valparaiso, Yemen, Yucatan.",
+                  "question_type": "geographical",
+                  "tags": ["geography", "places"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Honours",
+          "level_rank": 3,
+          "date": "29th June",
+          "time": "10 a.m. to 1 p.m.",
+          "duration_minutes": 180,
+          "instructions": "About six questions should be answered. At least FOUR of these must be taken from Section I.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "I",
+              "min_questions_to_attempt": 4,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Except in form, Chaucer's work is essentially dramatic. Discuss this criticism.",
+                  "question_type": "essay",
+                  "tags": ["chaucer", "drama"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Briefly trace the history of alliteration in English verse.",
+                  "question_type": "essay",
+                  "tags": ["poetry", "alliteration"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "What was the effect of the Renaissance on English prose? Compare any prose-writer before the Renaissance with any prose-writer after it.",
+                  "question_type": "essay",
+                  "tags": ["renaissance", "prose"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Describe the Miracle Plays, and trace their effect on the later drama.",
+                  "question_type": "essay",
+                  "tags": ["drama", "miracle_plays"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Give some account of Shakespeare's lyrics.",
+                  "question_type": "essay",
+                  "tags": ["shakespeare", "lyrics"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Compare and contrast two of Shakespeare's heroines, chosen from different plays.",
+                  "question_type": "essay",
+                  "tags": ["shakespeare", "character_comparison"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Describe L'Allegro and Il Penseroso, showing how the two poems correspond and contrast with each other.",
+                  "question_type": "essay",
+                  "tags": ["milton", "poetry"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Write an estimate of Dryden, or of Dr. Johnson, as a man of letters, showing the various kinds of literary work in which he excelled.",
+                  "question_type": "essay",
+                  "tags": ["dryden", "johnson"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Describe the satire of Pope, or of Swift, and the principal objects at which it was aimed.",
+                  "question_type": "essay",
+                  "tags": ["pope", "swift", "satire"]
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "How did the Romantic Revival influence the novel?",
+                  "question_type": "essay",
+                  "tags": ["romanticism", "novel"]
+                },
+                {
+                  "question_number": "11",
+                  "question_text": "Compare Spenser and Keats.",
+                  "question_type": "essay",
+                  "tags": ["spenser", "keats", "comparison"]
+                },
+                {
+                  "question_number": "12",
+                  "question_text": "Write an estimate of Tennyson, either as a master of melody, or as a delineator of the life of his own time.",
+                  "question_type": "essay",
+                  "tags": ["tennyson", "poetry"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "II",
+              "section_title": "Optional Questions",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "13",
+                  "question_text": "Translate into Modern English : We's neure get mare wreece- hd on land. ne neure hethen men worse ne diden pan hi diden. for ouer sithon ne for- baren [hi] noother ciree ne cyree- ierd. oe manen al pe god £ par- inne was, & brenden sythen pe cyrce & al te gader. Ne hi ne for- baren biscopes land ne abbotes ne preostes, ac reueden munekes & clerekes, & aeric man other pe ouer myhte. Gif twa men ober iii coman ridend to an tun. al pe tunscipe fluguen for heom. wenden £ hi waron reures. pe biscopes and lered men heom curse de aere. oe was heom naht par- of. for hi ueron al for cursed & for- suoren & forloren. War- sae me tiled. pe erthe ne bar nan corn. for pe land was al for- don. mid sulice dedes. & hi seden openlice £ Christ slep. & his halechen. Sulie & mare panne we cunnen sein. we polenden xix wintre for ure sinnes.",
+                  "question_type": "translation",
+                  "tags": ["old_english", "translation"],
+                  "source_text": {
+                    "canonical": "We's neure get mare wreece- hd on land. ne neure hethen men worse ne diden pan hi diden. for ouer sithon ne for- baren [hi] noother ciree ne cyree- ierd. oe manen al pe god £ par- inne was, & brenden sythen pe cyrce & al te gader. Ne hi ne for- baren biscopes land ne abbotes ne preostes, ac reueden munekes & clerekes, & aeric man other pe ouer myhte. Gif twa men ober iii coman ridend to an tun. al pe tunscipe fluguen for heom. wenden £ hi waron reures. pe biscopes and lered men heom curse de aere. oe was heom naht par- of. for hi ueron al for cursed & for- suoren & forloren. War- sae me tiled. pe erthe ne bar nan corn. for pe land was al for- don. mid sulice dedes. & hi seden openlice £ Christ slep. & his halechen. Sulie & mare panne we cunnen sein. we polenden xix wintre for ure sinnes.",
+                    "language": "Old English",
+                    "script": "Latin with Anglo-Saxon characters"
+                  },
+                  "target_language": "Modern English"
+                },
+                {
+                  "question_number": "14",
+                  "question_text": "Parse fully the words in italics in the above passage.",
+                  "question_type": "short_answer",
+                  "tags": ["old_english_grammar", "parsing"]
+                },
+                {
+                  "question_number": "15",
+                  "question_text": "Briefly trace the history of the principal dialects of English up to the time of Burns.",
+                  "question_type": "essay",
+                  "tags": ["dialectology", "history"]
+                },
+                {
+                  "question_number": "16",
+                  "question_text": "What are the principal grammatical differences between the English of Chaucer and Modern English?",
+                  "question_type": "essay",
+                  "tags": ["linguistics", "grammar", "chaucer"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Latin",
+      "subject_code": "LAT",
+      "subject_category": "Classical",
+      "levels": [
+        {
+          "level": "Lower Grade",
+          "level_rank": 1,
+          "date": "27th June",
+          "time": "10 A.M. to 12.30 P.M.",
+          "duration_minutes": 150,
+          "instructions": "Candidates should in all cases attempt Question 1.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "For Prose Composition : When the herald (fatalis) came to ask for the corpses of the slain, knowing nothing of the battle of Idomena, and seeing the arms of the dead, he expressed his astonishment at their number. A bystander asked how many he thought had fallen. About two hundred, was the reply. Then these are not their arms, for here are those of more than a thousand. The herald answered, They cannot then be the arms of our men. Indeed they are, said the other, if you were fighting yesterday at Idomena. Yesterday we fought with no one; it was the day before, in the retreat. The other replied, All I know is, that these are the arms of those with whom we fought yesterday, the men who marched from the city of Ambracia. When the herald heard this he understood that the army from the city had perished.",
+                  "question_type": "translation",
+                  "tags": ["prose_composition", "historical"],
+                  "target_language": "Latin"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Translate: (a) Caesar superioribus consiliis depulsus omnem sibi com- mutandam belli rationem existimavit. itaque uno tempore praesidiis omnibus deductis et oppugnatione dimissa coactoque in unum locum exercitu, contionem apud milites habuit hortatusque est, ne ea, quae accidissent, graviter ferrent, neve his rebus terrerentur multisque secundis proeliis unum adver- sum, et id mediocre, opponerent. habendam fortunae gratiam, quod Italiam sine aliquo vulnere cepissent, quod duas Hispanias pacavissent, quod finitimas frumentariasque provincias in potestatem redegissent; denique recordari debere, qua felicitate inter medias hostium classes, oppetis non solum portibus sed etiam litoribus, omnes incolumes essent transportati. si non omnia caderent secunda, fortunam esse industria sublevandam. (b) Quam bene Saturno vivebant rege, priusquam tellus in longas est patefacta vias! illo non validus subit iuga tempore taurus, non domito frenos ore monordit equus. non domus ulla fores habuit: non fixus in agris, qui regeret certis finibus arva, lapis. non acies, non ira fuit, non bella, nec ensem inniti saevus duxerat arte faber. nunc Iove sub domino caeles et vulnera semper, nunc mare, nunc leti mille repente viae.",
+                  "question_type": "translation",
+                  "tags": ["translation", "latin_prose", "latin_poetry", "caesar", "ovid"],
+                  "source_text": {
+                    "canonical": "Caesar superioribus consiliis depulsus omnem sibi com- mutandam belli rationem existimavit. itaque uno tempore praesidiis omnibus deductis et oppugnatione dimissa coactoque in unum locum exercitu, contionem apud milites habuit hortatusque est, ne ea, quae accidissent, graviter ferrent, neve his rebus terrerentur multisque secundis proeliis unum adver- sum, et id mediocre, opponerent. habendam fortunae gratiam, quod Italiam sine aliquo vulnere cepissent, quod duas Hispanias pacavissent, quod finitimas frumentariasque provincias in potestatem redegissent; denique recordari debere, qua felicitate inter medias hostium classes, oppetis non solum portibus sed etiam litoribus, omnes incolumes essent transportati. si non omnia caderent secunda, fortunam esse industria sublevandam.",
+                    "language": "Latin",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "(a) In what metre is the preceding passage written? Give the scansion of the first four lines, marking the quantity of each syllable and dividing the feet. (b) Give (1) the meaning, (2) the gender, (3) the ablative singular, and (4) the ablative plural, of the following words: dies, iter, arz, vis, opus; and give the principal parts of pono, rincei, reddo, prosum, proficiscor. (c) What are the adverbs formed from the adjectives bonus, fortis, audax, simplex, facilis? Give the comparative and superlative of those adverbs. (d) Distinguish between the following: write and translate very short sentences or phrases to illustrate the distinctions: alius, alter; nemo, nullus; quisquam, quidam; forte, fortasse; ultrum, sive.",
+                  "question_type": "short_answer",
+                  "tags": ["prosody", "grammar", "nouns", "adverbs"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Translate into Latin: (a) When you come home, I will tell you what has happened. (b) I persuaded him to leave home, and I took him with me to the country. (c) Unless the enemy surrendered at once, the general threatened to put them all to the sword. (d) Caesar stated his demands, and told the envoys to return to him on the 12th of April.",
+                  "question_type": "translation",
+                  "tags": ["prose_composition"],
+                  "target_language": "Latin"
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Give a short account of the career of any one of the following:—Cato major, Scipio Africanus minor, Tiberius Gracchus, Sulla, Marcus Agrippa.",
+                  "question_type": "historical",
+                  "tags": ["roman_history", "biography"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "27th June",
+          "time": "10 A.M. to 1 P.M.",
+          "duration_minutes": 180,
+          "instructions": "Candidates will not be allowed to pass unless they reach the necessary standard both in Prose Composition and in Translation.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "For Prose Composition: Men are always afraid of what is strange and distant. And we must not despise the Laedemonians because we have defeated them. They are still planning to retrieve the past. We ourselves have only recently recovered from great disasters; we cannot afford to waste our resources on those who will make no adequate return if successful, and if they fail will involve us in their own destruction. He who urges you to undertake this war is a young man without experience, pleased with the novelty of office and eager to gratify his own ambition or find means to support his extravagance. He has gathered his friends round him, but you must not be afraid of them; remember the risk, and do not be ashamed into voting against your convictions.",
+                  "question_type": "translation",
+                  "tags": ["prose_composition"],
+                  "target_language": "Latin"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Translate into English: (a.) Prope dicentem interatus Romanum Phaeneas, non in servitutem, inquit, sed in fidem tuam nos tradimus; et certum habeo, to imprudentia labi, qui nobis imperes, quae moris Graecorum non sint. ad haec consul, nec, hercule, inquit, magnopere nunc curo, quid Aetoli satis ex more Graecorum factum esse censent, dum ego more Romano imperium inhibeam in deditos modo decreto suo, ante armis victos. itaque, ni propere fit, quod impero, vinciri vos iam iubeo: afferrique catenas et circumsistere lictores iust. tum fracta Phaeneae ferocia Aetclisque aliis est, et tardem cuius condicionis essent sensere, et Phaeneas, se quidem et qui adsint Aetolorum scire facienda esse, quae imperentur, dixit: sed ad decernenda ea concilio Aetolorum opus esse. ad id petere, ut decem dierum indutias daret. petente Flacco pro Aetolis, indutiae diatae; et Hypatam reditum est. (b.) Quotiens Cyclopum effervere in agros vidimus undantem ruptis fornacibus Aotnem flammarumque globos liquefactaque volvere saxa! armorum sonitum toto Germania caelo audit, insolitis tremuerunt motibus Alpes. vox quoque per lucos vulgo exaudita silentes ingens, et simulacra modis pallentia miris visa sub obseurum noctis, pecudesque locutae, infandum. sistunt annes terraeque dehiscunt et maestum inlicramat templis ebur aeraque sudant. proluit insano contorquens vortices silvas fluviorum rex Eridanus camposque per omnes cum stabulis armenta tulit.",
+                  "question_type": "translation",
+                  "tags": ["translation", "latin_prose", "latin_poetry", "livy", "virgil"],
+                  "source_text": {
+                    "canonical": "Prope dicentem interatus Romanum Phaeneas, non in servitutem, inquit, sed in fidem tuam nos tradimus; et certum habeo, to imprudentia labi, qui nobis imperes, quae moris Graecorum non sint. ad haec consul, nec, hercule, inquit, magnopere nunc curo, quid Aetoli satis ex more Graecorum factum esse censent, dum ego more Romano imperium inhibeam in deditos modo decreto suo, ante armis victos. itaque, ni propere fit, quod impero, vinciri vos iam iubeo: afferrique catenas et circumsistere lictores iust. tum fracta Phaeneae ferocia Aetclisque aliis est, et tardem cuius condicionis essent sensere, et Phaeneas, se quidem et qui adsint Aetolorum scire facienda esse, quae imperentur, dixit: sed ad decernenda ea concilio Aetolorum opus esse. ad id petere, ut decem dierum indutias daret. petente Flacco pro Aetolis, indutiae diatae; et Hypatam reditum est.",
+                    "language": "Latin",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "(a.) Write short Latin sentences (translating them) to illustrate the force of it with the indicative, and quith with the indicative and with the subjunctive, dum with the indicative and with the subjunctive, quipe qui, and quotus quisque. (b.) Explain carefully the use of the genitives and datives in the following: (i) mihi res tota provisa est. (ii) ea res nemini unquam fraudi fuit. (iii) pudet me deorum hominumque. (iv) venit mihi Platonis in mentem.",
+                  "question_type": "short_answer",
+                  "tags": ["grammar", "syntax"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Scan the following lines, marking the quantity of every syllable and dividing the feet. Mention the name of the metre in each case: - principio esso aio persubtilem, atque minutis. uxor invicti Jovis esso nescis. quas aut Parrhasius protulit aut Scopus.",
+                  "question_type": "short_answer",
+                  "tags": ["prosody", "metre"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Translate into Latin: (a.) Whether he acted rightly or wrongly, he will be punished for what he did. (b.) He arrived at Tarentum from Syracuse on the 12th of May, only to find that his brother had sailed for Alexandria on the preceding day. (c.) If I were in your place, I should not hesitate to threaten the soldier with death, in the event of his disobeying my orders. (d.) The messenger brought back word that it was beyond doubt that the enemy had crossed the river and were advancing on the city by forced marches.",
+                  "question_type": "translation",
+                  "tags": ["prose_composition"],
+                  "target_language": "Latin"
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Answer any one of the following: (a.) What were the chief difficulties that hindered Hannibal from subjugating the Romans after the defeat of their forces at Cannae! (b.) Show how far Marius and Caesar carried out the policy of C. Gracchus. (c) Give a short account of the dispute that led to the Social War, and state the terms of settlement. (d) Describe briefly the chief events in Roman History from the time when Caesar crossed the Rubicon to the date of the battle of Munda. (e) Explain any fies of the following expressions: lex provinciae, prorogatio imperii, centuria praerogativa, census equester, bonuntatio, quaestio de repetundis, capitis deminutio.",
+                  "question_type": "historical",
+                  "tags": ["roman_history", "politics"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Honours",
+          "level_rank": 3,
+          "date": "27th June",
+          "time": "10 A.M to 1 P.M.",
+          "duration_minutes": 180,
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "For Prose Composition: Every effort was now made to fan the lukewarm feelings of this student into a glow of hatred against the monarchy. He was reminded, by papers left in his praetor's seat, of his alleged descent from Brutus the Tyrannicide. Stories were told that his wife urged him to action by showing that she could wound herself with a dagger unmoved, and that Cassius by subtle speech persuaded him that liberty could only be gained by murder. We cannot test the truth of such tales; all we can be sure of is that Brutus was hard to gain, but that once persuaded, he went into the plot with all the enthusiasm of weakness. But he insisted that Caesar should be the only victim; he struck, he said, not at the monarch, but at the monarchy, and would have no unnecessary bloodshed. Thus Antonius and Lepidus owed their lives to him; and events showed with a sad irony that he had done exactly the opposite of what he intended. The monarch was murdered, and the monarchy left untouched. There was no time to lose. Caesar was to leave Rome on March 18th, and after that date his person would be secure from attack. At any time the plot might be betrayed, or at least his suspicions might be roused. More than one scheme for the murder was proposed and given up; at last it was resolved that the deed should be done on the Isles of March, for which day a meeting of the Senate had been summoned, when Caesar was to resign the consulship, and announce Dolabella as his successor.",
+                  "question_type": "translation",
+                  "tags": ["prose_composition", "historical"],
+                  "target_language": "Latin"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "For Latin Verse Composition: (a) Translate into Hexameters: The boat paused shuddering. Shall it sink Down the abyss! Shall the reverting stress Of that resistless gull embosom it! How shall it fall! A wandering stream of wind, Breathed from the West, has caught the expanded sail; And lo! with gentle motion, between banks Of mossy slope, and on a placid stream, Beneath a woven grove, it sails: and, hark! The ghastly torrent mingles its far roar With the breeze murmuring in the musical woods. Where the embowering trees recede, and leave A little space of green expanse, the cove Is closed by meeting banks, whose yellow flowers For ever gaze on their own drooping eyes Reflected in the crystal calm. (b) Translate into Elegiacs or Lyrics:— We travelled in the print of olden wars, Yet all the land was green, And love we found, and peace Where fire and war had been. They pass and smile, the children of the sword— No more the sword they wield; And O, how deep the corn Along the battlefield! On, as an alternative to verse composition, Write a Latin letter narrating an Aretic or Antaretic voyage, or describing in general terms the dangers and problems of such exploration.",
+                  "question_type": "essay",
+                  "tags": ["verse_composition", "hexameters", "elegiacs"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Greek",
+      "subject_code": "GRE",
+      "subject_category": "Classical",
+      "levels": [
+        {
+          "level": "Lower Grade",
+          "level_rank": 1,
+          "date": "24th June",
+          "time": "2 to 4.30 P.M.",
+          "duration_minutes": 150,
+          "instructions": null,
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "I",
+                  "question_text": "Translate:— (An Interlineum with Homer in the World b.one.) Οὔπω δέ δύο ή τρεῖς ἡμέραι διελθέσθαι, καὶ προσελθών ήνύ Ὄυηρόν τῷ πωπῆ, σχολῆς ὠσύης ἀμφών, τί τε ἄλλι ἐπιθυμώνην καὶ δόθεν ήν, λέγων τοῦτο μάλιστα παρ’ ἡμέρ ὔησεσθαι. δέ δέ οὔθ’ αὐτὸς ὄγνούν ἔφωκόν ὡς οἱ μίν Χίον, οἱ δέ Σμέρναίον, πολλοὶ δέ καὶ Κολοφώνων αὐτήν νομίζουσιν. εἶναι μέντοι γε Ὀλγε Βαβυλώνων, καὶ παρά γε τοῖς πολίταις οὔχ ‘Ομηροῖς ἄλλὰ Τυράνης κεκλήσθαι, ὕστερον δέ ὀμηρείσας παρὰ τοῖς Ἑλλήνων ἀλλίζει τὴν προηγήοριαν. καὶ μήρ κάκειν ἐπιθύμων εἰδέναι, εἰ προτράφῳ ὔγρούς τήν Ὀδύστεως τῆς ‘Παίδος, ὡς οἱ πολλὰ ὄσπιν ‘ δέ ᾔρινίτο. ὅτι μέν γὰρ οὔδέ τεφλός ᾔν, ὅ καὶ αὐτὸ πρὶν αὐτῷ λέγουσιν, αὐτικὰ ᾔπεσάμην· ᾔσμα γύρι, ὥστε οὔδέ πυθμάσσθαι δέομάν. πολλάκις δέ καὶ ἄλλοτε τοῖτο ἐπούων, εἰ ποτε αὕτην σχολήν ὄγοντα ὕσρων· προσών γάρ τι ἐπιθυμόμην αὐτόν, καὶ ὡς προθύμως πάλιν ἀπεκράνατο.",
+                  "question_type": "translation",
+                  "tags": ["greek_prose", "translation"],
+                  "source_text": {
+                    "canonical": "Οὔπω δέ δύο ή τρεῖς ἡμέραι διελθέσθαι, καὶ προσελθών ήνύ Ὄυηρόν τῷ πωπῆ, σχολῆς ὠσύης ἀμφών, τί τε ἄλλι ἐπιθυμώνην καὶ δόθεν ήν, λέγων τοῦτο μάλιστα παρ’ ἡμέρ ὔησεσθαι. δέ δέ οὔθ’ αὐτὸς ὄγνούν ἔφωκόν ὡς οἱ μίν Χίον, οἱ δέ Σμέρναίον, πολλοὶ δέ καὶ Κολοφώνων αὐτήν νομίζουσιν. εἶναι μέντοι γε Ὀλγε Βαβυλώνων, καὶ παρά γε τοῖς πολίταις οὔχ ‘Ομηροῖς ἄλλὰ Τυράνης κεκλήσθαι, ὕστερον δέ ὀμηρείσας παρὰ τοῖς Ἑλλήνων ἀλλίζει τὴν προηγήοριαν. καὶ μήρ κάκειν ἐπιθύμων εἰδέναι, εἰ προτράφῳ ὔγρούς τήν Ὀδύστεως τῆς ‘Παίδος, ὡς οἱ πολλὰ ὄσπιν ‘ δέ ᾔρινίτο. ὅτι μέν γὰρ οὔδέ τεφλός ᾔν, ὅ καὶ αὐτὸ πρὶν αὐτῷ λέγουσιν, αὐτικὰ ᾔπεσάμην· ᾔσμα γύρι, ὥστε οὔδέ πυθμάσσθαι δέομάν. πολλάκις δέ καὶ ἄλλοτε τοῖτο ἐπούων, εἰ ποτε αὕτην σχολήν ὄγοντα ὕσρων· προσών γάρ τι ἐπιθυμόμην αὐτόν, καὶ ὡς προθύμως πάλιν ἀπεκράνατο.",
+                    "language": "Greek",
+                    "script": "Greek"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "24th June",
+          "time": "2 to 5 P.M.",
+          "duration_minutes": 180,
+          "instructions": "(Candidates will not be allowed to pass unless they reach the necessary Standard both in Grammar and in Translation.)",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "I",
+                  "question_text": "Translate: — Οί δ’ ήμετέροι πράγμονι πυθόμενοι μὲν τὴν γεγενημένη Λακεδαιμονίοις σιγμέροι, είδοτε δ’ ὅτι, εἰ μὲν κατά γῆν τοῖς βαρβάροις ἀταυτήσοντια, ἐπιτελοῦνταις χιλιάσι ναυτὸν ἐρήμην τὴν πόλιν λήψονται, εἰ δὲ εἰς τὰς τριήρεις ἐμβήσοντια, ἵστὸ τῆς πλῆς στρατὰς ἀλώσονται, ἀμφότερα δ’ οὐ δυνήσονται, ὀμύνσθαι τὰ καὶ φθαλικὴν ἱκανὴν καταλυτὴν, δοῦν δέ προκειμένων, πότρων χοῦ τὴν πατρίδα ἐκλιπῶν ἡ μετά τῶν βαρβάρων γενομένους καταδουλώσασθαι τοὺς Ἑλληνες, ἡγησάμενοι κρεῖττον εἶναι μὲν ἀρετὴς καὶ πνείας καὶ ψυχὴς ἐλπιβερὸν ἡ μετ’ ὀνείδους καὶ πλούτου δουλείαν τῆς πατρίδος, ἐξίλιπον ἐπέρ τῇ Ἑλλάδος τὴν πόλιν. οὐ πολλαὶς δ’ ἔστερων ἡμέρας ἦλθε καὶ ἡ πείξη στρατὰ καὶ τὸ νοτικὸν τὸ τῶν βαρβάρων, ὁ τίς ἴδων οὐκ ἀν ἐφοβίζῃ, ὃς μέγας καὶ δεινὸς τῷδε τῇ πάλει ἀνένοος ἰπὲρ τῆς τῶν Ἑλλήνων ἐλευθερίας ἡγωνίσθη.",
+                  "question_type": "translation",
+                  "tags": ["greek_prose", "translation"],
+                  "source_text": {
+                    "canonical": "Οί δ’ ήμετέροι πράγμονι πυθόμενοι μὲν τὴν γεγενημένη Λακεδαιμονίοις σιγμέροι, είδοτε δ’ ὅτι, εἰ μὲν κατά γῆν τοῖς βαρβάροις ἀταυτήσοντια, ἐπιτελοῦνταις χιλιάσι ναυτὸν ἐρήμην τὴν πόλιν λήψονται, εἰ δὲ εἰς τὰς τριήρεις ἐμβήσοντια, ἵστὸ τῆς πλῆς στρατὰς ἀλώσονται, ἀμφότερα δ’ οὐ δυνήσονται, ὀμύνσθαι τὰ καὶ φθαλικὴν ἱκανὴν καταλυτὴν, δοῦν δέ προκειμένων, πότρων χοῦ τὴν πατρίδα ἐκλιπῶν ἡ μετά τῶν βαρβάρων γενομένους καταδουλώσασθαι τοὺς Ἑλληνες, ἡγησάμενοι κρεῖττον εἶναι μὲν ἀρετὴς καὶ πνείας καὶ ψυχὴς ἐλπιβερὸν ἡ μετ’ ὀνείδους καὶ πλούτου δουλείαν τῆς πατρίδος, ἐξίλιπον ἐπέρ τῇ Ἑλλάδος τὴν πόλιν. οὐ πολλαὶς δ’ ἔστερων ἡμέρας ἦλθε καὶ ἡ πείξη στρατὰ καὶ τὸ νοτικὸν τὸ τῶν βαρβάρων, ὁ τίς ἴδων οὐκ ἀν ἐφοβίζῃ, ὃς μέγας καὶ δεινὸς τῷδε τῇ πάλει ἀνένοος ἰπὲρ τῆς τῶν Ἑλλήνων ἐλευθερίας ἡγωνίσθη.",
+                    "language": "Greek",
+                    "script": "Greek"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "II",
+                  "question_text": "Translate one of the following passages: (a) Thetis bids Achilles refrain from battle till she has brought him new armour. [Text]. (b) Medea hesitates to slay her two children. [Text].",
+                  "question_type": "translation",
+                  "tags": ["greek_poetry", "homer", "euripides"],
+                  "source_text": {
+                    "canonical": "Τὸν δ’ ἡμεῖαίς’ ἐστε θά δ᾽ίτις ἀργυρόπεζα· “ Ναί δὴ ταῦτά γε, τίκιον, ἐπήτεμον οὐ κακὸν ἐστι, τερομοίνους ἑτάρουσι ἀμνίμει αἰτίαν ἀλέθρον. ἀλλά τοι ὅτει καλλὰ μετὰ Τρώσσαν ἔχονται, χάλκει μαρμαρίοντα· τὰ μὲν κορινθαίολος Ἐκτωρ οὗτος ἔχων ὁμοετύχαι, ἐτεί φῶνος ἰγγίβει αἰτία, ἀλλά σὺ μὲν μὴ πῇ κατεύεσσε μᾶλλον Ἄρπος. πμὴν γ’ ἰεὶ δείῳ δ’ δοῦσαν ἐν ὀφθαλμοῦσιν ἑόμα· τέλην καλλ ὀίεομαι παρ’ Ἡφαίστου ἀνακτὸς. “Ἡς ἄρα φωνήσασα πάλιν τραπέθ’ νῖος ὁσὶ, καὶ στρεφθεῖσ’ ἀλέγει κασυγήτησι μετῇοᾶ.",
+                    "language": "Greek",
+                    "script": "Greek"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Honours",
+          "level_rank": 3,
+          "date": "24th June",
+          "time": "2 to 5 P.M.",
+          "duration_minutes": 180,
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "I",
+                  "question_text": "Translate: (1) [Patroclus upbraids Achilles.] [Text]. (2) [Oceanus rebukes Prometheus.] [Text].",
+                  "question_type": "translation",
+                  "tags": ["greek_poetry", "homer", "aeschylus"],
+                  "source_text": {
+                    "canonical": "Μὴ ἴεῖ γ’ οὗ οὗτος γε λάβαι χιλοῦς, ὃν σὺ ἀλλίσσευς αἱ μὴ Ἀργεῖσου δικαίο λογὸν ἀμίνης ; νπλεῖς, οὔκ οὔα σοῦ γε παῖρο ἢ ἱππῶτα Πηλεῖς, οἶδὲ Θέτς μήτηρ ’ γλαικὴ δέ σο τίστε θάλασσα, πέτραι δ’ ἠλίβατοι, οὗ τοι νώοι ἐστὶν ἀπηνή. εἰ δέ τοια φρεσὶ σῖγις θεοπροπίην ἀλείνεις, καὶ τοιὼ τοι πάρ Ζηνοὶς ἐπίφορεῖ ποίτια μύτηρ· ἀλλ’ ἀεὶ περ πρῶος ὄχ’, ἀμα δ’ ἄλλιν λοὸν σπευσιν Μιρμυδόνων, ἣν ποι νι τί φώσις Δαναοῖσι γένυμαι. δός δέ μοι ὄμοιά τά σά τίχια θωρυχθύναι, αἱ κ’ ἀμὶ σοὶ ἰσκοντὶς ἀσόγχανται πολέμοιο Τρῶες, ἀναπνεύσωσι δ’ Ἀργίσα νέις Ἀχαίων τερόμενοι ’ ἀλήνθ δέ τ’ ἀναπνεύσις πολέμοιο. ρίαι δέ κ’ ἀκμύττες κεκμύσταις ἀνδράς διήθ ὑσάμων προτὶ ἀστὴ νώων ἀπο καὶ κλισσάων. “Ἡς φάτο λυσσόμενος, μέγα νήπιος· ἣ γύρι ζμελλεν σά αίτῳ θύναύν τε κακὸν καὶ κύρια λυτάσθαι.",
+                    "language": "Greek",
+                    "script": "Greek"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "II",
+                  "question_text": "For Greek Prose:— It was that memorable day, in the first summer of the late war, when our navy engaged the Dutch; a day wherein the two most mighty and best appointed fleets which any age had ever seen, disputed the command of the greater half of the globe, the commerce of nations, and the riches of the universe; while these vast floating bodies, on either side, moved against each other in parallel lines, and our countrymen, under the happy conduct of his royal highness, went breaking, by little and little, into the line of the enemies, the noise of the cannon from both navies reached our ears about the city ; so that, all men being alarmed with it, and in a dreadful suspense of the event which they knew was then deciding, every one went following the sound as his fancy led him ; and leaving the town almost empty, some took towards the park, some cross the river, others down it ; all seeking the noise in the depth of silence.",
+                  "question_type": "translation",
+                  "tags": ["greek_composition", "historical"],
+                  "target_language": "Greek"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "French",
+      "subject_code": "FRE",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "Lower Grade",
+          "level_rank": 1,
+          "date": "24th June",
+          "time": "10 A.M. to 12.30 P.M.",
+          "duration_minutes": 150,
+          "instructions": "To secure full marks, the whole of this Paper should be answered.",
+          "passage_for_dictation": {
+            "canonical": "Les Singes et les Bonnets. A sailor once went ashore on the coast of South America, having with him a number of red woolen caps for sale. At noon, as the sun was right overhead, the sailor lay down to rest under the shade of a large tree. Taking one of the caps out of his bundle, he put it on his head, and almost immediately fell fast asleep. When he awoke he found that the caps were all gone! Looking up he saw the trees alive with troops of monkeys, and on the head of each monkey was a red woollen cap! He shouted and threw stones at them. Finding every attempt to recover his cap fruitless, he pulled off the one which he had put on his head, and threw it on the ground, crying out, 'Here, you little thieves, if you will keep the rest, you may take this one too!' No sooner had he done this, than, to his great surprise, the monkeys all at once did the same. Each snatched the cap from his head and threw it on the ground!"
+          },
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Translate into French:— On Wednesdays and Saturdays we got out of school at noon and these holidays were the brightest moments of my existence. It rained a good deal during my first six weeks at Rivermouth, and my schoolfellows and myself tried to find some amusement for our holidays. 'Now, boys, what shall we do I' I asked. 'Let us have a theatre,' said Binnie Wallace. 'The very thing! But where I' someone else asked. The long room over the carriage-house was unoccupied; se here the theatre was set up. At the tenth representation my dramatic career was brought to a close by an unfortunate circumstance. We were playing the drama of 'William Tell, the Hero of Switzerland.' We had reached the scene where Gesler, the tyrant, commands Tell to shoot the apple placed upon his son's head. I was William Tell, but, alas! instead of hitting the apple, the arrow went right into Peter Whitecomb's mouth, which happened to be open at the time.",
+                  "question_type": "translation",
+                  "tags": ["french_composition", "narrative"],
+                  "target_language": "French"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Translate into English: (a.) THE INVENTION OF BILLS OF EXCHANGE. Autrefois un Parisien achetait, je suppose, une maison de campagne à Marseille pour 100,000 francs. Qu'est- ce qu'il faisait ! Il mettait 100,000 francs en écus sur une diligence et les expédiait au vendeur en les faisant escorter de deux gendarmes. En route, les voleurs attaquaient la diligence, tuaient les gendarmes et se partageaient l'argent. On renoyait d'autres gendarmes à la poursuite des voleurs ; on se battait encore ; enfin, les voleurs étaient pris, on les pendait et la société était vengée ; mais avouez que c'était se donner bien de la peine pour acheter une maison de campagne. Un jour, un monsieur qui avait une forte somme à payer à une grande distance, et qui était un homme honorable, s'est dit : 'Mais à quoi bon faire porter cette grosse somme à mon créancier qui sera force lui- même, s'il la doit à une autre personne, de la faire transporter, et ainsi de suite ! A quoi bon déranger tant de gendarmes et tant de voleurs ! Je vais garder la somme chez moi, et écrire à mon vendeur que je la lui remettrai à sa première réquisition ; s'il a la même somme à payer, il enverra ma lettre à qui de droit, et ma lettre pourra faire le tour du monde, sans que le capital change de place.' Ce monsieur avait tout bonnement eu l'idée de la lettre de change, et, à partir de ce jour- là, on a commencé à s'apercevoir que l'argent n'était rien et que le crédit était tout. (b.) PRAYER FOR A POOR ORPHAN. Pourquoi la plainte monotone Du pauvre enfant sur le chemin ! Mon Dieu ! fais qu'un passant lui donne Du pain. Fais que la troupe familier Des écoliers l'invite au jen Pour ensoleiller sa misère Un peu ! Fais qu'un pere tendre l'appelle Pour le guider dans le devoir Et lui rendre, soutien fidèle, L'espoir! Oh! fais qu'il retrouve une mere Pour le guérir de sa langueur Et mettre dans sa vie amère Un coeur!",
+                  "question_type": "translation",
+                  "tags": ["french_literature", "translation"],
+                  "source_text": {
+                    "canonical": "Autrefois un Parisien achetait, je suppose, une maison de campagne à Marseille pour 100,000 francs. Qu'est- ce qu'il faisait ! Il mettait 100,000 francs en écus sur une diligence et les expédiait au vendeur en les faisant escorter de deux gendarmes. En route, les voleurs attaquaient la diligence, tuaient les gendarmes et se partageaient l'argent. On renoyait d'autres gendarmes à la poursuite des voleurs ; on se battait encore ; enfin, les voleurs étaient pris, on les pendait et la société était vengée ; mais avouez que c'était se donner bien de la peine pour acheter une maison de campagne. Un jour, un monsieur qui avait une forte somme à payer à une grande distance, et qui était un homme honorable, s'est dit : 'Mais à quoi bon faire porter cette grosse somme à mon créancier qui sera force lui- même, s'il la doit à une autre personne, de la faire transporter, et ainsi de suite ! A quoi bon déranger tant de gendarmes et tant de voleurs ! Je vais garder la somme chez moi, et écrire à mon vendeur que je la lui remettrai à sa première réquisition ; s'il a la même somme à payer, il enverra ma lettre à qui de droit, et ma lettre pourra faire le tour du monde, sans que le capital change de place.' Ce monsieur avait tout bonnement eu l'idée de la lettre de change, et, à partir de ce jour- là, on a commencé à s'apercevoir que l'argent n'était rien et que le crédit était tout.",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Write from memory a French version of the passage read out.",
+                  "question_type": "dictation",
+                  "tags": ["french_composition", "memory"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Translate into French: (1) I am going home when I get a holiday. (2) Voltaire, a French writer of the 18th century, visited England more than once. (3) Get up, you lazy boy, it is half past nine! (4) English is spoken almost all over the world. (5) I should have gone to see the match if I had been in Edinburgh.",
+                  "question_type": "translation",
+                  "tags": ["french_composition"],
+                  "target_language": "French"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "24th June",
+          "time": "10 A.M. to 1 P.M.",
+          "duration_minutes": 180,
+          "instructions": "Candidates must answer ALL the questions in Section I., and ONE question ONLY in Section II. The greatest possible attention should be paid to correctness of style both in French and in English.",
+          "passage_for_dictation": {
+            "canonical": "Les Singes et les Bonnets. A sailor once went ashore on the coast of South America, having with him a number of red woolen caps for sale. At noon, as the sun was right overhead, the sailor lay down to rest under the shade of a large tree. Taking one of the caps out of his bundle, he put it on his head, and almost immediately fell fast asleep. When he awoke he found that the caps were all gone! Looking up he saw the trees alive with troops of monkeys, and on the head of each monkey was a red woollen cap! He shouted and threw stones at them. Finding every attempt to recover his cap fruitless, he pulled off the one which he had put on his head, and threw it on the ground, crying out, 'Here, you little thieves, if you will keep the rest, you may take this one too!' No sooner had he done this, than, to his great surprise, the monkeys all at once did the same. Each snatched the cap from his head and threw it on the ground!"
+          },
+          "sections": [
+            {
+              "section_identifier": "I",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Translate into French:— Dr. Johnson had for many years given me hopes that we should go together and visit the Hebrides. Martin's Account of those islands had suggested to us that we might there contemplate a system of life almost totally different from what we had been accustomed to see; and to find simplicity and wildness so near to our native country was an object within the reach of reasonable curiosity. Dr. Johnson has said in his 'Journey' that he scarcely remembered how the wish to visit the Hebrides was excited; but he told me, in 1763, that his father put Martin's account into his hands when he was very young, and that he was much pleased with it. We realised that there would be some difficulties to face, and perhaps a little danger, but these we were convinced had been much exaggerated. When I was in Switzerland, in 1764, I mentioned our design to Voltaire. He looked at me, as if I had talked of going to the North Pole, and said, 'You do not insist on my accompanying you!' 'No, Sir.' Then I am very willing you should go.",
+                  "question_type": "translation",
+                  "tags": ["french_composition", "johnson"],
+                  "target_language": "French"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Traduire en Anglais:— (a.) Il avait été méchant toute la journée, plus méchant que jamais! jusqu'à me donner une poupée, figure- toi. Oh! j'étais si humiliée, et si furieuse aussi, qu'à la fin, je me suis revêtée. Oui, je lui ai fait des reproches, j'ai pleuré. . . . Je ne me rappelle plus ce que je lui ai dit, mais c'était très dur, je t'assure; j'ai été méchante à mon tour, et je le voulais! Comment ai-je osé lui dire tout cela, par exemple, je n'en sais rien. Mais j'allais, j'allais! . . . C'était plus fort que moi. J'étais poussée par le désir, oh! mais un désir furieux, qu'il me regarde, qu'il m'écoute, par le besoin d'être quelqu'un pour lui, quelqu'un qui l'étonne, qui le blesse, qui l'irrite même, mais quelqu'un enfin, et non la pensionnaire idiote qu'il croyait connaître. Et puis, (b.) L'aigle de la montagne un jour dit au soleil: 'Pourquoi luire plus bas que ce sommet vermeil ! A quoi sert d'éclairer ces prés, ces gorges sombres, De salir tes rayons sur l'herbe dans ces ombres ! La mousse imperceptible est indigne de toi !' 'Oiseau !' dit le soleil, 'viens et monte avec moi !' L'aigle, avec le rayon s'élevant dans la nue, Vit la montagne fondre et baisse à sa vue. Et quand it eut atteint son horizon nouveau, A son œil confondu tout parut de niveau. 'Eh bien !' dit le soleil, tu vois, oiseau superbe, Si, pour moi, la montagne est plus haute que l'herbe ! Rien n'est grand ni petit devant mes yeux géants: La goutte d'eau me peint comme les océans : De tout ce qui me voit je suis l'astre et la vie. Comme le cedre altier, l'herbe me glorifie : J'y chauffe la fourmi ; des nuits j'y bois les pleurs, Mon rayon s'y parfume en traînant sur les fleurs.'",
+                  "question_type": "translation",
+                  "tags": ["french_literature", "translation", "poetry"],
+                  "source_text": {
+                    "canonical": "Il avait été méchant toute la journée, plus méchant que jamais! jusqu'à me donner une poupée, figure- toi. Oh! j'étais si humiliée, et si furieuse aussi, qu'à la fin, je me suis revêtée. Oui, je lui ai fait des reproches, j'ai pleuré. . . . Je ne me rappelle plus ce que je lui ai dit, mais c'était très dur, je t'assure; j'ai été méchante à mon tour, et je le voulais! Comment ai-je osé lui dire tout cela, par exemple, je n'en sais rien. Mais j'allais, j'allais! . . . C'était plus fort que moi. J'étais poussée par le désir, oh! mais un désir furieux, qu'il me regarde, qu'il m'écoute, par le besoin d'être quelqu'un pour lui, quelqu'un qui l'étonne, qui le blesse, qui l'irrite même, mais quelqu'un enfin, et non la pensionnaire idiote qu'il croyait connaître. Et puis,",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Write from memory a French version of the passage read out.",
+                  "question_type": "dictation",
+                  "tags": ["french_composition", "memory"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Translate into French : (a.) Many preach charity, but few practise it. (b.) Do you think an Englishman can ever learn to pronounce French well ! (c.) Do you know anyone who is really happy ! (d.) It would be better to stay here, but I must go away. (e.) She never does what she ought to do.",
+                  "question_type": "translation",
+                  "tags": ["french_composition"],
+                  "target_language": "French"
+                }
+              ]
+            },
+            {
+              "section_identifier": "II",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "5",
+                  "question_text": "(a.) Décrivez, en français, la maison que vous habitez ou bien Pécole que vous fréquentez. (b.) Écrivez une lettre à un ami français, l'invitant à passer chez vous les vacances prochaines. (c.) Give the chief classes of exception to the general rule that the French follows the Latin gender. Give an account for the genders of art, arbre, doute, joie, dit, fleur, choufleur. (d.) Account for the irregularities of verbs in -ir. Take as instants en tenir, courir, mourir, cueillir.",
+                  "question_type": "essay",
+                  "tags": ["french_composition", "grammar"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Honours",
+          "level_rank": 3,
+          "date": "30th June",
+          "time": "10 A.M. to 1 P.M.",
+          "duration_minutes": 180,
+          "instructions": "Candidates should answer the whole of Section I., and ONE (but not more than ONE) of the questions in Section II.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "I",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Translate into English :— (a.) Les trompettes sonnaient, la masse s'écrasa, d'abord au trot. Prosper se trouvait au premier rang, mais presque à l'extrémité de l'aile droite. Le grand danger est au centre, où le tir de l'ennemi s'acharne d'instinct. Lorsqu'on fut sur la crête du Calvaire et que l'on commença à descendre de l'autre côté, vers la vaste plaine, il aperçut très nettement, à un millier de mètres, les carrés prussiens sur lesquels on les jetait. D'ailleurs il trottait comme dans un rêve, il avait une légèreté, un flotte- ment d'être endormi, un vide extraordinaire de cervelle qui la laissait sans une idée. C'était la machine qui allait, sous une impulsion irrésistible. On répétait : 'Sentez la botte ! sentez la botte !' pour serrer les rangs le plus possible et leur donner une résistance de granit. Puis, à mesure que le trot s'accélérait, se changeait en galop enragé, les chasseurs d'Afrique poussaient à la mode arabe des cris sauvages qui affolaient leurs montures. Bientôt ce fut une course diabolique, un train d'enfer, ce furieux galop, ces hurlements féroces, que le crépitement des balles accompagnait d'un bruit de grêle, en tapant sur le métal, les gamelles, les bidons, le cuivre des uniformes et des harnais. Dans cette grêle passait l'ouragan de vent et de foudre dont le sol tremblait, laissant au soleil une odeur de laine brûlée et de fauves en sueur. (b.) Lorsque je serai mort, oh ! je vous en convie, Si vous vous rappelez une heure de ma vie, Amis, où d'amitié j'aie oublié la loi,— Oubliez-moi. Mais si quelqu'un de vous, entonnant ma louange, Vient à dire : Il n'est plus, celui dont l'âme étrange Parfois, pour consoler, avait des mots si doux,— Souvenez-vous. Si l'on vous dit : C'était un bizarre égoïste, Un damné misanthrope, un pédagogue triste, Pas plus qu'en son génie, en quelque autre il n'eut foi,— Oubliez-moi. Mais s'il en est un seul, qui, creusant mon histoire Vous dîse : O mes amis, respectons sa mémoire : Quand nous avions raisen, se moquait-il de nous !— Souvenez-vous. Si jamais quelque Hamlet, heurtant mes os livides, Dît : Hélas ! Yorick, pauvre crâne aux yeux vides ! Tu sonnais toujours creux quand on frappait sur toi,— Oubliez-moi. Si quelque autre, arrêtant le pied qui me condamne, Dit : Vous ne savez pas ce qui fut dans ce crâne ; Dieu cache la sagesse aux cervelles des fous, Souvenez-vous.",
+                  "question_type": "translation",
+                  "tags": ["french_literature", "translation", "poetry"],
+                  "source_text": {
+                    "canonical": "Les trompettes sonnaient, la masse s'écrasa, d'abord au trot. Prosper se trouvait au premier rang, mais presque à l'extrémité de l'aile droite. Le grand danger est au centre, où le tir de l'ennemi s'acharne d'instinct. Lorsqu'on fut sur la crête du Calvaire et que l'on commença à descendre de l'autre côté, vers la vaste plaine, il aperçut très nettement, à un millier de mètres, les carrés prussiens sur lesquels on les jetait. D'ailleurs il trottait comme dans un rêve, il avait une légèreté, un flotte- ment d'être endormi, un vide extraordinaire de cervelle qui la laissait sans une idée. C'était la machine qui allait, sous une impulsion irrésistible. On répétait : 'Sentez la botte ! sentez la botte !' pour serrer les rangs le plus possible et leur donner une résistance de granit. Puis, à mesure que le trot s'accélérait, se changeait en galop enragé, les chasseurs d'Afrique poussaient à la mode arabe des cris sauvages qui affolaient leurs montures. Bientôt ce fut une course diabolique, un train d'enfer, ce furieux galop, ces hurlements féroces, que le crépitement des balles accompagnait d'un bruit de grêle, en tapant sur le métal, les gamelles, les bidons, le cuivre des uniformes et des harnais. Dans cette grêle passait l'ouragan de vent et de foudre dont le sol tremblait, laissant au soleil une odeur de laine brûlée et de fauves en sueur.",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Translate the following, adding brief notes (in English or in French) on points of syntax, on differences between French and English idiom, or on any archaisms that occur : (a.) Alors on a envoyé chercher le médecin, il l'a fait mettre au lit, et il ne la quitte pas. (b.) A. Non....j'ai tort de vous dire....mon mari possède un travers affreux. B. Se livrerait-il aux alcools ! A. Non....mais il aime, il adore, il idolâtre les chevaux. (c.) Ses larmes n'auront plus de main qui les essuie ; Et ses cris innocents, portés jusques aux dieux, Iront contre sa mère irriter ses aieux. (d.) Vraiment vous me donnez un conseil salutaire Et devant qu'il soit peu je veux en profiter. (e.) Mais j'aurai trop de force ayant assez de cœur ; A qui venge son père il n'est rien impossible. (f.) Vous n'avez qu'une fille et moi je n'ai qu'un fils, Leur hymen nous peut rendre à jamais plus qu'amis : Faites-nous cette grâce, et l'acceptez pour gendre. (g.) Elle va prendre le plumeau, se met à cheval dessus, et galope à travers la chambre. (h.) Par précaution, le commandant avait voulu que les canotiers qui me mèneraient fussent armés et restassent là, tout le temps, avec moi. (i.) Quand nous eûmes déjeuné tous deux dans l'auberge la plus comme il faut, nous trouvâmes que la matinée d'hiver avait fait place à une belle journée de mai. (j.) Ayant tous attaché sur leurs épaules leur mouchoir, qu'ils venaient de laver, ils restaient gravement le dos au soleil pour le faire sécher.",
+                  "question_type": "translation",
+                  "tags": ["french_grammar", "syntax", "idioms"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Translate into French : (a.) It is of no use for you to complain of having been unjustly reprimanded. You ought not to have left your posts, even if you had been ordered to do so. (b.) It was very kind of you to think of me, but I have already more than I need. You had better go now; there is a gentleman waiting for you. (c.) Will you get me three francs worth of stamps next time you are at the post office !",
+                  "question_type": "translation",
+                  "tags": ["french_composition"],
+                  "target_language": "French"
+                }
+              ]
+            },
+            {
+              "section_identifier": "II",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "4",
+                  "question_text": "Explain how it is that many of the commonest Latin words are not represented in French, for instance, bellum (war) virum (man), amnem (river), perum (little), opem (bee). Give the actual French equivalents for the examples quoted, and explain their formation.",
+                  "question_type": "short_answer",
+                  "tags": ["french_etymology", "latin"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Translate the following passage into modern French, adhering as closely to the original as is consistent with modern usage: Ceste chose fu emprise et atriire a passer le jour de quaresme prenant, a la quel journee nous venimes au gui le Bedouin. Aussi come l'aube de jour aparoit, nous attirimes de tous poins, et quant nous fumes atirie, nous en alames ou flun, et furent nostre cheval a nou. Quant nous fumes ale jusques en mi lo flun, si trouvames terre, la ou nostre cheval prirerent pié; et seur la rive deu flun trouvames bien trois cens Sarrazins tous montés seur leur chevaux. Lors dis j'a ma gent: 'Seigneur, ne regardes qu'a main destre, et non mie a main senestre, pour ce que chascuns i tire, les rives sont mouilliees, et li cheval leur chieent seur les cors et les noient.'",
+                  "question_type": "translation",
+                  "tags": ["old_french", "translation", "joinville"],
+                  "source_text": {
+                    "canonical": "Ceste chose fu emprise et atriire a passer le jour de quaresme prenant, a la quel journee nous venimes au gui le Bedouin. Aussi come l'aube de jour aparoit, nous attirimes de tous poins, et quant nous fumes atirie, nous en alames ou flun, et furent nostre cheval a nou. Quant nous fumes ale jusques en mi lo flun, si trouvames terre, la ou nostre cheval prirerent pié; et seur la rive deu flun trouvames bien trois cens Sarrazins tous montés seur leur chevaux. Lors dis j'a ma gent: 'Seigneur, ne regardes qu'a main destre, et non mie a main senestre, pour ce que chascuns i tire, les rives sont mouilliees, et li cheval leur chieent seur les cors et les noient.'",
+                    "language": "Old French",
+                    "script": "Latin"
+                  },
+                  "target_language": "Modern French"
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Translate into French: (a.) You can easily guess by his accent that he was born on the wrong side of the Tweed. (b.) One would imagine oneself in the fifteenth century: everything looks so medieval. (c.) 'If it were done when 'tis done, then 'twere well It were done quickly.' (d.) 'He was a man, take him for all in all, I shall not look upon his like again.'",
+                  "question_type": "translation",
+                  "tags": ["french_composition", "shakespeare"],
+                  "target_language": "French"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Commercial French",
+      "subject_code": "CFR",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "Certificate",
+          "level_rank": 1,
+          "date": "29th June",
+          "time": "2 to 3.30 p.m.",
+          "duration_minutes": 90,
+          "instructions": "The whole of this Paper should be answered.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Translate into English: Buenos Ayres, le 2 Mars 1904. Messieurs Delacroix et Cie, Anvers. J'ai l'avantage de vous informer que je vous ai expédié par le navire 'Réaumur,' qui va mettre à la voile aujourd'hui à destination de votre port: 100 balles laine, 50 sacs café, 400 peaux d'agneau, dont vous trouverez ci- inclus les encamissements et la police d'assurance. Veuillez faire le placement de ces marehandises au mieux de mes intérêts. Selon les dernières nouvelles, les cafés et les laines réalisant de bons prix sur votre place. J'ai l'espoir qu'il en sera encore de même à l'arrivée de l'envoi dont il s'agit. Sous la date d'hier j'ai fourni sur vous une traite de Frs. 5,500, ordre X. et Cie., à 30 jours de vue, que je recommande à votre bon accueil. Je vous prie de vouloir bien m'expédier par le premier navire en partance pour cette ville. 10 pièces indienne, dessins variés, qualité et genre de l'échantillon ci-jointe, 100 kilos. fil de chanvre écru, 20 balles lin de Flandre blanc. 20 barriques vin de Bordeaux. Je m'en remets à vos bons soins accoutumés pour l'exécution de cet ordre. Agréez, Messieurs, mes salutations bien cordiales A. LEBLASC.",
+                  "question_type": "translation",
+                  "tags": ["commercial_french", "business_letter"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Reply in French to the above letter, acknowledging receipt of the documents, and saying that you take note of the shipment and that, upon the arrival of the vessel, you will do your best to obtain good prices for the goods; as regards the wool, however, your market is overstooked at present. Add that you have duly noted the draft, which will be honoured by you upon presentation, and, with regard to the order given in the letter, you will not fail to ship, by first opportunity, the goods asked for.",
+                  "question_type": "translation",
+                  "tags": ["commercial_french", "business_letter"],
+                  "target_language": "French"
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "(a.) Give the French equivalent of the following articles of commerce:—Pig-iron, wrought-iron, triplate, hardware, hides, lace, worsted yarns, chemical products. (b.) Give the English equivalent of the following French commerce terms:—cabotage, expedition en douane, camionnage, réglement d'arrivés, luxe d'escompte, coutage, reléré de compte, billet de com- plaisance.",
+                  "question_type": "short_answer",
+                  "tags": ["commercial_french", "business_terms"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Translate the following market report:— Paris, le 7 Mars 1904. Bles.—Au début les affaires sont assez animées, mais la tendance est calme, bien que les cours indiquent une légère dépréciation dans quelques cas. Pendant la séance on reste calme pour finir de même avec des vendeurs aux cours acheteurs de samedi pour le livrable, tandis que le courant est en baisse de 20 centimes. Huile de lin.—Rapproché lourd, éloigné calme; affaires des plus restreintes. On cote courant 47-25 à 47-50, avril 48, juillet/août 50 vendeurs. Spiritueux.—On ouvre raide et en hausse de 50 cent. à 1 fr. pour le livrable, mais, en clôture, on est plus calme avec une perte de 25 cent. sur les cours du début.",
+                  "question_type": "translation",
+                  "tags": ["commercial_french", "market_report"],
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "German",
+      "subject_code": "GER",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "Lower Grade",
+          "level_rank": 1,
+          "date": "23rd June",
+          "time": "2 to 4.30 P.M.",
+          "duration_minutes": 150,
+          "instructions": "To secure full marks, the whole of this Paper should be answered. Additional marks will be given for fair writing in the German character.",
+          "passage_for_dictation": {
+            "canonical": "A farmer near Potsdam, where the King of Prussia usually resides, had in his garden a tree from which he got most beautiful pears. The queen, on one of her drives, having tasted and admired the fruit, the farmer brought every year a basketful to the castle as a present to the king and queen. On one occasion he was led by a servant to a summer- house where the royal couple were sitting and talking together. As soon as they saw the fine pears, each of them took one and began to eat it. 'Won't you take one too?' asked the queen. The farmer took one, and then drew out his pocket- knife and carefully peeled it. 'We like to eat them as they are, they are so fine,' remarked the queen. 'Yes,' replied the honest rustic, 'but on the way one of them fell into the mud, and I don't know now which it was.'"
+          },
+          "sections": [
+            {
+              "section_identifier": "I",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Translate into English:— [German text about a village, children playing, a carriage, and a young girl saving a child from horses].",
+                  "question_type": "translation",
+                  "tags": ["german_literature", "translation"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Write from memory a German version of the passage read out.",
+                  "question_type": "dictation",
+                  "tags": ["german_composition", "memory"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Translate into German:— A poor widow, who lived in a small cottage at the edge of a wood, had three sons. One day when the eldest was about to go out to work, his mother gave him a piece of bread for his dinner. On his way he met an old woman who asked him for some bread. He gave her half, and she thanked him and went on her way. At noon, when he was hungry and sat down to eat, he found that the bread had turned into gold. The same thing happened to his two brothers, who likewise gave away their bread to the poor old woman.",
+                  "question_type": "translation",
+                  "tags": ["german_composition", "narrative"],
+                  "target_language": "German"
+                }
+              ]
+            },
+            {
+              "section_identifier": "II",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "4",
+                  "question_text": "Give the nominative and genitive singular, and the nominative plural, with the definite article, of the German for any ten of these: - beam, cottage, road, wood, forest, story, answer, bread, knife, beast, sheep, goose, hen, horse, fox, wolf.",
+                  "question_type": "short_answer",
+                  "tags": ["german_grammar", "nouns"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Decline the German for (singular and plural) good bread, this poor widow, my only son.",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["german_grammar", "declension"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Write out the present and imperfect indicative of the verb sehen, and the imperative of geben, nehmen, essen, trinken.",
+                  "question_type": "short_answer",
+                  "tags": ["german_grammar", "verbs"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Translate into German:— (1) He has taken away my book. (2) I see him every day. (3) Give me some bread, please. (4) Come to me, my child. (5) How old are you? (6) What is the matter with you?",
+                  "question_type": "translation",
+                  "tags": ["german_composition"],
+                  "target_language": "German"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "23rd June",
+          "time": "2 to 5 P.M.",
+          "duration_minutes": 180,
+          "instructions": "The whole of this Paper should be answered, and the German script used at least in the passage for translation into German.",
+          "passage_for_dictation": {
+            "canonical": "A farmer near Potsdam, where the King of Prussia usually resides, had in his garden a tree from which he got most beautiful pears. The queen, on one of her drives, having tasted and admired the fruit, the farmer brought every year a basketful to the castle as a present to the king and queen. On one occasion he was led by a servant to a summer- house where the royal couple were sitting and talking together. As soon as they saw the fine pears, each of them took one and began to eat it. 'Won't you take one too?' asked the queen. The farmer took one, and then drew out his pocket- knife and carefully peeled it. 'We like to eat them as they are, they are so fine,' remarked the queen. 'Yes,' replied the honest rustic, 'but on the way one of them fell into the mud, and I don't know now which it was.'"
+          },
+          "sections": [
+            {
+              "section_identifier": "I",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Translate into English:— [German passage about a village, a carriage, and a young girl saving a child from horses].",
+                  "question_type": "translation",
+                  "tags": ["german_literature", "translation"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Write from memory a German version of the passage read out.",
+                  "question_type": "dictation",
+                  "tags": ["german_composition", "memory"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Translate into German:— An Indian story tells of an old king who had a beautiful young wife, and offered a high reward if anyons would make him young again. A strange physician who had heard of this came and assured the king that he could do this, if he would stay with him alone in an underground chamber for six months, living solely on food which he would prepare for him. No one was more delighted than the foolish monarch. When the two had thus lived together for some weeks, the wicked man gave the king poison, and threw the corpse into an old well. He then procured a young man who looked somewhat like the dead king, and made him acquainted with all the circumstances of the king's life and the royal household. In the sixth month he allowed people about the court day after day to come to the door of the secret room and witness from the distance the king's genital change of look. At last he led the young queen herself down, opened the door, and, taking her up to the would-be king, said, 'Behold, gracious lady, your noble husband young again, and worthy of your divine beauty.'",
+                  "question_type": "translation",
+                  "tags": ["german_composition", "narrative"],
+                  "target_language": "German"
+                }
+              ]
+            },
+            {
+              "section_identifier": "II",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "4",
+                  "question_text": "Give the 3rd person singular of present and perfect indicative, and of imperfect subjunctive of verfaren, Ewelfaren, bergen (double forms in some tenses), abturan, fih entiffen. Also the familiar 2nd person singular of imperfect indicative, and of imperative; and the infinitive with g, of befefen, burcfefen, Ewernfena, cirefden (double forms), fih befefen.",
+                  "question_type": "short_answer",
+                  "tags": ["german_grammar", "verbs"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Mention nouns (with the definite article and meaning) connected with any ten of these verbs: - reten, berren, tenen, telen, jagen, fiden, fiden, siften, fiten, burfen, mifen, mifen, wifen, wifen.",
+                  "question_type": "short_answer",
+                  "tags": ["german_etymology", "word_families"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Show, by examples, what German letters correspond regularly to the English dental f, th, d, as initial, medial, and final letters of words.",
+                  "question_type": "short_answer",
+                  "tags": ["german_phonology", "sound_correspondence"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Translate into German: (a.) You ought not to have believed what he told you about this matter. (b.) When the wretched man was caught near the place he said he had not done it. (c.) Though they asserted that they had seen the sea- serpent, I think they were mistaken. (d.) Would you have given me a glass of water if I had asked you for it? (e.) Many brave men have lost their lives on the battlefield for their country.",
+                  "question_type": "translation",
+                  "tags": ["german_composition"],
+                  "target_language": "German"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Honours",
+          "level_rank": 3,
+          "date": "23rd June",
+          "time": "2 to 5 P.M.",
+          "duration_minutes": 180,
+          "instructions": "The whole of this Paper should be answered, and the German script used, at least in the passage for composition.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "I",
+                  "question_text": "Translate into German:— That night Charles Darnay sat up late, and wrote two fervent letters; one was to his wife, explaining the strong obligation he was under to go to Paris, and showing her at length the reasons that he had for feeling confident that he would become involved in no personal danger there; the other was to the Doctor, confiding Lucie and their dear child to his care, and dwelling on the same topics with the strongest assurances. To both he wrote that he would despatch letters, in proof of his safety, immediately after his arrival. It was a hard day, that day of being among them, with the first reservation of their joint lives on his mind. It was a hard matter to preserve the innocent deceit of which they were profoundly unsuspicious. But an affectionate glance at his wife, so happy and busy, made him resolute not to tell her what impended, though he had been half moved to do it, and the day passed quickly. Early in the evening he embraced her and her scarcely less dear namesake, pretending that he would return by- and- by, and so he emerged into the heavy mist of the heavy streets, with a heavier heart. The unseen force was drawing him fast to itself now, and all the tides and winds were setting straight and strong towards it. He left his two letters with a trusty porter to be delivered half- an- hour before midnight and no sooner; took horses for Dover, and began his journey. 'For the love of Heaven, of justice, of generosity, of the honour of your noble name!' was the poor prisoner's cry with which Charles strengthened his sinking heart, as he left all that was dear on earth behind him, and floated away for the Loudstone Rock.",
+                  "question_type": "translation",
+                  "tags": ["german_composition", "dickens"],
+                  "target_language": "German"
+                },
+                {
+                  "question_number": "II",
+                  "question_text": "Write a German essay on one of the following subjects: 1. Heine Tiefbings- Jefebsfüggung. 2. Wilhelm Tull. 3. Robert Grant.",
+                  "question_type": "essay",
+                  "tags": ["german_composition", "essay"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Commercial German",
+      "subject_code": "CGE",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "Certificate",
+          "level_rank": 1,
+          "date": "29th June",
+          "time": "4 to 5.30 P.M.",
+          "duration_minutes": 90,
+          "instructions": "The whole of this Paper should be answered.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Translate into English:- Eenden, den 25. Ctherber 189u. Soren. Bombap. Wier mehnen Weug auf unfer letete Echeriben vom 11. b. M., weven wir Kepie beichliflen, und find leitden ohne Iere Macheriten. Sreute berhren wir uns, Shen be Abendung ber juzifhen uns verlen barten Konfigination von 20 Balen gelartede Baumwolgarn per Dampfer 'Antelope' anzuigelen, verber Ete in ber Beilage Renonfemente und Safture empfangen. Den Betrag ber letteren haben wir Shen mit 2012 13 0 auf Konfiginatione Konto belaftet. Wir hoffen, baf biefe Gendung noch rechtzeitig bruben anfommt, um von ber augenbildlich gantigen Konjunktur Mugen ziehen zu lennen. Wer empfehlen Shen auch den Verlauf je rach als moglich per Safta verzu- nctmen, leibt menn Cie 2- 3/ und unter Safturenwert nehmen mibien, und uns fur den Griefs sofort auf Lenden zu beten. Unter Mafkts bringt Shen wabfchindh Aberhanna uber Shere lefte Procluttenlendung. Jazwifhen zichnen wir, Dodachungstool, Gefehih u. Co.",
+                  "question_type": "translation",
+                  "tags": ["commercial_german", "business_letter"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Answer in German the foregoing letter, acknowledging receipt of the documents, and saying that you duly note the instructions given with reference to the consignment, which, upon arrival, shall have your best attention. Make any further remarks you think necessary.",
+                  "question_type": "translation",
+                  "tags": ["commercial_german", "business_letter"],
+                  "target_language": "German"
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Translate the following market report:- Probluttenmatterbricht. Beigen.- In ber abgelaufen Wobe tenne fih be fehre Eenden nibt behaupten, be einreifes Amerika wiber fihtere Surseidahane melber, und anberfeits bie Zmpottlinder fih fehr juzidhaftenn verbieten und forr- fuhren, them geringen Seberf aus ber fihrenfumenden Partien, bie nach wie vor erheblich unere Parität ber fihfen Wartte abgefohen wurthen, ju beden. Soggen mor verng verlangt, bofh fomnte man fih noch nicht entfidieben, bie verliegenben Gebote von M. 104 bi 107 je nach Gewicht zu abgepieren. Gerthe fahmichte fih wiber ab; cfl. Damburg erjichte M. 80j Kaffie. Dafet treh befferer Nachfrage fih ben Kenfum auf Eiefrung trige. Mais fihnoh. Rubbel beharpeet. Gpiritus nicht gehandelt.",
+                  "question_type": "translation",
+                  "tags": ["commercial_german", "market_report"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "(a.) Explain in English the following German commercial terms:- Engrogefefdift, Bruttogewinn, Geltwafhrung, Gafligteite termin, Wetterbietopital, Belverem. (b.) Give the German equivalent of :- Bookkeeping by double entry, Profit and Loss Account, Government Securities, Board of Directors, Marine Insurance, Protection or Free Trade.",
+                  "question_type": "short_answer",
+                  "tags": ["commercial_german", "business_terms"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "(a.) Translate into English the following sentences :- (1.) Sier fehn uns nach einer fferen Tnlage um. (2.) Die Anmeldung ist an ben Sntaber zaitbar. (3.) Sier liegt viel Oettereut aufsprichert. (4.) Der Rette-Gertrag laut Rettsfesetzung beifaft sich auf 50.000. (5.) Dies fchigt nicht in unser Saft. (b.) Translate into German :- (1.) The bills of lading must be endorsed by your firm. (2.) Please answer by return of post. (3.) Terms cash, less 2% per cent. discount. (4.) Sold under cost price. (5.) The enclosed extract of account current to date shows a balance of 100 marks in your favour.",
+                  "question_type": "translation",
+                  "tags": ["commercial_german", "business_terms"],
+                  "target_language": "German"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Spanish",
+      "subject_code": "SPA",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "Certificate",
+          "level_rank": 1,
+          "date": "27th June",
+          "time": "2 P.M. to 5 P.M.",
+          "duration_minutes": 180,
+          "instructions": "The whole of this Paper should be answered. Candidates will not be allowed to pass unless they reach the necessary standard both in composition and in translation.",
+          "passage_for_dictation": {
+            "canonical": "A rich merchant having lost his purse containing a large sum of money, advertised that he would give half the contents to whoever returned it to him. A workman found the purse and brought it to the merchant. The latter, however, refused to pay the reward, pretending that, besides the money, there had been in the purse a precious stone, which was now missing. Thereupon the workman went to the judge, who summoned the merchant and said to him: 'You say that, besides the money, there was a precious stone in the purse you lost, consequently the purse found cannot be yours, and, if the owner of it be not found, it must become the property of the workman.'"
+          },
+          "sections": [
+            {
+              "section_identifier": "I",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Translate into English :- (1.) Grandiosa y digna del portentoso hecho que la motivaba fue la recepción que obtuvo Cristóbal Colón en Barcelona, corte entonces de los Reyes Católicos. Desde el momento que llegó á Palos y se extendió por España la noticia de aquel descubri- miento sin igual, produjose en todos los ánimos un movimiento de asombro. Sevilla, donde se trasladó Colón inmediatamente, le recibió con vítores y aplausos, y cuantas poblaciones hubo de visitar aquel hombre extraordinario proligáronle á porfia felicitaciones y agasajos. Colón había dato noticia á los Reyes de su descubrimiento y llegada á la Península, y no hay que decir que era esperado con ansiedad por los monarcas, que veían ensanchados sus dominios á tan poca costa y dilatados los horizontes de la fe por los confines de un nuevo mundo. Su entrada en la capital se ha comparado á las entradas triunfantes de los conquistadores romanos en la que fué señora del mundo, y con razón bastante, pues ninguna de las conquistas de aquellos tiempos puede compararse en audacia, en riesgos y en fortuna á la que acababa de conseguir el ilustre genoves con un centenar de españoles. (2.) DON LUIS Y DON MANUEL. Don Luis—No sigamos más adelante; mi madre y mi hermana han salido á dar un paseo hasta Atocha y facilmente pudieramos encontrarlas. Don Manuel—Y eso y que importa? D. L.—Mucho, si hemos de llevar á cabo lo que he propuesto á Vd. D. M.—Y Con que tú te empieñas en que demos ese chasco a mi hermana! D. L.—Sí, tío; él sólo puede curarla de la necia manía que la pone en ridículo. D. M.—También yo tengo deseos vivísimos de que mi hermana deje de ser el juguete de todos los petimetres de Madrid y de asegurar al mismo tiempo la felicidad de mi sobrina; pero siento en el alma que hayamos de apelar á una farsa ridícula para escarmentarla. D. L.—Y qué otro remedio más eficaz podríamos hallar! Se trata de casar á mi hermana Isabel con un joven de mérito que la adora ciegamente; mi madre no parece hacer muchos esfuerzos para que esta boda se verifique; por el contrario, no piensa en otra cosa más que en extraviar la razón de su hija, haciéndola perder su amable sencillez con locos y pueriles devaneos. D. M.—Efectivamente, sí, son justísimos tus temores; piensas con tanta madurez como un anciano y quiero por lo mismo darte gusto.",
+                  "question_type": "translation",
+                  "tags": ["spanish_literature", "translation", "history", "dialogue"],
+                  "source_text": {
+                    "canonical": "Grandiosa y digna del portentoso hecho que la motivaba fue la recepción que obtuvo Cristóbal Colón en Barcelona, corte entonces de los Reyes Católicos. Desde el momento que llegó á Palos y se extendió por España la noticia de aquel descubri- miento sin igual, produjose en todos los ánimos un movimiento de asombro. Sevilla, donde se trasladó Colón inmediatamente, le recibió con vítores y aplausos, y cuantas poblaciones hubo de visitar aquel hombre extraordinario proligáronle á porfia felicitaciones y agasajos. Colón había dato noticia á los Reyes de su descubrimiento y llegada á la Península, y no hay que decir que era esperado con ansiedad por los monarcas, que veían ensanchados sus dominios á tan poca costa y dilatados los horizontes de la fe por los confines de un nuevo mundo. Su entrada en la capital se ha comparado á las entradas triunfantes de los conquistadores romanos en la que fué señora del mundo, y con razón bastante, pues ninguna de las conquistas de aquellos tiempos puede compararse en audacia, en riesgos y en fortuna á la que acababa de conseguir el ilustre genoves con un centenar de españoles.",
+                    "language": "Spanish",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Translate into Spanish:— Upon arriving at Seville I hired an empty house, where I purposed to reside for some months. It stood in a solitary situation, occupying one side of a small square. It was built quite in the Andalusian style with a court-yard, in the middle of which was a small fountain well supplied with water. The house itself was large and contained room for at least five times the number of persons who were about to occupy it. Such was the place where, after providing myself with some furniture, I took up my abode with my servant and my two horses. I was fortunate in the possession of these animals, inasmuch as it afforded me an opportunity of enjoying to a greater extent the beauties of the surrounding country.",
+                  "question_type": "translation",
+                  "tags": ["spanish_composition", "narrative"],
+                  "target_language": "Spanish"
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Write from memory a Spanish version of the passage read out.",
+                  "question_type": "dictation",
+                  "tags": ["spanish_composition", "memory"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "II",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "4",
+                  "question_text": "Write (in full) the present and past definite tenses of the following verbs:—Ir, andar, traer, querer. Give the gerund of restir, ir, dormir, traer, and the past participle of poner, volcer, descubrir, imprimir.",
+                  "question_type": "short_answer",
+                  "tags": ["spanish_grammar", "verbs"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Form short sentences showing the use of the following pronouns in Spanish:—Alguien, cada uno, cuyo, lo cual.",
+                  "question_type": "short_answer",
+                  "tags": ["spanish_grammar", "pronouns"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "(a) Translate into English the following idiomatic expressions:— (1. No nos hace falta nada. (2. No dejo Vd. de hacerlo. (3. La caja tiene tres pies de alto y diez pulgadas de ancho. (4. Diviertete con tal que cumplas con tu obligación. (5. No quiero meterme en negocios agenos. (6. Llegue sobre el anochecer. (b) Translate into Spanish:— (1. Please don't do it again. (2. When he goes away let him leave his address. (3. If I had known sooner I should have sent you the money. (4. He is long in coming. (5. What day of the month is it? (6. Tell him to mind his own business.",
+                  "question_type": "translation",
+                  "tags": ["spanish_idioms", "composition"],
+                  "target_language": "Spanish"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Arithmetic",
+      "subject_code": "ARI",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Lower Grade",
+          "level_rank": 1,
+          "date": "22nd June",
+          "time": "10 A.M. to 11.30 A.M.",
+          "duration_minutes": 90,
+          "instructions": "All the work must be shown, and such explanation added as is required to indicate the methods adopted. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through misapprehension as to what is really required. Additional marks will be given for neatness, arrangement, and style.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "A newspaper consists of 10 pages, each of which contains 7 columns with 185 lines in each column. If there be, on an average, 9 words in each line and 4 letters in each word, find as nearly as possible the number of letters in the whole newspaper.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "multiplication"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "What is a prime number? Find which of the following numbers are prime, and express the others as products of prime numbers: 143, 151, 287, 307, 323, 525.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "prime_numbers"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "A firm fails and pays 13x. 4d. in the pound on debts amounting to £17420 10s. 6d. If the expenses of liquidation amounted to £185 14x. 4d., find the value of the assets.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "bankruptcy"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Simplify (1) \\(\\frac{1}{2} +\\frac{3}{2} -\\frac{1}{2}\\) (1-5) of (2-5) (2) \\(\\frac{3}{2}\\) of a ton + \\(\\frac{1}{2}\\) of a cwt. - \\(\\frac{3}{2}\\) of a quarter avoirdupois.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "fractions", "measurement"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "I bought a sack of potatoes, but found that \\(\\frac{3}{2}\\) were bad and had to be thrown away; I set aside \\(\\frac{3}{2}\\) of the remainder for planting; find what fraction of the sackful remained for other purposes.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "fractions"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "State and prove the rule for the multiplication of two decimal numbers. Simplify (1) \\(4\\cdot 93\\times 3\\cdot 571\\times 1000.\\) (2) \\((0005)^2\\div (002)^2.\\)",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "decimals"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "If, during the present year 1904, a man were to receive 25s. per week for 50 weeks' work, and were to spend, during the whole year, average sums of 1s. 1d. per day for food, 8s. 9d. per week for lodgings, and 29s. per month for other expenses; how much would he save?",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "savings"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "If 20 square inches be taken as equal to 129 square centimetres express a square yard as a decimal fraction of a square meter, correct to the nearest digit in the third significant figure.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "conversion"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "22nd June",
+          "time": "10 A.M. to 11.30 A.M.",
+          "duration_minutes": 90,
+          "instructions": "All the work must be shown, and such explanation added as is required to indicate the methods adopted. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through misapprehension as to what is really required. Additional marks will be given for neatness, arrangement, and style. Algebraical symbols may be used, if properly explained.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Six months working of a tramway showed a return of 314464 passengers carried at an average fare of 1d. If the profits were 4314.4.7d., find to two decimal places the percentage of receipts absorbed by expenses.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "percentage"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Give a short account of the metric system of weights and measures. Name some of the advantages which the metrical system possesses over our present system. If a cubic decimetre be 2201 of a gallon, find to the nearest gallon how many gallons are contained in a cistern 3-15 metres long by 1-85 metres broad, when the depth is 49 centimetres.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "metric_system", "volume"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Explain what is meant by a prime number. Find all the prime numbers between 180 and 215, showing clearly how you obtain your results.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "prime_numbers"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Obtain the following values, correct to 3 decimal places, without unnecessary calculation: (1) 628-875037 \\(\\times 5 = 963855\\) (2) 157221-4971-14.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "multiplication", "division"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "A cylinder measures 6 inches in height and 3 in breadth; find its total surface in square inches, correct to 2 decimal places, assuming that the area of a circle is \\(\\frac{1}{2}\\) of the square on its radius, and that its circumference is \\(\\frac{1}{2}\\) of its diameter.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "cylinder", "surface_area"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "On January 1st \\(\\mathcal{A}\\) started in business with a capital of £8000. On May 1st \\(B\\) joined him as a partner contributing £7000 on the understanding that \\(\\mathcal{A}\\) received 20 per cent. of the profits, in lieu of salary as manager, in addition to his share as partner. If the profits on 31st December were £1330, how much should each receive?",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "partnership", "profit_sharing"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "A man borrows £12000 and undertakes to repay it with compound interest in 2 equal payments at the end of one and two years. If the rate of interest be 5 per cent. payable annually, find the amount of each payment to the nearest shilling.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "compound_interest"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Algebra",
+      "subject_code": "ALG",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Lower Grade",
+          "level_rank": 1,
+          "date": "22nd June",
+          "time": "3 p.m. to 4.30 p.m.",
+          "duration_minutes": 90,
+          "instructions": "All the work must be shown, and such explanation added as is required to indicate the methods adopted. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through misapprehension as to what is really required. Additional marks will be given for neatness, arrangement, and style.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "What do \\(a + b\\) and \\(ab\\) mean respectively? If \\(a\\) and \\(b\\) are both whole numbers, prove that \\(a + b = b + a\\), and show by a diagram that \\(ab = ba\\).",
+                  "question_type": "proof",
+                  "tags": ["algebra", "definitions"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Divide \\(2x^{4} + 27y^{4} - 5x^{2}y - 24x^{2}y^{2}\\) by \\(x^{2} - 9y^{2} - 3xy\\).",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "division"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Simplify [expression]",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "simplification"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Brine is formed by dissolving \\(p\\) pounds of salt in \\(q\\) pounds of water; how many pounds of salt are there in \\(q\\) pounds of brine?",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "word_problem"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Solve the equations [equations]",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "linear_equations"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "A party of boys wished to divide some apples, and found that if each took 3, there were 4 apples over, but that if each took 4, only one apple was left for the last boy. How many boys and how many apples were there?",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "word_problem"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "(1) Solve the equation \\(\\frac{x^2}{3} +\\frac{z}{15} = 272\\), verifying both solutions. (2) Solve the simultaneous equations \\(\\frac{1}{2} x - \\frac{1}{2} y = \\frac{1}{2} x + \\frac{1}{2} y = \\frac{1}{2} r\\)",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "quadratic", "simultaneous"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "22nd June",
+          "time": "3 p.m. to 4.30 p.m.",
+          "duration_minutes": 90,
+          "instructions": "All the work must be shown, and such explanation added as is required to indicate the methods adopted. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through misapprehension as to what is really required. Additional marks will be given for neatness, arrangement, and style.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Express \\(x^{3} - 7x^{2} + 18z - 14\\) in the form \\(A(x + 3)^{3} + B(x - 3)^{3} + C(x - 3) + D.\\)",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "polynomial_expansion"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "If \\(\\mathcal{A} = B + C\\) where \\(\\mathcal{A}, B, C\\) are integral expressions in powers of \\(\\mathcal{X}\\) prove that the G.C.M. of \\(\\mathcal{A}\\) and \\(B\\) is also the G.C.M. of \\(B\\) and \\(C\\). Find the G.C.M. of \\(x^{3} - 3x^{4} + x^{5} - 5x - 12\\) and \\(x^{3} - 5x - 12\\)",
+                  "question_type": "proof",
+                  "tags": ["algebra", "hcf"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "z76 is a number of 3 digits such that its square ends in the digits z76; find z.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "number_theory"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Solve the equations [radical and rational equations]",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "radical_equations"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "How may two homogeneous equations of the second degree in two variables be solved? For a certain railway journey the first class fare is z shillings and the second class y shillings. If z - y people travel first class and z + y people travel second class, and if the sums received for the first class and second class fares be 2.8s. and 8 respectively, find the number travelling in each class.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "word_problem"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Prove that the arithmetic mean of two quantities cannot be less than their geometric mean, and that the harmonic mean cannot be greater than the geometric mean. The arithmetic mean of two quantities is 1, and the geometric mean is 1; find the harmonic mean.",
+                  "question_type": "proof",
+                  "tags": ["algebra", "means"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Honours",
+          "level_rank": 3,
+          "date": "22nd June",
+          "time": "3 p.m. to 4.30 p.m.",
+          "duration_minutes": 90,
+          "instructions": "All the work must be shown, and such explanation added as is required to indicate the methods adopted. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through misapprehension as to what is really required. Additional marks will be given for neatness, arrangement, and style. Candidates may answer six questions only, namely, Nos. 1, 2, 3, and one of the alternatives in each of Nos. 4, 5, 6.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Find the number of sets of \\(r\\) things which can be formed out of \\(n\\) different things. Show that the number of ways in which \\(a\\) dots and \\(b\\) strokes can be arranged in a line, is equal to the number of homogeneous products of degree \\(a\\) which can be formed with \\(b + 1\\) letters. Hence find how many symbols can be formed, each containing 4 dots and 2 strokes.",
+                  "question_type": "proof",
+                  "tags": ["algebra", "combinations"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Establish the Binomial Theorem for a positive integral index. Prove that the coefficients of the expansion of \\((z + a)^{n + 1}\\) can be obtained from those of \\((z + a)^{n}\\) by addition in pairs. If \\(C_{r}\\) represent the coefficient of \\(z^{r}\\) in the expansion of \\((1 + x)^{n}\\) and if \\(s< r\\) prove that [identity], verifying in the case when \\(n = 8\\) \\(r = 5\\) \\(s = 3\\)",
+                  "question_type": "proof",
+                  "tags": ["algebra", "binomial_theorem"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Prove that an algebraic proper fraction, whose denominator consists of non-repeated linear factors, can be resolved into partial fractions, and find expressions for their numerators. Resolve into partial fractions (1) \\(\\frac{1}{(z + 1)^2 (z^2 + 1)^2}\\) (2) \\(\\frac{z}{(z - a)(z - b)}\\).",
+                  "question_type": "proof",
+                  "tags": ["algebra", "partial_fractions"]
+                },
+                {
+                  "question_number": "4a",
+                  "question_text": "Solve the equations [radical and simultaneous equations]",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "simultaneous_equations"]
+                },
+                {
+                  "question_number": "4b",
+                  "question_text": "Draw the graph of the function \\(y = x + \\frac{1}{x^2}\\). Hence find to two decimal places the real root of the equation \\(x^{2} + 1 = x.\\)",
+                  "question_type": "essay",
+                  "tags": ["algebra", "graphing"]
+                },
+                {
+                  "question_number": "5a",
+                  "question_text": "Prove that the arithmetic, geometric and harmonic means of any two quantities are in descending order of magnitude. Find three numbers in geometric progression, which, if increased by 4, 8, 8, are again in geometric progression, but with a common ratio less by unity than that of the original progression.",
+                  "question_type": "proof",
+                  "tags": ["algebra", "progressions"]
+                },
+                {
+                  "question_number": "5b",
+                  "question_text": "If there be any number of positive quantities which vary in such a manner that their sum remains the same, prove that their product is greatest when all the quantities are equal. Find what values of \\(x\\) and \\(y\\) make the expression \\((x + y)(a - x)(b - y)\\) a maximum, all the quantities being positive.",
+                  "question_type": "proof",
+                  "tags": ["algebra", "maxima_minima"]
+                },
+                {
+                  "question_number": "6a",
+                  "question_text": "Show that if a rational integral function of \\(x\\) vanishes when \\(x = a + b i\\), it will also vanish when \\(x = a - b i\\), provided all its coefficients are real. Extract the square root of \\(i\\), and resolve \\(x^{2} + 1\\) into its real quadratic factors.",
+                  "question_type": "proof",
+                  "tags": ["algebra", "complex_numbers"]
+                },
+                {
+                  "question_number": "6b",
+                  "question_text": "The terms of an infinite series are alternately positive and negative, each term being numerically less than the preceding; prove that the series is convergent. Prove that the series \\(1 - \\frac{z}{2} +\\frac{z^{3}}{3} -\\frac{z^{3}}{4} +\\dots\\) is convergent for all values of \\(z\\) between 1 and - 1; and examine whether it is convergent for these limiting values.",
+                  "question_type": "proof",
+                  "tags": ["algebra", "series", "convergence"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Geometry",
+      "subject_code": "GEO",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Lower Grade",
+          "level_rank": 1,
+          "date": "22nd June",
+          "time": "12 Noon to 2 P.M.",
+          "duration_minutes": 120,
+          "instructions": "All ordinary symbols and contractions are allowed. All the steps of the proofs must be given, and in all cases it must be clearly shown on what assumptions the demonstrations are based. All figures should be drawn accurately with ruler and compasses. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through misapprehension as to what is really required. Additional marks will be given for good style, neatness, and accuracy. Candidates should give about one hour to each part of the paper, and should answer seven questions, four in A and three in B.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "A",
+              "min_questions_to_attempt": 4,
+              "questions": [
+                {
+                  "question_number": "A 1",
+                  "question_text": "Bisect a given angle, giving the construction and the proof.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "construction", "angle_bisector"]
+                },
+                {
+                  "question_number": "A 2",
+                  "question_text": "O is a point within the triangle ABC. Prove (1) that the angle BOC is greater than the angle BAC, (2) that OB and OC are together less than AB and AC.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "triangle", "inequalities"]
+                },
+                {
+                  "question_number": "A 3",
+                  "question_text": "Show how to describe a square equal to a rectangle whose sides are 2 and 3 inches in length, respectively. Measure the side of the square, and verify your result arithmetically.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "construction", "area"]
+                },
+                {
+                  "question_number": "A 4",
+                  "question_text": "Prove that the opposite angles of a quadrilateral inscribed in a circle are together equal to two right angles. Enunciate and prove the converse of this proposition.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "circle", "cyclic_quadrilateral"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "B",
+              "min_questions_to_attempt": 3,
+              "questions": [
+                {
+                  "question_number": "B 1",
+                  "question_text": "Construct a quadrilateral ABCD, having given AB = 5 centi- metres, BC = CD = DA = 4 centimetres, AO = 6 centimetres. Measure the length of BD. Describe a circle about ABC and measure its radius.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "construction", "quadrilateral"]
+                },
+                {
+                  "question_number": "B 2",
+                  "question_text": "ABCD is a parallelogram, and PQ is a straight line through A, which does not meet the parallelogram. Prove that the perpendicular drawn from C to PQ is equal to the sum of the perpendiculars drawn from B and D to PQ.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "parallelogram", "perpendiculars"]
+                },
+                {
+                  "question_number": "B 3",
+                  "question_text": "Prove that the straight line joining the mid points of two sides of a triangle is parallel to the third side. From a point A inside a circle a straight line is drawn to meet the circle in P; find the locus of the mid point of AP.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "triangle", "midpoint", "locus"]
+                },
+                {
+                  "question_number": "B 4",
+                  "question_text": "Two circles have a common chord AB, and PAQ is a double chord drawn through A. If the tangents at P and Q meet in T, prove that a circle can be described about the quadrilateral TPQ.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "circle", "tangents", "concyclic"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "22nd June",
+          "time": "12 Noon to 2 P.M.",
+          "duration_minutes": 120,
+          "instructions": "All ordinary symbols and contractions are allowed. All the steps of the proofs must be given, and in all cases it must be clearly shown on what assumptions the demonstrations are based. All figures should be drawn accurately with ruler and compasses. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through misapprehension as to what is really required. Additional marks will be given for good style, neatness, and accuracy. Candidates should give about one hour to each part of the paper, and should answer seven questions, four in A and three in B.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "A",
+              "min_questions_to_attempt": 4,
+              "questions": [
+                {
+                  "question_number": "A 1",
+                  "question_text": "Show how to construct a square equal to a given rectangle whose sides are 3 and 5 cm. Measure the side of the square found by your construction, and verify your result arithmetically.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "construction", "area"]
+                },
+                {
+                  "question_number": "A 2",
+                  "question_text": "If a straight line be a tangent to a circle, and a chord be drawn from the point of contact, prove that the angles which the chord makes with the tangent are equal to the angles in the alternate segments of the circle.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "circle", "tangent", "alternate_segment"]
+                },
+                {
+                  "question_number": "A 3",
+                  "question_text": "If an angle of a triangle be bisected, and the bisector be produced to meet the opposite side, prove that the square on the bisector, together with the rectangle contained by the segments of the side, is equal to the rectangle contained by the sides containing the angle.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "triangle", "angle_bisector"]
+                },
+                {
+                  "question_number": "A 4",
+                  "question_text": "If a given straight line be perpendicular to each of three concurrent straight lines at their point of intersection, prove that these three lines are in one plane.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "3d", "planes"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "B",
+              "min_questions_to_attempt": 3,
+              "questions": [
+                {
+                  "question_number": "B 1",
+                  "question_text": "Construct a rectangle equal to the square on a line of length a such that its perimeter may be equal to four times a line of length b. What limit is there to the size of b in order that this may be possible? Show that if z be the length of a side of the rectangle, this problem is equivalent to the solution of the equation \\(z^{2} - 2bz + a^{2} = 0.\\)",
+                  "question_type": "proof",
+                  "tags": ["geometry", "construction", "rectangle"]
+                },
+                {
+                  "question_number": "B 2",
+                  "question_text": "A quadrilateral is inscribed in a circle; and has also a circle inscribed in it, which touches its sides taken in order at the points \\(P, Q, R, S\\). Prove that \\(PR\\) is at right angles to \\(QS\\).",
+                  "question_type": "proof",
+                  "tags": ["geometry", "circle", "quadrilateral", "perpendicular"]
+                },
+                {
+                  "question_number": "B 3",
+                  "question_text": "Describe a circle with centre \\(A\\) and with radius \\(AB = 1\\) inch, produce \\(AB\\) to \\(C\\) so that \\(BC = \\frac{1}{2}\\) inch, draw \\(CD\\) perpendicular to \\(AC\\). Find a point \\(P\\) in \\(CD\\) such that the tangents drawn from \\(P\\) to the circle may contain an angle of \\(60^{\\circ}\\). Measure the length of \\(PC\\).",
+                  "question_type": "proof",
+                  "tags": ["geometry", "circle", "tangents", "construction"]
+                },
+                {
+                  "question_number": "B 4",
+                  "question_text": "\\(ABCD\\) is a plane quadrilateral, and \\(O\\) is a point outside the plane. \\(OA, OB, OC, OD\\) are divided in \\(P, Q, R, S\\) so that \\(\\frac{OP}{OA} = \\frac{OQ}{OB} = \\frac{OR}{OC} = \\frac{OS}{OD}\\). Prove that PQRS is a plane quadrilateral, and that it is similar to \\(ABCD\\).",
+                  "question_type": "proof",
+                  "tags": ["geometry", "3d", "similar_figures"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Honours",
+          "level_rank": 3,
+          "date": "22nd June",
+          "time": "12 Noon to 2 p.m.",
+          "duration_minutes": 120,
+          "instructions": "All ordinary symbols and contractions are allowed. All the steps of the proofs must be given, and in all cases it should be clearly shown on what assumptions the demonstrations are based. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through misapprehension as to what is really required. Additional marks will be given for neatness, good style, and accurately drawn figures. Candidates may answer seven questions only, namely, Nos. 1, 2, 3, 4 and one of the alternatives in each of Nos. 5, 6, 7.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Prove that the areas of similar polygons are proportional to the squares on their homologous sides. Show how to describe a polygon similar to one given polygon and equal to another.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "polygons", "similarity"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "If AD, BE, CF be the perpendiculars drawn from the vertices of a triangle ABC to the opposite sides, and H be their point of intersection, prove that AH. HD = BH. HE = CH. HF. Prove that [ratio of triangles].",
+                  "question_type": "proof",
+                  "tags": ["geometry", "triangle", "orthocentre"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Define the inclination of one plane to another, and show that a certain theorem must be proved before we are entitled to use this definition. OX, OY are two straight lines at right angles to each other, and P is a point outside the plane XOY, such that the angles POX, YOY are both acute; prove that the angle between the unproduced parts of the planes POX, POY is obtuse.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "3d", "planes", "angles"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Construct a triangle, having given the base, the vertical angle, and the difference between the sides. Construct a triangle, having given the perimeter, the vertical angle, and the altitude.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "construction", "triangle"]
+                },
+                {
+                  "question_number": "5a",
+                  "question_text": "Explain how the laws of algebra are applicable to the segments of a straight line. If \\(A, B, C, D\\) be any four points in a straight line, prove that (1) \\(AD,BC + BD,CA + CD,AB = 0,\\) (2) [identity].",
+                  "question_type": "proof",
+                  "tags": ["geometry", "line_segments", "algebra"]
+                },
+                {
+                  "question_number": "5b",
+                  "question_text": "If \\(I\\) be the in- centre of the triangle \\(ABC\\) and \\(AI\\) meet the circum- circle in \\(P\\) prove that \\(P\\) is the circum- centre of the triangle \\(BIC\\). If \\(O\\) be the circum- centre of \\(ABC\\) show that we can form a quadrilateral \\(OPQ\\) such that \\(OP = PQ = QI\\) and that \\(OP, PQ, QI\\) are respectively perpendicular to \\(BC, CA, AB\\).",
+                  "question_type": "proof",
+                  "tags": ["geometry", "triangle", "incircle", "circumcircle"]
+                },
+                {
+                  "question_number": "6a",
+                  "question_text": "Prove that the straight lines joining the extremities of any parallel diameters of two circles pass through one or other of two fixed points on the line through the centres of the circles. Two circles, whose centres are \\(A, B\\) are touched by a variable circle in \\(P, Q\\) prove that \\(PQ\\) intersects \\(AB\\) in one of two fixed points.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "circles", "diameters"]
+                },
+                {
+                  "question_number": "6b",
+                  "question_text": "Define the pole of a straight line with regard to a circle, and prove that if the pole of one straight line lie on a second straight line, then the pole of the second line lies on the first line. \\(A\\) \\(B\\) are given points, and \\(CD\\) is a given straight line. A circle is described through \\(B\\) such that \\(A\\) is the pole of \\(CD\\) with regard to this circle. If \\(O\\) be the centre of this circle and \\(AM, BN\\) be drawn perpendicular to \\(CD, AM\\) prove that \\(OA = \\frac{AB^2}{2AN - AM}\\).",
+                  "question_type": "proof",
+                  "tags": ["geometry", "pole", "circle"]
+                },
+                {
+                  "question_number": "7a",
+                  "question_text": "Prove that the inverse of a circle is either a straight line or a circle, according as the centre of inversion is on the circumference of the circle or not. Three given circles have a common chord. Prove that in general they invert into three circles with a common chord; and discuss the cases when they do not do so.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "inversion", "circles"]
+                },
+                {
+                  "question_number": "7b",
+                  "question_text": "\\(ABCD\\) is a square whose diagonals meet in \\(O\\). With \\(A, B, C, D\\) as centres, and radii each equal to \\(OA\\), circles are described; prove that they intersect the square in points, which form the vertices of a regular octagon. Show that from a cube we can cut a polyhedron with 6 octagonal and 8 triangular faces and with all its edges equal. If the edge of the cube be one metre, find the edge of the polyhedron to the nearest millimetre.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "square", "polyhedron", "cube"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Elementary Trigonometry and Logarithms",
+      "subject_code": "TRI",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "28th June",
+          "time": "10 A.M. to 11.30 A.M.",
+          "duration_minutes": 90,
+          "instructions": "All ordinary symbols and contractions are allowed. All the steps of the proofs must be given. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through misapprehension as to what is really required. Additional marks will be given for neatness, good style, and accurately drawn figures.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Draw the graph of tan \\(\\theta\\), from \\(\\theta = 0\\) to \\(\\theta = 4\\pi\\); and from your diagram show what are the approximate values of \\(\\theta\\), for which the equation \\(\\tan \\theta = \\theta\\) is satisfied.",
+                  "question_type": "essay",
+                  "tags": ["trigonometry", "graphs", "tangent"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Prove geometrically that cos 2A = cosA - sinA. Prove that cos 4A = cosA - 6 cosA sinA + sinA.",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "compound_angle"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Write down and prove the formula giving tan (A + B) in terms of tan A and tan B. If tan A = 1 - cos B sin B prove that tan 2A = tan B.",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "tan_addition"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Find all the values of \\(\\theta\\) less than \\(360^{\\circ}\\), which satisfy the equation \\(2 \\cos^{2} \\theta + \\sin^{2} \\theta = 2 \\cos \\theta\\). Write down expressions for the general values of \\(\\theta\\), which satisfy this equation.",
+                  "question_type": "calculation",
+                  "tags": ["trigonometry", "equation_solving"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "What is meant by saying that 10 is the base of the ordinary system of logarithms! What can you infer (1) if the logarithms of two numbers have the same characteristic! (2) if they have the same mantissa! Find by logarithms the approximate value of \\(\\frac{3 \\cdot 456 \\times 4 \\cdot 7816}{8 \\cdot 9635}\\)",
+                  "question_type": "calculation",
+                  "tags": ["logarithms", "characteristics"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Show that in any triangle (1) \\(\\frac{\\sin A}{a} = \\frac{\\sin B}{b} = \\frac{\\sin C}{c} = \\frac{1}{\\sin B}\\) (2) sin A cos B cos C + cos A sin B cos C + cos A cos B sin C = sin A sin B sin C.",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "triangle", "sine_rule"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "If in the triangle ABC we have the angle \\(B = 35^{\\circ} - 20^{\\circ}\\), \\(c = 57 \\cdot 12\\) \\(b = 38 \\cdot 45\\), show that there are two sets of values for A and C and find them with the help of logarithmic tables.",
+                  "question_type": "calculation",
+                  "tags": ["trigonometry", "triangle_solution", "ambiguous_case"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Honours",
+          "level_rank": 3,
+          "date": "28th June",
+          "time": "10 A.M. to 11.30 A.M.",
+          "duration_minutes": 90,
+          "instructions": "All ordinary symbols and contractions are allowed. All the steps of the proofs must be given. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through mis- apprehension as to what is really required. Additional marks will be given for neatness, good style, and accurately drawn figures. Candidates may answer six questions only, namely, Nos. 1, 2, 3 and one of the alternatives in each of Nos. 4, 5, 6.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Prove that in any triangle the sides are proportional to the sines of the opposite angles. \\(A,B,C,D\\) are four points in a plane. Having given \\(AB = a\\) the angle \\(BAC = a\\) the angle \\(CDB = \\beta\\) the angle \\(ACD = \\gamma\\) the angle \\(ADC = \\delta\\) find an expression for the length of \\(CD\\) in terms of these quantities.",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "triangle", "sine_rule"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Prove that sin \\(\\theta\\) is less than \\(\\theta\\) and is greater than \\(\\theta - \\frac{\\theta^4}{4}\\) and that cos \\(\\theta\\) is less than 1, and is greater than \\(1 - \\frac{\\theta^2}{2}\\). Hence show that, when \\(\\theta\\) is small, sin \\(\\left(\\frac{\\pi}{4} +\\theta\\right)\\) is nearly equal to \\(\\frac{1 + \\theta}{\\sqrt{2}}\\)",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "limits", "approximations"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Define the function tan-1z and draw its graph. Solve the equation \\(\\tan^{-1}2x + \\tan^{-1}4x - \\tan^{-1}3 = 0\\), verifying your solution, as nearly as the tables allow.",
+                  "question_type": "calculation",
+                  "tags": ["trigonometry", "inverse_trigonometric_functions"]
+                },
+                {
+                  "question_number": "4a",
+                  "question_text": "Trace the graph \\(y = \\frac{\\sin z}{\\cos z z}, \\mathrm{~from~}z = 0 \\mathrm{~to~}z = \\pi\\). Hence find an approximate solution of the equation \\(2x\\cos 2x = \\sin z.\\)",
+                  "question_type": "essay",
+                  "tags": ["trigonometry", "graphs"]
+                },
+                {
+                  "question_number": "4b",
+                  "question_text": "Prove the formula \\(a^{2} = (b + c - 2\\cos \\frac{A}{2}\\sqrt{b}) (b + c + \\cos \\frac{A}{2}\\sqrt{b})\\). Apply it to find a when \\(b = 12:36,c = 9:54,A = 33^{\\circ}40,\\) as accurately as the tables allow.",
+                  "question_type": "calculation",
+                  "tags": ["trigonometry", "triangle_solution"]
+                },
+                {
+                  "question_number": "5a",
+                  "question_text": "The sides of a quadrilateral taken in order being \\(a,b,c,d,\\) and the angles included between \\(a\\) and \\(b,c\\) and \\(d\\) being \\(\\theta\\) and \\(\\phi\\) respectively, prove that the area \\(S\\) is given by the equation [formula]. Hence show what relation must exist between the angles of a quadrilateral whose sides are given in length, in order that its area may be a maximum; and prove that if \\(2s = a + b + c + d,\\) the maximum area is \\(\\sqrt{((s - a)(s - b)(s - c)(s - d))}\\)",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "quadrilateral", "area"]
+                },
+                {
+                  "question_number": "5b",
+                  "question_text": "Given one side and all the angles of a triangle, find the radius of the inscribed circle. Prove that the line joining the circum- centre of a triangle to the ortho- centre is equal to \\(R\\sqrt{(1 - 8\\cos A\\cos B\\cos C)}\\)",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "triangle", "radii"]
+                },
+                {
+                  "question_number": "6a",
+                  "question_text": "Write down the expansions of cos \\(\\theta\\) and sin \\(\\theta\\) in powers of \\(\\theta\\) and deduce that \\(\\cos \\theta +i\\sin \\theta = e^{i}\\theta ,\\cos \\theta -i\\sin \\theta = e^{-i}\\theta.\\) Prove that [identity involving series].",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "series", "complex_numbers"]
+                },
+                {
+                  "question_number": "6b",
+                  "question_text": "Prove that \\(\\theta = \\tan \\theta - \\frac{1}{2}\\tan^{2}\\theta +\\frac{1}{2}\\tan^{2}\\theta -\\ldots\\) when \\(\\theta\\) lies between \\(- \\frac{1}{2}\\pi\\) and \\(\\frac{1}{2}\\pi\\). Use the above identity, combined with the relation \\(\\tan^{- 1}1 = \\tan^{- 1}\\frac{1}{2} + \\tan^{- 1}\\frac{1}{3},\\) to find a value of \\(\\pi\\) correct to 4 decimal places.",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "series", "pi"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Elements of Dynamics",
+      "subject_code": "DYN",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "28th June",
+          "time": "2 p.m. to 3.30 p.m.",
+          "duration_minutes": 90,
+          "instructions": "All the steps of the proofs must be given, and the work of the calculations should be shown in full. Additional marks will be given for neatness, good style, and accurately drawn figures. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through misapprehension as to what is really required.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Show that a given velocity can be resolved into components parallel to any two given intersecting straight lines. B is 40 miles east of A, and C is 30 miles north of B; a motor car runs from A to B at the rate of 20 miles an hour; find its component velocities parallel to AC and CB.",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "velocity_components"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Find the distance passed over in 1 seconds by a particle starting from rest and moving with uniform acceleration a. Show that the particle passes over the same distance during the 5th second as during the first three seconds.",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "kinematics"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "When a body is thrown with a given velocity in a direction making a given angle with the vertical, how may we find its position at any time? A bullet is fired so that the vertical component of its velocity is 640 feet per second, find (1) how high it will rise, (2) when it will return to the horizontal plane from which it was fired. \\((g = 32)\\)",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "projectile"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Show how to find the centre of gravity of two heavy particles at a given distance from each other. A rod a yard long weighs 6 lb., and weights of 1 lb. and 2 lb. are hung at its ends; find where it must be supported that it may rest in a horizontal position.",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "centre_of_gravity"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Draw a figure of the system of pullers, in which one string goes round all the pulleys. If there are two pulleys in each block, and a power of 1 lb. just supports a weight of 1 lb., find the weight of the lower block.",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "pulleys"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Neglecting friction, express in foot-pounds the amount of work expended in dragging a railway carriage weighing 22 tons one mile up a slope which rises 1 foot in each 88 feet of slope. If this work be done in 5 minutes, what is the rate in horse- power at which the work has been done?",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "work", "horsepower"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Prove that the surface of a fluid at rest is a horizontal plane. Does the above apply to a large surface such as a lake? If not, explain the reason and show how the statement should be modified.",
+                  "question_type": "essay",
+                  "tags": ["dynamics", "hydrostatics"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "It is desired to raise water from the bottom of a mine 200 feet deep, explain fully any means by which this may be done.",
+                  "question_type": "essay",
+                  "tags": ["dynamics", "pumps"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Higher Dynamics",
+      "subject_code": "HYD",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "28th June",
+          "time": "2 P.M. to 3.30 P.M.",
+          "duration_minutes": 90,
+          "instructions": "All the steps of the proofs must be given, and the work of the calculations should be shown in full. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through mis- apprehension as to what is really required. Additional marks will be given for neatness, good style, and accurately drawn figures. Candidates may answer six questions only, namely, Nos. 1, 2, 3, and an alternative in each of Nos. 4, 5, 6.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Show how the connection between the velocity of a body moving in a straight line and the time that has elapsed from a given instant may be illustrated graphically, and explain how your diagram may be used to give the distance travelled, when the velocity at every instant is known. Hence prove the formula \\(a = P t + \\frac{1}{2} a t^{2}\\) where \\(V\\) is the initial velocity of a body moving with uniform acceleration \\(a\\).",
+                  "question_type": "proof",
+                  "tags": ["dynamics", "graphical_methods"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "State the second law of motion, and give some account of the experimental facts on which it is based. Two particles are projected from the same point at the same instant with different velocities, and in different directions, under the action of gravity. Prove that the direction of the straight line joining the particles remains unchanged throughout the motion.",
+                  "question_type": "proof",
+                  "tags": ["dynamics", "newtons_laws", "projectile"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Assuming the theorem that gives the resultant of two parallel forces, prove that, if four parallel forces, \\(P_{0}, P_{0}, P_{0}, P_{0}\\) act at points, whose distances along a straight line from a point \\(O\\) in that line are \\(x_{0}, x_{0}, x_{0}, x_{0}\\) their resultant is \\(P_{1} + P_{1} + P_{1} + P_{1}\\) acting at a distance from \\(O\\) equal to \\((P_{1} x_{1} + P_{1} x_{1} + P_{1} x_{1} + P_{2} x_{1}) / (P_{1} + P_{1} + P_{1} + P_{1})\\). Prove that the centre of gravity of weights 3, 4, 5, 7 at the angular points of a parallelogram taken in order round the figure is the same as that of weights 7, 14, 13, 23 at the same points.",
+                  "question_type": "proof",
+                  "tags": ["dynamics", "parallel_forces", "centre_of_gravity"]
+                },
+                {
+                  "question_number": "4a",
+                  "question_text": "Prove that a force, acting on a rigid body along any given straight line, is equivalent to an equal force acting along any parallel line and a couple. Forces \\(I P\\) \\(m P\\) \\(n P\\) act along BC, CA, AB, the sides of the triangle ABC. If \\(l + m + n = 0\\) prove that these forces are equivalent to a single force which passes through the in- centre of the triangle.",
+                  "question_type": "proof",
+                  "tags": ["dynamics", "forces", "couples"]
+                },
+                {
+                  "question_number": "4b",
+                  "question_text": "A curling stone weighing 40 lbs. is started along the ice with an initial speed of 10 feet per second, and travels 100 feet. Express in pounds the retarding force, assuming it to be constant throughout the motion. Calculate the work done by this force and prove that it is equal to the kinetic energy of the stone at the beginning of its motion.",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "friction", "kinetic_energy"]
+                },
+                {
+                  "question_number": "5a",
+                  "question_text": "Describe the condenser and explain its action. When the atmospheric pressure was 14 lb. on the square inch, it was found that, after one stroke of the piston, the pressure of the air in the receiver of a condenser was 15 lb. Find the pressure after 8 strokes.",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "condenser", "boyles_law"]
+                },
+                {
+                  "question_number": "5b",
+                  "question_text": "Show how to find the resultant vertical pressure of a liquid on any surface with which it may be in contact. A vessel is made in the form of a cone, and is filled with water through a small hole at the vertex. If the weight of the water be 1 lb., find the resultant pressure of the water (1) on the base of the cone, (2) on its curved surface.",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "hydrostatics", "pressure"]
+                },
+                {
+                  "question_number": "6a",
+                  "question_text": "If a point move uniformly with speed \\(v\\) in a circle of radius \\(r\\) prove that its acceleration is directed towards the centre of the circle, and is equal to \\(\\frac{v^2}{r}\\). A string 2 feet 7 \\(\\frac{1}{2}\\) inches in length has a heavy particle attached to its extremity, and is held so as to make an angle cos- 1 with the vertical. Find the velocity with which the particle must be projected horizontally in order that it may describe a circle.",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "circular_motion", "centripetal_force"]
+                },
+                {
+                  "question_number": "6b",
+                  "question_text": "Find the range of a projectile on a horizontal plane. A bullet is fired at an object 500 yards distant. If the velocity of the bullet on leaving the rifle be 2000 feet per second, and the length of the rifle 1 metre, find how many millimetres the muzzle of the rifle should be raised.",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "projectile", "range"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Geometrical Conics",
+      "subject_code": "CON",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "28th June",
+          "time": "4 P.M. to 5.30 P.M.",
+          "duration_minutes": 90,
+          "instructions": "All ordinary symbols and contractions are allowed. All the steps of the proofs must be given. Preference will be given to proofs which depend on first principles, and in all cases it should be clearly shown on what assumptions the demonstrations are based. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through misapprehension as to what is really required. Additional marks will be given for neatness, good style, and accurately drawn figures.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Define the eccentricity of a conic section; and show that when the eccentricity is less than unity, the curve is finite. Having given the focus, directrix, and eccentricity of a conic section, show how to find any number of points on the curve.",
+                  "question_type": "proof",
+                  "tags": ["conics", "eccentricity", "focus_directrix"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "PQ is a chord of a conic, which meets the directrix in Z; if S be the focus, prove that SZ bisects the angle PSQ either internally or externally, illustrating both cases by diagrams. Having given the focus of a conic, one point on the curve and one point on the directrix, find another point on the curve.",
+                  "question_type": "proof",
+                  "tags": ["conics", "chord", "focus"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "If OP, OQ be a pair of tangents to a parabola, meeting the curve in P and Q, prove that the triangles PSO, OSQ are similar. If a parabola touch three sides of a triangle, prove that its focus lies on the circumscribing circle.",
+                  "question_type": "proof",
+                  "tags": ["conics", "parabola", "tangents", "similar_triangles"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "If the tangent at a point P of an ellipse meet the major axis in T, and the perpendicular drawn from P to that axis meet it in N, prove that CT, CN = CA, and deduce that AT: AN = CT: CN.",
+                  "question_type": "proof",
+                  "tags": ["conics", "ellipse", "tangent"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Show that if a plane touch a cone, any parallel plane intersects the cone in a parabola. Prove that the locus of the foci of all the parabolas, which can be obtained by plane sections of a given cone, is a cone with the same axis and vertex.",
+                  "question_type": "proof",
+                  "tags": ["conics", "cone", "parabola"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Show that, in a rectangular hyperbola, any diameter and the tangent at its extremity are equally inclined to the asymptotes. Hence show that, if the axes of one rectangular hyperbola are the asymptotes of another, the curves intersect at right angles.",
+                  "question_type": "proof",
+                  "tags": ["conics", "hyperbola", "asymptotes", "rectangular_hyperbola"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Analytical Geometry",
+      "subject_code": "ANA",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "28th June",
+          "time": "12 Noon to 1.30 p.m.",
+          "duration_minutes": 90,
+          "instructions": "All the steps of the proofs must be given. Additional marks will be given for neatness, good style, and accurately drawn figures. The co- ordinate axes may be assumed to be rectangular. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through misapprehension as to what is really required.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Find an expression for the distance between two points \\((a, b)\\) and \\((c, d)\\). \\(ABC\\) is a triangle; if the co- ordinates of \\(A, B\\) be \\((9, 0), (0, 9)\\), and the lengths of \\(AC, BC\\) be 13, 5, finds the co- ordinates of \\(C\\).",
+                  "question_type": "calculation",
+                  "tags": ["analytical_geometry", "distance_formula"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Express the equation of a straight line in the form \\(z \\cos \\alpha + y \\sin \\alpha = p\\), and obtain an expression for the length of the perpendicular drawn to this line from an external point \\((z', y')\\). Hence, or otherwise, find the equations of the bisectors of the angles between the lines \\(2x + 4y = 7, 4x - 3y = 1.\\)",
+                  "question_type": "calculation",
+                  "tags": ["analytical_geometry", "straight_line", "angle_bisectors"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "The vertices of a triangle are \\((3, 0), (8, 0), (4, 4)\\); form the equations of the perpendiculars from each vertex to the opposite side, and find the co-ordinates of their point of concurrence.",
+                  "question_type": "calculation",
+                  "tags": ["analytical_geometry", "triangle", "orthocentre"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Prove that an equation of the form \\(x^{2} + y^{2} + 2ax + 2by + c = 0\\) represents a circle. Find the equation to the circle circumscribing the triangle mentioned in the preceding question.",
+                  "question_type": "proof",
+                  "tags": ["analytical_geometry", "circle", "circumcircle"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Find the equation of the tangent at the point \\((z', y')\\) on the circle \\(z^{2} + y^{2} + 2ax + 2by + c = 0.\\) Show that the straight line \\(3z - 4y = 0\\) touches the circle \\(z^{2} + y^{2} = 6z - 8y.\\) Draw the circle and the line.",
+                  "question_type": "calculation",
+                  "tags": ["analytical_geometry", "circle", "tangent"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "If the axes of co-ordinates be turned through an angle \\(\\theta\\) in the positive direction, express the cell co-ordinates \\((x, y)\\) in terms of the new co-ordinates \\((x', y')\\). Transform the equation \\(z^{2} + 2y = k^{2}\\) by turning the axes through an angle of \\(45^{\\circ}\\), and then removing the origin to a point whose co-ordinates with respect to the new axes are \\((k, k)\\).",
+                  "question_type": "calculation",
+                  "tags": ["analytical_geometry", "transformation", "rotation"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Book-keeping",
+      "subject_code": "BKS",
+      "subject_category": "Vocational",
+      "levels": [
+        {
+          "level": "Certificate",
+          "level_rank": 1,
+          "date": "30th June",
+          "time": "2 p.m. to 4.30 p.m.",
+          "duration_minutes": 150,
+          "instructions": "After doing all you can to Question 1, answer briefly the following:",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "[Bookkeeping exercise: full set of transactions and ledger accounts as per the workbook. The PDF only contains the theory questions (2-4) due to missing workbook pages.]",
+                  "question_type": "bookkeeping",
+                  "tags": ["accounting", "ledger", "balance_sheet"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Explain the use of the following books: Cash Book. Journal. Sales Day Book. Ledger.",
+                  "question_type": "short_answer",
+                  "tags": ["bookkeeping", "books_of_account"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Define the following: Trial Balance. Profit and Loss Account. Consignment. Invoice.",
+                  "question_type": "short_answer",
+                  "tags": ["bookkeeping", "definitions"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Commercial Arithmetic",
+      "subject_code": "COM",
+      "subject_category": "Vocational",
+      "levels": [
+        {
+          "level": "Certificate",
+          "level_rank": 1,
+          "date": "30th June",
+          "time": "2 p.m. to 2.30 p.m. (First Paper), 2.30 p.m. to 4 p.m. (Second Paper)",
+          "duration_minutes": 90,
+          "instructions": "The sums are not to be copied out, and all the calculations required are to be performed mentally. More importance will be attached to accuracy than to quickness. (First Paper) All the working must be shown in its proper position in the answer, and the different steps of the calculation should be shortly indicated in words. Before attempting to answer any question, candidates should read the whole of it very carefully, since time is often lost through misapprehension as to what is really required. Additional marks will be given for neatness, arrangement, and style. Algebraic symbols may be used if properly explained. (Second Paper)",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "[Mental arithmetic exercises as per instructions.]",
+                  "question_type": "calculation",
+                  "tags": ["commercial_arithmetic", "mental_arithmetic"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "[Mental arithmetic exercises as per instructions.]",
+                  "question_type": "calculation",
+                  "tags": ["commercial_arithmetic", "mental_arithmetic"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "If 17450 articles bought at 12s. 6d. per hundred be sold at 2d. each, find the profit made.",
+                  "question_type": "calculation",
+                  "tags": ["commercial_arithmetic", "profit"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "An Egyptian pound is worth 1l 0s. 6d., what is the value of 3E300000?",
+                  "question_type": "calculation",
+                  "tags": ["commercial_arithmetic", "currency"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": null,
+  "report": null
+}

@@ -1,0 +1,2112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Leaving Certificate Ledger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,500;1,9..144,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ledger-green: #1f2e22;
+    --ledger-green-deep: #141f18;
+    --ledger-green-mid: #28392c;
+    --paper: #efe7d2;
+    --paper-dim: #e6dcc2;
+    --paper-line: rgba(43,38,33,0.10);
+    --oxblood: #7a2e2e;
+    --oxblood-bright: #9c3b3b;
+    --ink-navy: #1e3048;
+    --brass: #a9822f;
+    --brass-bright: #c79b3d;
+    --charcoal: #2b2621;
+    --charcoal-soft: #4a4238;
+    --cream-text: #f2ecda;
+    --line: rgba(43,38,33,0.20);
+    --radius-s: 4px;
+    --radius-m: 8px;
+    --radius-l: 14px;
+    --shadow-card: 0 1px 2px rgba(43,38,33,0.08), 0 4px 14px rgba(43,38,33,0.06);
+  }
+
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background: var(--ledger-green-deep);
+    color: var(--charcoal);
+    font-family: 'Source Serif 4', Georgia, serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection{ background: var(--brass); color: var(--ledger-green-deep); }
+
+  h1,h2,h3,h4{
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    margin: 0 0 .3em 0;
+    letter-spacing: -0.01em;
+    color: var(--charcoal);
+  }
+
+  .stamp-font{ font-family:'Special Elite', 'Courier New', monospace; }
+
+  a{ color: var(--oxblood); }
+
+  button{ font-family: inherit; cursor: pointer; }
+  input{ font-family: inherit; }
+
+  :focus-visible{
+    outline: 2px solid var(--brass-bright);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+  }
+
+  /* ---------- App shell ---------- */
+  #app{
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+  }
+
+  /* ---------- Sidebar ---------- */
+  #sidebar{
+    width: 300px;
+    flex: 0 0 300px;
+    background:
+      repeating-linear-gradient(135deg, rgba(255,255,255,0.02) 0 2px, transparent 2px 26px),
+      linear-gradient(180deg, var(--ledger-green) 0%, var(--ledger-green-deep) 100%);
+    color: var(--cream-text);
+    padding: 26px 20px 20px;
+    border-right: 3px solid var(--brass);
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  #sidebar::-webkit-scrollbar{ width: 8px; }
+  #sidebar::-webkit-scrollbar-thumb{ background: rgba(255,255,255,0.15); border-radius: 4px; }
+
+  .spine{
+    border-bottom: 1px solid rgba(255,255,255,0.18);
+    padding-bottom: 16px;
+  }
+  .spine .yr{
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 2.4rem;
+    line-height: 1;
+    color: var(--cream-text);
+    font-variant-numeric: oldstyle-nums;
+  }
+  .spine .yr sup{ font-size: 0.9rem; color: var(--brass-bright); font-family:'Special Elite',monospace; margin-left:6px; }
+  .spine .subtitle{
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: rgba(242,236,218,0.65);
+    margin-top: 6px;
+  }
+
+  .year-tabs{ display:flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .year-tab{
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: var(--cream-text);
+    padding: 4px 10px;
+    border-radius: var(--radius-s);
+    font-family: 'Special Elite', monospace;
+    font-size: 0.75rem;
+  }
+  .year-tab.active{ background: var(--brass); color: var(--ledger-green-deep); border-color: var(--brass); font-weight:700; }
+
+  .search-wrap{ position: relative; }
+  .search-wrap input{
+    width: 100%;
+    background: rgba(0,0,0,0.22);
+    border: 1px solid rgba(255,255,255,0.22);
+    color: var(--cream-text);
+    padding: 9px 12px 9px 32px;
+    border-radius: var(--radius-m);
+    font-size: 0.88rem;
+  }
+  .search-wrap input::placeholder{ color: rgba(242,236,218,0.45); }
+  .search-wrap svg{ position:absolute; left:10px; top:50%; transform:translateY(-50%); opacity:0.6; }
+
+  nav.primary{ display:flex; flex-direction:column; gap:2px; }
+  .nav-btn{
+    background: none; border: none; color: var(--cream-text);
+    text-align: left; padding: 9px 10px; border-radius: var(--radius-s);
+    font-size: 0.92rem; display:flex; align-items:center; justify-content:space-between; gap:8px;
+    opacity: 0.88;
+  }
+  .nav-btn:hover{ background: rgba(255,255,255,0.07); opacity:1; }
+  .nav-btn.active{ background: var(--oxblood); opacity:1; font-weight:600; }
+
+  .category-block{ margin-top: 4px; }
+  .category-label{
+    font-family:'Special Elite', monospace;
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--brass-bright);
+    padding: 10px 10px 5px;
+    opacity: 0.85;
+  }
+  .subject-row{
+    display:flex; align-items:center; gap:10px;
+    width:100%; background:none; border:none; color: var(--cream-text);
+    padding: 6px 10px; border-radius: var(--radius-s); text-align:left;
+    font-size: 0.86rem;
+  }
+  .subject-row:hover{ background: rgba(255,255,255,0.07); }
+  .subject-row.active{ background: rgba(169,130,47,0.28); }
+  .subject-row .sname{ flex:1; }
+  .subject-row .scount{ font-size:0.68rem; opacity:0.55; font-family:'Special Elite',monospace; }
+
+  .seal{
+    flex: 0 0 auto;
+    width: 26px; height: 26px; border-radius: 50%;
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Special Elite', monospace;
+    font-size: 0.5rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--cream-text);
+    border: 1.5px solid currentColor;
+    box-shadow: inset 0 0 0 2px rgba(0,0,0,0.25), inset 0 0 6px rgba(0,0,0,0.35);
+    background: radial-gradient(circle at 35% 30%, rgba(255,255,255,0.12), rgba(0,0,0,0.15));
+  }
+  .seal.lg{ width:56px; height:56px; font-size:0.92rem; }
+
+  .sidebar-footer{
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255,255,255,0.18);
+    display:flex; flex-direction:column; gap:8px;
+  }
+  .add-year-btn{
+    background: rgba(255,255,255,0.05);
+    border: 1px dashed rgba(255,255,255,0.35);
+    color: var(--cream-text);
+    padding: 10px;
+    border-radius: var(--radius-m);
+    font-size: 0.82rem;
+    text-align:center;
+  }
+  .add-year-btn:hover{ background: rgba(255,255,255,0.1); border-color: var(--brass-bright); }
+  .hint{ font-size: 0.68rem; color: rgba(242,236,218,0.45); text-align:center; line-height:1.4; }
+
+  /* ---------- Main ---------- */
+  #main{
+    flex: 1 1 auto;
+    background:
+      repeating-linear-gradient(var(--paper) 0 39px, var(--paper-line) 39px 40px),
+      var(--paper);
+    min-height: 100vh;
+    position: relative;
+  }
+  #main-inner{
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 48px 44px 100px;
+  }
+  @media (max-width: 880px){
+    #main-inner{ padding: 32px 22px 80px; }
+  }
+
+  /* mobile drawer toggle */
+  #drawer-toggle{ display:none; }
+  @media (max-width: 860px){
+    #sidebar{
+      position: fixed; z-index: 40; left:0; top:0;
+      transform: translateX(-105%);
+      transition: transform 0.25s ease;
+      box-shadow: 8px 0 30px rgba(0,0,0,0.4);
+    }
+    #sidebar.open{ transform: translateX(0); }
+    #drawer-toggle{
+      display:flex; align-items:center; gap:8px;
+      position: sticky; top:0; z-index: 30;
+      background: var(--ledger-green-deep); color: var(--cream-text);
+      padding: 12px 16px; border:none; width:100%;
+      font-family:'Special Elite',monospace; font-size:0.8rem;
+      border-bottom: 2px solid var(--brass);
+    }
+    #scrim{ display:none; position:fixed; inset:0; background:rgba(0,0,0,0.4); z-index:35; }
+    #scrim.show{ display:block; }
+  }
+
+  /* ---------- Cover / overview ---------- */
+  .cover-plate{
+    background: var(--ledger-green);
+    color: var(--cream-text);
+    border-radius: var(--radius-l);
+    padding: 36px 38px;
+    position: relative;
+    overflow:hidden;
+    box-shadow: var(--shadow-card);
+    margin-bottom: 30px;
+  }
+  .cover-plate::before{
+    content:"";
+    position:absolute; inset:8px;
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: calc(var(--radius-l) - 4px);
+    pointer-events:none;
+  }
+  .cover-eyebrow{
+    font-family:'Special Elite', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--brass-bright);
+  }
+  .cover-title{ font-size: 2.1rem; margin: 8px 0 4px; }
+  .cover-sub{ font-size: 1rem; opacity:0.8; font-style: italic; font-family:'Fraunces', serif; }
+  .cover-meta{
+    display:flex; flex-wrap:wrap; gap: 10px 26px;
+    margin-top: 20px; padding-top:18px;
+    border-top: 1px solid rgba(255,255,255,0.18);
+    font-family:'Special Elite', monospace; font-size: 0.76rem; color: rgba(242,236,218,0.75);
+  }
+
+  .stat-row{ display:flex; gap: 16px; flex-wrap: wrap; margin-bottom: 30px; }
+  .stat-plate{
+    flex: 1 1 150px;
+    background: var(--paper-dim);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-m);
+    padding: 16px 18px;
+    box-shadow: var(--shadow-card);
+  }
+  .stat-plate .num{
+    font-family:'Fraunces', serif; font-weight:700; font-size: 2rem;
+    color: var(--oxblood); font-variant-numeric: oldstyle-nums;
+    line-height:1;
+  }
+  .stat-plate .lbl{
+    font-size: 0.72rem; text-transform: uppercase; letter-spacing:0.08em;
+    color: var(--charcoal-soft); margin-top:6px;
+  }
+
+  .section-heading{
+    font-family:'Fraunces', serif; font-style: italic; font-weight: 600;
+    font-size: 1.05rem; color: var(--oxblood);
+    margin: 34px 0 14px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--line);
+  }
+  .section-heading:first-child{ margin-top:0; }
+
+  .seal-grid{ display:flex; flex-wrap:wrap; gap: 14px; }
+  .seal-grid-item{
+    display:flex; flex-direction:column; align-items:center; gap:6px;
+    width: 84px; background:none; border:none;
+  }
+  .seal-grid-item .name{ font-size:0.68rem; text-align:center; color: var(--charcoal-soft); line-height:1.25; }
+
+  /* ---------- Subject / paper view ---------- */
+  .subject-header{ display:flex; align-items:center; gap:16px; margin-bottom: 6px; }
+  .subject-header .meta-cat{
+    font-family:'Special Elite', monospace; font-size:0.72rem;
+    text-transform:uppercase; letter-spacing:0.1em; color: var(--charcoal-soft);
+  }
+
+  .level-tabs{ display:flex; gap:8px; margin: 20px 0 22px; flex-wrap:wrap; }
+  .level-tab{
+    background: var(--paper-dim);
+    border: 1px solid var(--line);
+    padding: 8px 16px;
+    border-radius: var(--radius-m) var(--radius-m) 0 0;
+    font-family:'Fraunces', serif; font-weight:600; font-size:0.9rem;
+    color: var(--charcoal-soft);
+  }
+  .level-tab.active{ background: var(--paper); border-bottom-color: var(--paper); color: var(--oxblood); box-shadow: 0 -2px 0 var(--oxblood) inset; }
+
+  .paper-meta{
+    display:flex; flex-wrap:wrap; gap: 10px 24px;
+    font-family:'Special Elite', monospace; font-size:0.78rem;
+    color: var(--charcoal-soft);
+    padding: 12px 0 16px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 18px;
+  }
+  .paper-meta b{ color: var(--charcoal); }
+
+  .instructions-banner{
+    background: rgba(122,46,46,0.07);
+    border-left: 3px solid var(--oxblood);
+    padding: 10px 14px;
+    font-style: italic;
+    font-size: 0.92rem;
+    border-radius: 0 var(--radius-s) var(--radius-s) 0;
+    margin-bottom: 22px;
+  }
+
+  .dictation-block{
+    background: var(--paper-dim);
+    border-radius: var(--radius-m);
+    padding: 20px 24px;
+    margin-bottom: 26px;
+    position: relative;
+    border: 1px solid var(--line);
+  }
+  .dictation-block .label{
+    font-family:'Special Elite', monospace; font-size:0.68rem;
+    text-transform:uppercase; letter-spacing:0.1em; color: var(--brass);
+    margin-bottom: 8px; display:block;
+  }
+  .dictation-block p{
+    font-family:'Fraunces', serif; font-style: italic; font-weight: 400;
+    font-size: 1.05rem; line-height: 1.65; color: var(--charcoal); margin:0;
+  }
+
+  .section-block{ margin-bottom: 30px; }
+  .section-title-row{
+    display:flex; align-items:baseline; gap:10px; margin-bottom: 12px;
+  }
+  .section-roman{
+    font-family:'Fraunces', serif; font-weight:700; font-size:1.2rem; color: var(--ink-navy);
+  }
+  .section-note{ font-size: 0.76rem; color: var(--charcoal-soft); font-style: italic; }
+
+  .q-card{
+    display:flex; gap: 14px;
+    padding: 14px 4px;
+    border-bottom: 1px solid var(--paper-line);
+    scroll-margin-top: 30px;
+  }
+  .q-card:last-child{ border-bottom:none; }
+  .q-num{
+    flex: 0 0 30px;
+    font-family:'Fraunces', serif; font-weight:700; color: var(--brass);
+    font-size: 1.1rem; font-variant-numeric: oldstyle-nums;
+  }
+  .q-body{ flex:1; }
+  .q-text{ font-size: 0.97rem; line-height: 1.55; }
+  .q-tags{ display:flex; flex-wrap:wrap; gap:6px; margin-top: 8px; }
+  .pill{
+    font-family:'Special Elite', monospace; font-size: 0.63rem;
+    padding: 2px 9px; border-radius: 999px;
+    border: 1px solid var(--line); color: var(--charcoal-soft);
+    background: rgba(255,255,255,0.35);
+  }
+  .pill.type{ border-color: var(--oxblood); color: var(--oxblood); background: rgba(122,46,46,0.06); }
+  .q-card.flash{ animation: flash-hl 1.8s ease; }
+  @keyframes flash-hl{
+    0%{ background: rgba(169,130,47,0.35); }
+    100%{ background: transparent; }
+  }
+
+  /* ---------- Results ---------- */
+  table.ledger-table{ width:100%; border-collapse: collapse; margin-bottom: 30px; font-size: 0.88rem; }
+  table.ledger-table th{
+    text-align:left; font-family:'Special Elite', monospace; font-size:0.68rem;
+    text-transform:uppercase; letter-spacing:0.06em; color: var(--charcoal-soft);
+    padding: 8px 10px; border-bottom: 2px solid var(--charcoal);
+  }
+  table.ledger-table td{ padding: 9px 10px; border-bottom: 1px solid var(--paper-line); vertical-align: middle; }
+  table.ledger-table tr:hover td{ background: rgba(122,46,46,0.04); }
+  .bar-cell{ min-width: 140px; }
+  .bar-track{ background: var(--paper-line); border-radius: 3px; height: 8px; overflow:hidden; }
+  .bar-fill{ background: var(--oxblood); height:100%; border-radius: 3px; }
+  .num-cell{ font-variant-numeric: oldstyle-nums; font-family:'Fraunces',serif; }
+
+  .school-chips{ display:flex; flex-wrap:wrap; gap:8px; }
+  .school-chip{
+    font-size: 0.8rem; padding: 5px 12px; border-radius: var(--radius-s);
+    background: var(--paper-dim); border: 1px solid var(--line);
+  }
+
+  /* ---------- Report ---------- */
+  .letterhead{ margin-bottom: 24px; }
+  .letterhead .rtitle{ font-size: 1.5rem; }
+  .letterhead .rmeta{
+    font-family:'Special Elite', monospace; font-size: 0.76rem; color: var(--charcoal-soft);
+    margin-top: 4px;
+  }
+  .report-text p{ line-height: 1.75; font-size: 0.98rem; margin: 0 0 1.1em; }
+  .report-text p:first-of-type::first-letter{
+    font-family:'Fraunces', serif; font-weight:700; font-size: 3.2em;
+    float:left; line-height:0.85; padding: 0.05em 0.08em 0 0; color: var(--oxblood);
+  }
+
+  /* ---------- Search results ---------- */
+  .search-result{
+    padding: 12px 4px; border-bottom: 1px solid var(--paper-line);
+    display:flex; flex-direction:column; gap:4px;
+  }
+  .search-result .path{
+    font-family:'Special Elite', monospace; font-size:0.66rem;
+    text-transform:uppercase; letter-spacing:0.06em; color: var(--brass);
+  }
+  .search-result .snip{ font-size: 0.92rem; line-height:1.5; }
+  .search-result mark{ background: rgba(169,130,47,0.4); color: inherit; padding: 0 1px; }
+  .search-result button.goto{
+    align-self:flex-start; background:none; border:none; color: var(--oxblood);
+    font-size: 0.8rem; padding: 0; text-decoration: underline; margin-top: 2px;
+  }
+
+  /* ---------- Analysis ---------- */
+  .analysis-grid{
+    overflow-x: auto;
+    margin: 20px 0 30px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-m);
+    background: var(--paper);
+  }
+  .analysis-grid table{
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+  }
+  .analysis-grid th{
+    background: var(--ledger-green);
+    color: var(--cream-text);
+    font-family:'Special Elite', monospace;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 10px 8px;
+    border-right: 1px solid rgba(255,255,255,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  .analysis-grid th:last-child{ border-right: none; }
+  .analysis-grid td{
+    padding: 8px 8px;
+    border-bottom: 1px solid var(--paper-line);
+    border-right: 1px solid var(--paper-line);
+    text-align: center;
+    vertical-align: middle;
+  }
+  .analysis-grid td:first-child{
+    text-align: left;
+    font-weight: 600;
+    background: var(--paper-dim);
+    position: sticky;
+    left: 0;
+    z-index: 5;
+  }
+  .analysis-grid td:last-child{ border-right: none; }
+  .analysis-grid .present-yes{ color: var(--oxblood); font-weight: 700; }
+  .analysis-grid .present-no{ color: var(--charcoal-soft); opacity: 0.4; font-size: 0.8rem; }
+  .analysis-grid .cat-tag{
+    display: inline-block;
+    font-size: 0.55rem;
+    background: var(--ledger-green);
+    color: var(--cream-text);
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-top: 3px;
+    font-family:'Special Elite', monospace;
+    letter-spacing: 0.05em;
+  }
+  .analysis-grid .subject-name-cell{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+  .analysis-grid .subject-name-cell .code{
+    font-family:'Special Elite', monospace;
+    font-size: 0.65rem;
+    color: var(--charcoal-soft);
+  }
+  .trend-chart{
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    height: 120px;
+    margin: 16px 0 30px;
+    padding: 0 8px;
+  }
+  .trend-bar-wrap{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    height: 100%;
+    justify-content: flex-end;
+  }
+  .trend-bar{
+    width: 100%;
+    max-width: 40px;
+    background: var(--oxblood);
+    border-radius: var(--radius-s) var(--radius-s) 0 0;
+    min-height: 2px;
+    transition: height 0.3s ease;
+  }
+  .trend-bar-wrap .label{
+    font-family:'Special Elite', monospace;
+    font-size: 0.65rem;
+    color: var(--charcoal-soft);
+    text-align: center;
+  }
+  .trend-bar-wrap .val{
+    font-family:'Fraunces', serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--charcoal);
+  }
+  .delta-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    margin: 10px 0;
+  }
+  .delta-item{
+    font-size: 0.9rem;
+  }
+  .delta-item .arrow{ color: var(--oxblood); font-weight: 700; margin: 0 6px; }
+  .delta-item .year-badge{
+    font-family:'Special Elite', monospace;
+    font-size: 0.7rem;
+    background: var(--ledger-green);
+    color: var(--cream-text);
+    padding: 1px 8px;
+    border-radius: 3px;
+    margin: 0 4px;
+  }
+  .delta-item .added{ color: #2a7a4a; }
+  .delta-item .removed{ color: var(--oxblood); }
+
+  /* ---------- Empty / drop states ---------- */
+  #dropzone-overlay{
+    position: fixed; inset:0; z-index: 60;
+    background: rgba(20,31,24,0.88);
+    display:none; align-items:center; justify-content:center;
+    color: var(--cream-text); text-align:center;
+    font-family:'Fraunces', serif; font-size: 1.6rem;
+  }
+  #dropzone-overlay.show{ display:flex; }
+  #dropzone-overlay .inner{ border: 2px dashed var(--brass-bright); border-radius: var(--radius-l); padding: 60px 80px; }
+
+  .empty-state{
+    text-align:center; padding: 90px 20px; color: var(--charcoal-soft);
+  }
+  .empty-state h2{ font-size:1.3rem; }
+
+  .error-banner{
+    background: rgba(122,46,46,0.1); border-left:3px solid var(--oxblood);
+    padding: 12px 16px; border-radius: 0 var(--radius-s) var(--radius-s) 0;
+    font-size: 0.88rem; margin-bottom: 18px;
+  }
+
+  #file-input{ display:none; }
+  #folder-input{ display:none; }
+
+  .load-folder-btn{
+    background: rgba(255,255,255,0.05);
+    border: 1px dashed rgba(255,255,255,0.35);
+    color: var(--cream-text);
+    padding: 10px;
+    border-radius: var(--radius-m);
+    font-size: 0.82rem;
+    text-align:center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+  }
+  .load-folder-btn:hover{ background: rgba(255,255,255,0.1); border-color: var(--brass-bright); }
+
+  /* ============================================================
+     ANALYSIS / ATLAS
+     ============================================================ */
+  .atlas-toolbar{
+    display:flex; flex-wrap:wrap; gap:10px; align-items:center;
+    margin:0 0 18px 0; padding:12px 14px;
+    background:rgba(255,255,255,0.28); border:1px solid var(--line);
+    border-radius:var(--radius-m);
+  }
+  .atlas-toolbar label{
+    font-family:'Special Elite','Courier New',monospace;
+    font-size:.72rem; color:var(--charcoal-soft);
+    text-transform:uppercase; letter-spacing:.04em;
+  }
+  .atlas-toolbar select,.atlas-toolbar input{
+    background:var(--paper); color:var(--charcoal);
+    border:1px solid var(--line); border-radius:var(--radius-s);
+    padding:7px 9px; font:inherit; min-width:150px;
+  }
+  .atlas-card{
+    background:rgba(255,255,255,.24); border:1px solid var(--line);
+    border-radius:var(--radius-m); box-shadow:var(--shadow-card);
+    padding:16px; margin:0 0 18px 0; overflow:hidden;
+  }
+  .atlas-card h2{font-size:1.05rem; margin-bottom:4px;}
+  .atlas-card .atlas-note{
+    color:var(--charcoal-soft); font-size:.84rem; line-height:1.5; margin:0 0 12px;
+  }
+  .atlas-scroll{overflow-x:auto; overflow-y:hidden;}
+  .atlas-svg{display:block; min-width:760px;}
+  .atlas-legend{display:flex; flex-wrap:wrap; gap:8px 14px; margin-top:10px; font-size:.75rem; color:var(--charcoal-soft);}
+  .atlas-legend span{display:inline-flex; align-items:center; gap:5px;}
+  .atlas-dot{width:9px;height:9px;border-radius:50%;display:inline-block;}
+  .atlas-clickable{cursor:pointer;}
+  .atlas-clickable:hover{filter:brightness(.88);}
+  .atlas-empty{padding:18px; color:var(--charcoal-soft); font-size:.88rem;}
+  .atlas-stat-grid{
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(125px,1fr)); gap:10px;
+  }
+  .atlas-stat{
+    padding:12px; border:1px solid var(--line); border-radius:var(--radius-s);
+    background:rgba(255,255,255,.18);
+  }
+  .atlas-stat .value{font-family:'Fraunces',Georgia,serif;font-size:1.55rem;font-weight:600;}
+  .atlas-stat .label{font-size:.72rem;color:var(--charcoal-soft);margin-top:2px;}
+  .atlas-table{width:100%;border-collapse:collapse;font-size:.78rem;}
+  .atlas-table th,.atlas-table td{border-bottom:1px solid var(--paper-line);padding:7px 6px;text-align:left;vertical-align:top;}
+  .atlas-table th{font-family:'Special Elite','Courier New',monospace;font-size:.68rem;text-transform:uppercase;color:var(--charcoal-soft);}
+  .atlas-bar-wrap{height:12px;background:rgba(43,38,33,.08);border-radius:3px;overflow:hidden;min-width:100px;}
+  .atlas-bar{height:100%;background:var(--oxblood);border-radius:3px;}
+  .atlas-tag-cloud{display:flex;flex-wrap:wrap;gap:6px;}
+  .atlas-tag{
+    border:1px solid var(--line); background:rgba(255,255,255,.24);
+    border-radius:999px; padding:4px 8px; font-size:.72rem;
+    cursor:pointer;
+  }
+  .atlas-tag:hover{background:var(--paper-dim);}
+  .atlas-subject-link{color:var(--oxblood);text-decoration:underline;cursor:pointer;}
+  .atlas-small{font-size:.72rem;color:var(--charcoal-soft);}
+
+</style>
+</head>
+<body>
+
+<div id="dropzone-overlay"><div class="inner">Release to add this year's ledger&hellip;</div></div>
+<div id="scrim"></div>
+
+<div id="app">
+  <aside id="sidebar"></aside>
+  <main id="main">
+    <button id="drawer-toggle">&#9776;&nbsp; Contents</button>
+    <div id="main-inner"></div>
+  </main>
+</div>
+
+<input type="file" id="file-input" accept="application/json" multiple>
+<input type="file" id="folder-input" webkitdirectory multiple>
+
+<script>
+/* =========================================================
+   THE LEAVING CERTIFICATE LEDGER
+   ========================================================= */
+
+const CATEGORY_ORDER = ['Classical','Humanities','Modern Language','STEM','Vocational'];
+
+/* ---------- language analysis helpers ---------- */
+const STOPWORDS = new Set([
+  'the','and','of','to','a','in','is','it','for','on','with','as','are','be','by','an','or',
+  'which','at','from','this','was','were','his','her','their','its','they','he','she','you',
+  'your','not','but','if','so','than','then','into','about','what','when','where','who','whom',
+  'how','why','all','any','each','other','some','such','no','nor','only','own','same','too',
+  'very','can','will','just','should','now','also','one','two','three','may','might','must',
+  'shall','been','being','has','had','have','does','did','these','those','there','out','up',
+  'down','over','under','again','further','once','both','because','before','after','above',
+  'below','between','during','while','through','give','account','following','give','answer',
+  'questions','question','write','name','state','explain','describe','illustrate','show'
+]);
+function tokenizeWords(text){
+  return (String(text||'').toLowerCase().match(/[a-z]{3,}/g) || []).filter(w => !STOPWORDS.has(w));
+}
+function tokenizeAllWords(text){
+  return (String(text||'').toLowerCase().match(/[a-z]+/g) || []);
+}
+function estimateSyllables(word){
+  word = word.toLowerCase().replace(/[^a-z]/g,'');
+  if(!word) return 0;
+  word = word.replace(/e$/,'');
+  const groups = word.match(/[aeiouy]+/g);
+  return Math.max(1, groups ? groups.length : 1);
+}
+
+/* cognitive-demand tier, from the question's leading imperative verb — approximate, not authoritative */
+const VERB_TIERS = {
+  recall: ['name','state','write','list','define','give','quote','mention','record','identify','choose','select','label','read','answer','take','decline'],
+  explain: ['describe','illustrate','outline','account','explain','summarise','summarize','translate','parse','distinguish','express','indicate','point','comment','paraphrase','sketch','draw','form','correct'],
+  analyse: ['discuss','compare','evaluate','criticise','criticize','examine','justify','analyse','analyze','prove','show','obtain','derive','find','solve','determine','deduce','investigate','calculate','compute','simplify','reduce','transform','convert','add','resolve','multiply','suggest','assess']
+};
+const VERB_TIER_MAP = {};
+Object.entries(VERB_TIERS).forEach(([tier, verbs]) => verbs.forEach(v => VERB_TIER_MAP[v] = tier));
+/* fallback for interrogative-style prompts ("What is...", "How does...") that have no imperative verb at all */
+const INTERROGATIVE_TIER_MAP = { what: 'recall', which: 'recall', when: 'recall', where: 'recall', who: 'recall', how: 'explain', why: 'analyse' };
+function classifyVerb(text){
+  const words = String(text||'').toLowerCase().match(/[a-z]+/g) || [];
+  for(const w of words){
+    if(VERB_TIER_MAP[w]) return VERB_TIER_MAP[w];
+  }
+  for(const w of words.slice(0, 4)){
+    if(INTERROGATIVE_TIER_MAP[w]) return INTERROGATIVE_TIER_MAP[w];
+  }
+  return 'unclassified';
+}
+
+/* proper-noun proxy: runs of capitalised, non-sentence-initial words */
+function extractProperNouns(text){
+  const sentences = String(text||'').split(/[.!?]+/);
+  const entities = [];
+  sentences.forEach(sent => {
+    const words = sent.match(/[A-Za-z][A-Za-z'-]*/g) || [];
+    let current = [];
+    words.forEach((w, i) => {
+      const isCap = /^[A-Z]/.test(w) && w.length > 1;
+      if(isCap && i !== 0){
+        current.push(w);
+      } else if(current.length){
+        entities.push(current.join(' '));
+        current = [];
+      }
+    });
+    if(current.length) entities.push(current.join(' '));
+  });
+  return entities;
+}
+
+/* numeric / mathematical-notation load */
+function countNumericLoad(text){
+  const t = String(text||'');
+  const mathExprs = (t.match(/\\\(/g) || []).length;
+  const digitGroups = (t.match(/\d+/g) || []).length;
+  return { mathExprs, digitGroups };
+}
+function countSentences(text){
+  const parts = String(text||'').split(/[.!?]+/).map(s=>s.trim()).filter(Boolean);
+  let words = 0;
+  parts.forEach(s => { words += (s.match(/[A-Za-z]+/g)||[]).length; });
+  return { sentences: parts.length, words };
+}
+
+const state = {
+  years: {},         // year -> raw data
+  currentYear: null,
+  view: { type: 'overview' },
+  query: '',
+  quiz: null          // { year, subject, level, section, question, revealed }
+};
+
+/* ---------- helpers ---------- */
+function esc(str){
+  if(str === null || str === undefined) return '';
+  return String(str)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/"/g,'&quot;');
+}
+function hashCode(str){
+  let h = 0;
+  for(let i=0;i<str.length;i++){ h = (h*31 + str.charCodeAt(i)) | 0; }
+  return h;
+}
+function sealColor(category){
+  const map = {
+    'Classical': 'var(--oxblood-bright)',
+    'Humanities': 'var(--ink-navy)',
+    'Modern Language': 'var(--brass-bright)',
+    'STEM': '#3b6e52',
+    'Vocational': '#6a5a7a'
+  };
+  return map[category] || 'var(--charcoal-soft)';
+}
+function sealRotation(code){
+  return ((hashCode(code) % 13) - 6) + 'deg';
+}
+function highlightMatch(text, q){
+  if(!q) return esc(text);
+  const idx = text.toLowerCase().indexOf(q.toLowerCase());
+  if(idx === -1) return esc(text);
+  const before = esc(text.slice(0, idx));
+  const match = esc(text.slice(idx, idx+q.length));
+  const after = esc(text.slice(idx+q.length));
+  return before + '<mark>' + match + '</mark>' + after;
+}
+function snippetAround(text, q, radius){
+  radius = radius || 90;
+  const idx = text.toLowerCase().indexOf(q.toLowerCase());
+  if(idx === -1) return text.slice(0, radius*2);
+  const start = Math.max(0, idx - radius);
+  const end = Math.min(text.length, idx + q.length + radius);
+  return (start>0?'…':'') + text.slice(start,end) + (end<text.length?'…':'');
+}
+
+/* ---------- data loading ---------- */
+function loadYearData(data){
+  try{
+    const meta = data.document_metadata;
+    if(!meta || !meta.year || !Array.isArray(data.subjects)){
+      throw new Error('This file is missing document_metadata / subjects — is it the right JSON?');
+    }
+    state.years[meta.year] = data;
+    state.currentYear = meta.year;
+    state.view = { type: 'overview' };
+    state.error = null;
+  }catch(e){
+    state.error = e.message || 'Could not read that file.';
+  }
+  render();
+}
+
+function currentData(){
+  return state.years[state.currentYear];
+}
+
+/* flattens every loaded year into a list of {year, subject, level, section, question} */
+function allQuestionsFlat(){
+  const out = [];
+  Object.keys(state.years).forEach(yStr => {
+    const y = Number(yStr);
+    const d = state.years[y];
+    (d.subjects || []).forEach(s => {
+      (s.levels || []).forEach(l => {
+        (l.sections || []).forEach(sec => {
+          (sec.questions || []).forEach(q => {
+            if(q.question_text) out.push({ year: y, subject: s, level: l, section: sec, question: q });
+          });
+        });
+      });
+    });
+  });
+  return out;
+}
+
+/* ---------- file & folder handling ---------- */
+const fileInput = document.getElementById('file-input');
+const folderInput = document.getElementById('folder-input');
+
+fileInput.addEventListener('change', (e) => {
+  handleFiles(e.target.files);
+  fileInput.value = '';
+});
+folderInput.addEventListener('change', (e) => {
+  handleFiles(e.target.files);
+  folderInput.value = '';
+});
+
+async function loadFolder(){
+  try {
+    // Use modern File System Access API if available
+    if(window.showDirectoryPicker){
+      const dirHandle = await window.showDirectoryPicker({ mode: 'read' });
+      const files = [];
+      for await (const entry of dirHandle.values()) {
+        if(entry.kind === 'file' && entry.name.endsWith('.json')) {
+          const file = await entry.getFile();
+          files.push(file);
+        }
+      }
+      if(files.length) handleFiles(files);
+      else state.error = 'No .json files found in that folder.';
+      render();
+    } else {
+      // Fallback: use the hidden webkitdirectory input
+      folderInput.click();
+    }
+  } catch (err) {
+    if(err.name !== 'AbortError') {
+      state.error = 'Could not read folder: ' + err.message;
+      render();
+    }
+  }
+}
+
+function handleFiles(fileList){
+  const files = Array.from(fileList);
+  let loaded = 0;
+  files.forEach(file => {
+    if(!file.name.endsWith('.json')) return;
+    const reader = new FileReader();
+    reader.onload = (ev) => {
+      try{
+        const data = JSON.parse(ev.target.result);
+        loadYearData(data);
+        loaded++;
+      }catch(err){
+        // ignore silently or show one error
+        if(!state.error) state.error = 'Could not parse "' + file.name + '" — is it valid JSON?';
+        render();
+      }
+    };
+    reader.readAsText(file);
+  });
+  // If no JSON files, show a hint
+  setTimeout(() => {
+    if(loaded === 0 && files.length > 0){
+      state.error = 'No valid JSON files found in selection.';
+      render();
+    }
+  }, 300);
+}
+
+function clearError(){ state.error = null; render(); }
+
+/* ---------- navigation helpers ---------- */
+function goto(view){
+  state.view = view;
+  state.query = '';
+  render();
+  document.getElementById('main').scrollTo({top:0, behavior:'auto'});
+  closeDrawer();
+}
+function switchYear(y){
+  state.currentYear = Number(y);
+  state.view = { type: 'overview' };
+  render();
+}
+function closeDrawer(){
+  document.getElementById('sidebar').classList.remove('open');
+  document.getElementById('scrim').classList.remove('show');
+}
+
+/* ---------- grouping ---------- */
+function groupSubjects(subjects){
+  const groups = {};
+  subjects.forEach(s => {
+    const cat = s.subject_category || 'Other';
+    if(!groups[cat]) groups[cat] = [];
+    groups[cat].push(s);
+  });
+  const orderedKeys = [
+    ...CATEGORY_ORDER.filter(c => groups[c]),
+    ...Object.keys(groups).filter(c => !CATEGORY_ORDER.includes(c)).sort()
+  ];
+  return orderedKeys.map(k => ({ category: k, subjects: groups[k] }));
+}
+
+/* ============================================================
+   SIDEBAR
+   ============================================================ */
+function renderSidebar(){
+  const sb = document.getElementById('sidebar');
+  const data = currentData();
+  const years = Object.keys(state.years).map(Number).sort((a,b)=>a-b);
+
+  if(!data){
+    sb.innerHTML = `
+      <div class="spine">
+        <div class="yr">Ledger</div>
+        <div class="subtitle">No papers loaded yet</div>
+      </div>
+      <div class="sidebar-footer">
+        <button class="load-folder-btn" onclick="loadFolder()">📁 Load Folder of JSONs</button>
+        <button class="add-year-btn" onclick="document.getElementById('file-input').click()">+ Add individual JSON</button>
+        <div class="hint">Drag a file or folder onto the page, or use the buttons above.</div>
+      </div>`;
+    return;
+  }
+
+  const meta = data.document_metadata;
+  const groups = groupSubjects(data.subjects);
+  const v = state.view;
+
+  let yearTabsHtml = '';
+  if(years.length > 1){
+    yearTabsHtml = `<div class="year-tabs">` + years.map(y =>
+      `<button class="year-tab ${y===state.currentYear?'active':''}" onclick="switchYear(${y})">${y}</button>`
+    ).join('') + `</div>`;
+  }
+
+  let navHtml = `
+    <button class="nav-btn ${v.type==='overview'?'active':''}" onclick="goto({type:'overview'})">Overview</button>`;
+
+  groups.forEach(g => {
+    navHtml += `<div class="category-block"><div class="category-label">${esc(g.category)}</div>`;
+    g.subjects.forEach(s => {
+      const active = v.type==='subject' && v.code===s.subject_code;
+      const col = sealColor(s.subject_category);
+      const rot = sealRotation(s.subject_code);
+      navHtml += `
+        <button class="subject-row ${active?'active':''}" onclick='goto({type:"subject", code:${JSON.stringify(s.subject_code)}, levelIdx:0})'>
+          <span class="seal" style="color:${col}; transform:rotate(${rot});">${esc(s.subject_code)}</span>
+          <span class="sname">${esc(s.subject_name)}</span>
+          <span class="scount">${s.levels.length}</span>
+        </button>`;
+    });
+    navHtml += `</div>`;
+  });
+
+  navHtml += `
+    <div class="category-block">
+      <div class="category-label">Records</div>
+      <button class="nav-btn ${v.type==='results'?'active':''}" onclick="goto({type:'results'})">Results Ledger</button>
+      <button class="nav-btn ${v.type==='report'?'active':''}" onclick="goto({type:'report'})">Inspector's Report</button>
+      <button class="nav-btn ${v.type==='analysis'?'active':''}" onclick="goto({type:'analysis'})">📊 Analysis / Evolution</button>
+    </div>
+    <div class="category-block">
+      <div class="category-label">For Fun</div>
+      <button class="nav-btn ${v.type==='quiz'?'active':''}" onclick="goto({type:'quiz'})">🎓 Sit the Exam</button>
+      <button class="nav-btn ${v.type==='archive'?'active':''}" onclick="goto({type:'archive'})">🖼️ Gallery & Anthology</button>
+    </div>`;
+
+  sb.innerHTML = `
+    <div class="spine">
+      <div class="yr">${meta.year}<sup>A.D.</sup></div>
+      <div class="subtitle">${esc(meta.title)}</div>
+      ${yearTabsHtml}
+    </div>
+    <div class="search-wrap">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--cream-text)"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="search-input" placeholder="Search ${meta.year} questions & tags…" value="${esc(state.query)}">
+    </div>
+    <nav class="primary">${navHtml}</nav>
+    <div class="sidebar-footer">
+      <button class="load-folder-btn" onclick="loadFolder()">📁 Load Folder</button>
+      <button class="add-year-btn" onclick="document.getElementById('file-input').click()">+ Add file</button>
+      <div class="hint">Drop a JSON file anywhere to add it.</div>
+    </div>
+  `;
+
+  const searchInput = document.getElementById('search-input');
+  if(searchInput){
+    searchInput.addEventListener('input', (e) => {
+      state.query = e.target.value;
+      if(state.query.trim().length >= 2){
+        state.view = { type: 'search' };
+      } else if(state.view.type === 'search'){
+        state.view = { type: 'overview' };
+      }
+      render();
+      const el = document.getElementById('search-input');
+      if(el){ el.focus(); el.setSelectionRange(state.query.length, state.query.length); }
+    });
+  }
+}
+
+/* ============================================================
+   MAIN VIEWS
+   ============================================================ */
+function renderMain(){
+  const inner = document.getElementById('main-inner');
+  const data = currentData();
+
+  let errorHtml = '';
+  if(state.error){
+    errorHtml = `<div class="error-banner">⚠️ ${esc(state.error)} <button style="background:none;border:none;color:var(--oxblood);text-decoration:underline;font-size:0.85rem;" onclick="clearError()">Dismiss</button></div>`;
+  }
+
+  if(!data){
+    inner.innerHTML = errorHtml + `
+      <div class="empty-state">
+        <h2>No ledger open</h2>
+        <p>Drop a year's exam-paper JSON anywhere on this page, or use the sidebar buttons to load a folder or individual file.</p>
+      </div>`;
+    return;
+  }
+
+  const v = state.view;
+  let html = errorHtml;
+  if(v.type === 'overview') html += renderOverview(data);
+  else if(v.type === 'subject') html += renderSubject(data, v);
+  else if(v.type === 'results') html += renderResults(data);
+  else if(v.type === 'report') html += renderReport(data);
+  else if(v.type === 'analysis') html += renderAnalysis();
+  else if(v.type === 'search') html += renderSearch(data);
+  else if(v.type === 'quiz') html += renderQuiz();
+  else if(v.type === 'archive') html += renderArchive();
+  else html += renderOverview(data);
+
+  inner.innerHTML = html;
+
+  if(v.type === 'subject' && v.flashQ){
+    const el = document.getElementById('q-' + v.flashQ);
+    if(el){
+      el.scrollIntoView({block:'center'});
+      el.classList.add('flash');
+    }
+  }
+}
+
+/* ----- overview ----- */
+function renderOverview(data){
+  const meta = data.document_metadata;
+  const groups = groupSubjects(data.subjects);
+
+  const sealGrid = data.subjects.map(s => {
+    const col = sealColor(s.subject_category);
+    const rot = sealRotation(s.subject_code);
+    return `
+      <button class="seal-grid-item" onclick='goto({type:"subject", code:${JSON.stringify(s.subject_code)}, levelIdx:0})'>
+        <span class="seal lg" style="color:${col}; transform:rotate(${rot});">${esc(s.subject_code)}</span>
+        <span class="name">${esc(s.subject_name)}</span>
+      </button>`;
+  }).join('');
+
+  return `
+    <div class="cover-plate">
+      <div class="cover-eyebrow">${esc(meta.publisher)}</div>
+      <div class="cover-title">${esc(meta.title)}</div>
+      <div class="cover-sub">${meta.year} &middot; ${data.subjects.length} subjects examined across ${meta.total_schools} schools</div>
+      <div class="cover-meta">
+        <span>Price: ${esc(meta.price)}</span>
+        <span>Pages: ${esc(meta.total_pages)}</span>
+        <span>Published ${esc(meta.publication_date)}</span>
+        <span>Doc. ${esc(meta.document_id)}</span>
+      </div>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-plate"><div class="num">${meta.total_candidates ? meta.total_candidates.toLocaleString() : '—'}</div><div class="lbl">Candidates</div></div>
+<div class="stat-plate"><div class="num">${meta.total_schools ? meta.total_schools.toLocaleString() : '—'}</div><div class="lbl">Schools</div></div>
+<div class="stat-plate"><div class="num">${meta.total_papers_taken ? meta.total_papers_taken.toLocaleString() : '—'}</div><div class="lbl">Papers taken</div></div>
+      <div class="stat-plate"><div class="num">${data.subjects.length}</div><div class="lbl">Subjects offered</div></div>
+    </div>
+
+    <div class="section-heading">The Subjects</div>
+    <div class="seal-grid">${sealGrid}</div>
+
+    <div class="section-heading">Finding your way</div>
+    <p style="font-size:0.92rem; color:var(--charcoal-soft); line-height:1.6;">
+      Use the ledger on the left to open a subject's paper, complete with its sections and every question set that year.
+      The <a href="#" onclick="goto({type:'results'}); return false;">Results Ledger</a> shows how candidates fared, and the
+      <a href="#" onclick="goto({type:'report'}); return false;">Inspector's Report</a> holds the examiner's own account of the year.
+      Search the sidebar to jump straight to a question or topic.
+      When you have loaded multiple years, try the <a href="#" onclick="goto({type:'analysis'}); return false;">Analysis / Evolution</a> view.
+    </p>
+  `;
+}
+
+/* ----- subject ----- */
+function renderSubject(data, v){
+  const subj = data.subjects.find(s => s.subject_code === v.code);
+  if(!subj){ return `<div class="empty-state"><h2>Subject not found</h2></div>`; }
+  const levelIdx = Math.min(v.levelIdx || 0, subj.levels.length - 1);
+  const level = subj.levels[levelIdx];
+
+  const tabsHtml = subj.levels.map((l, i) => `
+    <button class="level-tab ${i===levelIdx?'active':''}" onclick='goto({type:"subject", code:${JSON.stringify(subj.subject_code)}, levelIdx:${i}})'>${esc(l.level)}</button>
+  `).join('');
+
+  let dictationHtml = '';
+  if(level.passage_for_dictation && level.passage_for_dictation.canonical){
+    dictationHtml = `
+      <div class="dictation-block">
+        <span class="label">Passage for Dictation</span>
+        <p>&ldquo;${esc(level.passage_for_dictation.canonical)}&rdquo;</p>
+      </div>`;
+  }
+
+  let sectionsHtml = '';
+  (level.sections || []).forEach(sec => {
+    const note = sec.min_questions_to_attempt ? `at least ${sec.min_questions_to_attempt} question${sec.min_questions_to_attempt>1?'s':''} required` : '';
+    let qHtml = '';
+    (sec.questions || []).forEach(q => {
+      const qid = subj.subject_code + '-' + levelIdx + '-' + sec.section_identifier + '-' + q.question_number;
+      const tags = (q.tags || []).map(t => `<span class="pill">${esc(t)}</span>`).join('');
+      qHtml += `
+        <div class="q-card" id="q-${esc(qid)}">
+          <div class="q-num">${esc(q.question_number)}</div>
+          <div class="q-body">
+            <div class="q-text">${esc(q.question_text)}</div>
+            <div class="q-tags"><span class="pill type">${esc((q.question_type||'').replace(/_/g,' '))}</span>${tags}</div>
+          </div>
+        </div>`;
+    });
+    sectionsHtml += `
+      <div class="section-block">
+        <div class="section-title-row">
+          <span class="section-roman">Section ${esc(sec.section_identifier)}</span>
+          ${note ? `<span class="section-note">${note}</span>` : ''}
+        </div>
+        ${qHtml || '<p style="color:var(--charcoal-soft); font-size:0.88rem;">No questions recorded.</p>'}
+      </div>`;
+  });
+
+  return `
+    <div class="subject-header">
+      <span class="seal lg" style="color:${sealColor(subj.subject_category)}; transform:rotate(${sealRotation(subj.subject_code)});">${esc(subj.subject_code)}</span>
+      <div>
+        <h1>${esc(subj.subject_name)}</h1>
+        <div class="meta-cat">${esc(subj.subject_category)}</div>
+      </div>
+    </div>
+    <div class="level-tabs">${tabsHtml}</div>
+    <div class="paper-meta">
+      ${level.date ? `<span><b>Date</b> ${esc(level.date)}</span>` : ''}
+      ${level.time ? `<span><b>Time</b> ${esc(level.time)}</span>` : ''}
+      ${level.duration_minutes ? `<span><b>Duration</b> ${esc(level.duration_minutes)} min</span>` : ''}
+    </div>
+    ${level.instructions ? `<div class="instructions-banner">${esc(level.instructions)}</div>` : ''}
+    ${dictationHtml}
+    ${sectionsHtml || '<p>No sections recorded for this level.</p>'}
+  `;
+}
+
+/* ----- results ----- */
+function renderResults(data){
+  const results = data.results;
+  if(!results) return `<div class="empty-state"><h2>No results recorded for this year</h2></div>`;
+
+  const subjByCode = {};
+  data.subjects.forEach(s => subjByCode[s.subject_code] = s);
+
+  const rows = (results.subject_results || []).map(r => {
+    const subj = subjByCode[r.subject_code];
+    const name = subj ? subj.subject_name : r.subject_code;
+    const passRate = r.presented ? Math.round((r.total_passes / r.presented) * 100) : 0;
+    return `
+      <tr>
+        <td>${esc(name)} <span class="stamp-font" style="font-size:0.65rem; color:var(--charcoal-soft);">${esc(r.subject_code)}</span></td>
+        <td class="num-cell">${r.presented ?? '—'}</td>
+        <td class="num-cell">${r.lower_grade ?? '—'}</td>
+        <td class="num-cell">${r.higher_grade ?? '—'}</td>
+        <td class="num-cell">${r.honours_grade ?? '—'}</td>
+        <td class="num-cell">${r.total_passes ?? '—'}</td>
+        <td class="bar-cell">
+          <div class="bar-track"><div class="bar-fill" style="width:${passRate}%;"></div></div>
+          <div style="font-size:0.68rem; color:var(--charcoal-soft); margin-top:3px;">${passRate}%</div>
+        </td>
+      </tr>`;
+  }).join('');
+
+  const schools = (results.schools || []).map(s => `<span class="school-chip">${esc(s)}</span>`).join('');
+
+  return `
+    <h1>Results Ledger</h1>
+    <div class="stat-row">
+      <div class="stat-plate"><div class="num">${(results.candidate_count||0).toLocaleString()}</div><div class="lbl">Candidates</div></div>
+      <div class="stat-plate"><div class="num">${(results.school_count||0).toLocaleString()}</div><div class="lbl">Schools</div></div>
+      <div class="stat-plate"><div class="num">${(results.papers_taken||0).toLocaleString()}</div><div class="lbl">Papers taken</div></div>
+    </div>
+
+    <div class="section-heading">Passes by Subject</div>
+    <table class="ledger-table">
+      <thead><tr><th>Subject</th><th>Presented</th><th>Lower</th><th>Higher</th><th>Honours</th><th>Total Passes</th><th>Pass rate</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+
+    <div class="section-heading">Schools Presenting Candidates (${(results.schools||[]).length})</div>
+    <div class="school-chips">${schools}</div>
+  `;
+}
+
+/* ----- report ----- */
+function renderReport(data){
+  const report = data.report;
+  if(!report) return `<div class="empty-state"><h2>No inspector's report for this year</h2></div>`;
+  const paras = (report.text || '').split(/\n\s*\n/).filter(p => p.trim().length);
+  const html = paras.map(p => `<p>${esc(p.trim())}</p>`).join('');
+  return `
+    <div class="letterhead">
+      <h1 class="rtitle">${esc(report.title || "Inspector's Report")}</h1>
+      <div class="rmeta">${esc(report.author || '')}${report.author && report.date ? ' &middot; ' : ''}${esc(report.date || '')}</div>
+    </div>
+    <div class="report-text">${html}</div>
+  `;
+}
+
+/* ----- search ----- */
+function renderSearch(data){
+  const q = state.query.trim();
+  if(q.length < 2) return `<div class="empty-state"><h2>Keep typing…</h2></div>`;
+  const qLower = q.toLowerCase();
+  const results = [];
+
+  data.subjects.forEach((subj, si) => {
+    subj.levels.forEach((level, li) => {
+      (level.sections || []).forEach(sec => {
+        (sec.questions || []).forEach(qn => {
+          const hay = (qn.question_text + ' ' + (qn.tags||[]).join(' ') + ' ' + subj.subject_name).toLowerCase();
+          if(hay.includes(qLower)){
+            results.push({ subj, level, levelIdx: li, sec, q: qn });
+          }
+        });
+      });
+    });
+  });
+
+  if(!results.length){
+    return `<h1>Search</h1><p style="color:var(--charcoal-soft);">No questions match &ldquo;${esc(q)}&rdquo;.</p>`;
+  }
+
+  const items = results.slice(0, 200).map(r => {
+    const qid = r.subj.subject_code + '-' + r.levelIdx + '-' + r.sec.section_identifier + '-' + r.q.question_number;
+    const path = `${r.subj.subject_name} &middot; ${r.level.level} &middot; Sec. ${r.sec.section_identifier} &middot; Q${r.q.question_number}`;
+    const snip = snippetAround(r.q.question_text, q);
+    return `
+      <div class="search-result">
+        <span class="path">${path}</span>
+        <span class="snip">${highlightMatch(snip, q)}</span>
+        <button class="goto" onclick='goto({type:"subject", code:${JSON.stringify(r.subj.subject_code)}, levelIdx:${r.levelIdx}, flashQ:${JSON.stringify(qid)}})'>Open paper →</button>
+      </div>`;
+  }).join('');
+
+  return `<h1>Search results</h1><p style="color:var(--charcoal-soft); font-size:0.85rem;">${results.length} question${results.length>1?'s':''} matching &ldquo;${esc(q)}&rdquo;</p>${items}`;
+}
+
+/* ============================================================
+   QUIZ — "Sit the Exam"
+   ============================================================ */
+function pickQuizQuestion(){
+  const pool = allQuestionsFlat().filter(item => item.question.question_text && item.question.question_text.length > 20);
+  if(!pool.length) return null;
+  return pool[Math.floor(Math.random() * pool.length)];
+}
+function newQuizQuestion(){
+  const picked = pickQuizQuestion();
+  state.quiz = picked ? { ...picked, revealed: false, answerDraft: '' } : null;
+  render();
+}
+function revealQuiz(){
+  const ta = document.getElementById('quiz-answer');
+  if(ta && state.quiz) state.quiz.answerDraft = ta.value;
+  if(state.quiz) state.quiz.revealed = true;
+  render();
+}
+function openQuizSource(){
+  const item = state.quiz;
+  if(!item) return;
+  const levelIdx = item.subject.levels.indexOf(item.level);
+  const qid = item.subject.subject_code + '-' + levelIdx + '-' + (item.section.section_identifier || '') + '-' + item.question.question_number;
+  state.currentYear = item.year;
+  goto({ type: 'subject', code: item.subject.subject_code, levelIdx, flashQ: qid });
+}
+function renderQuiz(){
+  if(!Object.keys(state.years).length){
+    return `<div class="empty-state"><h2>No papers loaded yet</h2><p>Load a year to pull a random question from it.</p></div>`;
+  }
+  if(!state.quiz){
+    const picked = pickQuizQuestion();
+    state.quiz = picked ? { ...picked, revealed: false, answerDraft: '' } : null;
+  }
+  if(!state.quiz){
+    return `<div class="empty-state"><h2>No answerable questions found</h2></div>`;
+  }
+  const item = state.quiz;
+  const text = item.question.question_text;
+
+  let revealHtml = '';
+  if(item.revealed){
+    const words = tokenizeAllWords(text);
+    const subPartCount = (item.question.subparts && item.question.subparts.length)
+      ? item.question.subparts.length
+      : (text.match(/\([a-z]\.?\)/gi) || []).length;
+    const tier = classifyVerb(text);
+    const entities = extractProperNouns(text);
+    const load = countNumericLoad(text);
+    revealHtml = `
+      <div class="letterhead" style="margin-top:22px;">
+        <h1 class="rtitle">${esc(item.subject.subject_name)} &middot; ${esc(item.level.level)}</h1>
+        <div class="rmeta">${item.year} &middot; Section ${esc(item.section.section_identifier || '—')} &middot; Q${esc(item.question.question_number)}</div>
+      </div>
+      <div class="atlas-stat-grid" style="margin-top:10px;">
+        <div class="atlas-stat"><div class="value">${words.length}</div><div class="label">words</div></div>
+        <div class="atlas-stat"><div class="value">${subPartCount}</div><div class="label">sub-parts</div></div>
+        <div class="atlas-stat"><div class="value" style="text-transform:capitalize;">${tier}</div><div class="label">demand tier</div></div>
+        <div class="atlas-stat"><div class="value">${entities.length}</div><div class="label">named entities</div></div>
+        ${load.mathExprs ? `<div class="atlas-stat"><div class="value">${load.mathExprs}</div><div class="label">math expressions</div></div>` : ''}
+      </div>
+      ${(item.question.tags||[]).length ? `<div class="atlas-tag-cloud" style="margin-top:12px;">${item.question.tags.map(t=>`<span class="atlas-tag" style="cursor:default;">${esc(t)}</span>`).join('')}</div>` : ''}
+      <button class="load-folder-btn" style="margin-top:18px;" onclick="openQuizSource()">Open the full paper →</button>
+    `;
+  }
+
+  return `
+    <h1>🎓 Sit the Exam</h1>
+    <p style="color:var(--charcoal-soft); font-size:0.92rem;">A random question pulled from every year you've loaded. Give it a go — no marks awarded, no invigilator watching.</p>
+    <div class="report-text" style="margin-top:20px; font-size:1.05rem;">
+      <p>${esc(text)}</p>
+    </div>
+    <textarea id="quiz-answer" placeholder="Your attempt (just for you — nothing is saved)…" style="width:100%; min-height:120px; margin-top:14px; padding:12px; font-family:inherit; font-size:0.95rem; border:1px solid rgba(43,38,33,.18); border-radius:6px; resize:vertical; box-sizing:border-box;">${esc(item.answerDraft||'')}</textarea>
+    <div style="display:flex; gap:10px; margin-top:14px;">
+      ${item.revealed ? '' : `<button class="load-folder-btn" onclick="revealQuiz()">Reveal the paper →</button>`}
+      <button class="add-year-btn" onclick="newQuizQuestion()">🎲 Another one</button>
+    </div>
+    ${revealHtml}
+  `;
+}
+
+/* ============================================================
+   ARCHIVE — Gallery & Anthology
+   ============================================================ */
+function collectNamedCitations(){
+  const seen = new Map();
+  const artworkPattern = /^[^()]+\(\d{4}\)\s*(?:,[^()]*)?\s*by\s+.+$/i;
+  allQuestionsFlat().forEach(item => {
+    const matches = item.question.question_text.match(/\[([^\]]+)\]/g) || [];
+    matches.forEach(m => {
+      const content = m.slice(1, -1).trim();
+      if(!artworkPattern.test(content)) return;
+      if(!seen.has(content) || seen.get(content).year > item.year){
+        seen.set(content, { text: content, year: item.year, subject: item.subject.subject_name });
+      }
+    });
+  });
+  return Array.from(seen.values()).sort((a,b) => a.year - b.year || a.text.localeCompare(b.text));
+}
+function collectDictationPassages(){
+  const out = [];
+  Object.keys(state.years).forEach(yStr => {
+    const y = Number(yStr);
+    const d = state.years[y];
+    (d.subjects || []).forEach(s => {
+      (s.levels || []).forEach(l => {
+        const p = l.passage_for_dictation;
+        if(p && p.canonical){
+          out.push({ year: y, subject: s.subject_name, level: l.level, text: p.canonical });
+        }
+      });
+    });
+  });
+  return out.sort((a,b) => a.year - b.year);
+}
+function renderArchive(){
+  if(!Object.keys(state.years).length){
+    return `<div class="empty-state"><h2>No papers loaded yet</h2></div>`;
+  }
+  const citations = collectNamedCitations();
+  const passages = collectDictationPassages();
+
+  const galleryHtml = citations.length ? citations.map(c => `
+    <div style="padding:12px 0; border-bottom:1px solid rgba(43,38,33,.1);">
+      <div style="font-style:italic;">${esc(c.text)}</div>
+      <div class="atlas-small" style="margin-top:3px;">${c.year} &middot; ${esc(c.subject)}</div>
+    </div>
+  `).join('') : `<p class="atlas-empty">Nothing bracketed and named turned up in the loaded years yet — Art &amp; Design papers tend to be where these live.</p>`;
+
+  const anthologyHtml = passages.length ? passages.map(p => `
+    <div class="letterhead" style="margin-top:22px;">
+      <div class="rmeta">Dictated to ${esc(p.subject)} (${esc(p.level)}) candidates, ${p.year}</div>
+    </div>
+    <div class="report-text"><p>${esc(p.text)}</p></div>
+  `).join('') : `<p class="atlas-empty">No dictation passages found in the loaded years.</p>`;
+
+  return `
+    <h1>🖼️ Gallery &amp; Anthology</h1>
+    <p style="color:var(--charcoal-soft); font-size:0.92rem;">Two things the exam papers left behind by accident: real artworks and photographs named for candidates to critique, and the passages read aloud for dictation — a stray little reading list, un-curated by anyone with taste.</p>
+
+    <div class="section-heading">Named in the Exam Papers</div>
+    <div>${galleryHtml}</div>
+
+    <div class="section-heading">The Dictation Anthology</div>
+    <div>${anthologyHtml}</div>
+  `;
+}
+
+/* ============================================================
+   ANALYSIS / EVOLUTION
+   ============================================================ */
+function renderAnalysis(){
+  const years = Object.keys(state.years).map(Number).sort((a,b)=>a-b);
+  if(years.length < 2){
+    return `
+      <h1>📊 Analysis / Examination Atlas</h1>
+      <p style="color:var(--charcoal-soft);">Load at least two years to explore subjects, levels, paper structure, question types and topics over time.</p>
+      <p style="color:var(--charcoal-soft);">Use the <strong>Load Folder</strong> button in the sidebar to load your JSON files.</p>
+    `;
+  }
+
+  const allData = years.map(y => state.years[y]);
+  const allSubjects = [];
+  const subjectByYear = {};
+  const levelByYear = {};
+  const questionStatsByYear = {};
+  const tagStatsByYear = {};
+  const globalTags = {};
+  const globalTypes = {};
+
+  // read filter controls early so the aggregation loop below can respect them
+  const selectedSubjectPre = document.getElementById('atlas-subject')?.value || '';
+  const selectedLevelPre = document.getElementById('atlas-level')?.value || '';
+
+  /* language stats, per year (respects the subject/level filters above) */
+  const langByYear = {}; // y -> { totalWords, totalQuestions, totalSentences, wordFreq:{} }
+  const globalWordFreq = {};
+  let globalWordTotal = 0;
+
+  /* readability stats, per year — uses ALL words (unfiltered) for a standard grade-level estimate */
+  const readByYear = {}; // y -> { totalQuestions, totalWords, totalSentences, totalSyllables }
+
+  /* structural complexity, per year */
+  const structByYear = {}; // y -> { totalQuestions, totalSubParts, totalListItems, totalConnectives, totalSentences }
+
+  /* cognitive demand, entity/factual load, numeric/notation load — content complexity, per year */
+  const demandByYear = {};  // y -> { total, recall, explain, analyse, unclassified }
+  const entityByYear = {};  // y -> { totalQuestions, totalEntities }
+  const numericByYear = {}; // y -> { totalQuestions, totalMathExprs, totalDigitGroups }
+
+  /* exam results / participation, per year */
+  const resultsByYear = {}; // y -> subject_code -> row
+
+  years.forEach(y => {
+    const d = state.years[y];
+    subjectByYear[y] = d.subjects || [];
+    levelByYear[y] = {};
+    questionStatsByYear[y] = {};
+    tagStatsByYear[y] = {};
+    langByYear[y] = { totalWords: 0, totalQuestions: 0, totalSentences: 0, wordFreq: {} };
+    readByYear[y] = { totalQuestions: 0, totalWords: 0, totalSentences: 0, totalSyllables: 0 };
+    structByYear[y] = { totalQuestions: 0, totalSubParts: 0, totalListItems: 0, totalConnectives: 0, totalSentences: 0 };
+    demandByYear[y] = { total: 0, recall: 0, explain: 0, analyse: 0, unclassified: 0 };
+    entityByYear[y] = { totalQuestions: 0, totalEntities: 0 };
+    numericByYear[y] = { totalQuestions: 0, totalMathExprs: 0, totalDigitGroups: 0 };
+
+    resultsByYear[y] = {};
+    ((d.results && d.results.subject_results) || []).forEach(r => {
+      resultsByYear[y][r.subject_code] = r;
+    });
+
+    (d.subjects || []).forEach(s => {
+      allSubjects.push({year:y, subject:s});
+      const subjectMatches = !selectedSubjectPre || s.subject_code === selectedSubjectPre;
+      (s.levels || []).forEach(l => {
+        const name = l.level || 'Unspecified';
+        levelByYear[y][name] = (levelByYear[y][name] || 0) + 1;
+        const levelMatches = !selectedLevelPre || name === selectedLevelPre;
+        (l.sections || []).forEach(sec => {
+          (sec.questions || []).forEach(q => {
+            const type = (q.question_type || 'unspecified').replace(/_/g,' ');
+            questionStatsByYear[y][type] = (questionStatsByYear[y][type] || 0) + 1;
+            globalTypes[type] = (globalTypes[type] || 0) + 1;
+            (q.tags || []).forEach(tag => {
+              tagStatsByYear[y][tag] = (tagStatsByYear[y][tag] || 0) + 1;
+              globalTags[tag] = (globalTags[tag] || 0) + 1;
+            });
+
+            if(subjectMatches && levelMatches && q.question_text){
+              const text = q.question_text;
+              const lang = langByYear[y];
+              lang.totalQuestions++;
+              const { sentences, words: sentWords } = countSentences(text);
+              lang.totalSentences += sentences;
+              const tokens = tokenizeWords(text);
+              lang.totalWords += tokens.length || sentWords;
+              tokens.forEach(w => {
+                lang.wordFreq[w] = (lang.wordFreq[w] || 0) + 1;
+                globalWordFreq[w] = (globalWordFreq[w] || 0) + 1;
+                globalWordTotal++;
+              });
+
+              // readability: uses every word (not stopword-filtered) for a standard grade-level estimate
+              const allWords = tokenizeAllWords(text);
+              const read = readByYear[y];
+              read.totalQuestions++;
+              read.totalSentences += (sentences || 1);
+              read.totalWords += allWords.length;
+              allWords.forEach(w => { read.totalSyllables += estimateSyllables(w); });
+
+              // structural complexity: lettered sub-parts, enumerated list items, connective density
+              const struct = structByYear[y];
+              struct.totalQuestions++;
+              const subPartCount = (q.subparts && q.subparts.length)
+                ? q.subparts.length
+                : (text.match(/\([a-z]\.?\)/gi) || []).length;
+              struct.totalSubParts += subPartCount;
+              struct.totalListItems += (text.match(/[,;]/g) || []).length;
+              struct.totalConnectives += (text.match(/\b(and|which|that|but|because|since|while|although|whereas|who|whom|if|unless)\b/gi) || []).length;
+              struct.totalSentences += (sentences || 1);
+
+              // cognitive-demand tier, from the leading verb
+              const demand = demandByYear[y];
+              demand.total++;
+              demand[classifyVerb(text)]++;
+
+              // named-entity / factual load
+              const entities = extractProperNouns(text);
+              const ent = entityByYear[y];
+              ent.totalQuestions++;
+              ent.totalEntities += entities.length;
+
+              // numeric / mathematical-notation load
+              const load = countNumericLoad(text);
+              const numAgg = numericByYear[y];
+              numAgg.totalQuestions++;
+              numAgg.totalMathExprs += load.mathExprs;
+              numAgg.totalDigitGroups += load.digitGroups;
+            }
+          });
+        });
+      });
+    });
+  });
+
+  const subjectCodes = [...new Set(allSubjects.map(x => x.subject.subject_code))].sort();
+  const subjectNames = {};
+  allSubjects.forEach(x => subjectNames[x.subject.subject_code] = x.subject.subject_name);
+
+  const levelNames = [...new Set(
+    Object.values(levelByYear).flatMap(x => Object.keys(x))
+  )].sort((a,b) => {
+    const rank = {
+      'Lower Grade':1,'Ordinary Grade':2,'Higher Grade':3,
+      'Lower':4,'Ordinary':5,'Higher':6,'Intermediate 1':7,'Intermediate 2':8,
+      'Standard Grade':9,'National 3':10,'National 4':11,'National 5':12,
+      'Advanced Higher':13
+    };
+    return (rank[a] || 99) - (rank[b] || 99) || a.localeCompare(b);
+  });
+
+  const selectedSubject = selectedSubjectPre;
+  const selectedLevel = selectedLevelPre;
+  const subjectOptions = ['<option value="">All subjects</option>']
+    .concat(subjectCodes.map(c => `<option value="${esc(c)}" ${selectedSubject===c?'selected':''}>${esc(subjectNames[c] || c)}</option>`))
+    .join('');
+  const levelOptions = ['<option value="">All levels</option>']
+    .concat(levelNames.map(l => `<option value="${esc(l)}" ${selectedLevel===l?'selected':''}>${esc(l)}</option>`))
+    .join('');
+
+  const filteredSubjects = (y) => (subjectByYear[y] || []).filter(s => {
+    if(selectedSubject && s.subject_code !== selectedSubject) return false;
+    if(selectedLevel && !(s.levels || []).some(l => l.level === selectedLevel)) return false;
+    return true;
+  });
+
+  function svgEsc(s){ return esc(s).replace(/'/g,'&#39;'); }
+
+  /* ---- A. examination scale ---- */
+  const totals = allData.map(d => d.document_metadata || {});
+  const latest = totals[totals.length-1] || {};
+  const totalSubjectAppearances = allSubjects.length;
+  const totalQuestions = Object.values(globalTypes).reduce((a,b)=>a+b,0);
+  const totalTags = Object.keys(globalTags).length;
+  const scaleStats = `
+    <div class="atlas-stat-grid">
+      <div class="atlas-stat"><div class="value">${years.length}</div><div class="label">years loaded</div></div>
+      <div class="atlas-stat"><div class="value">${subjectCodes.length}</div><div class="label">distinct subject codes</div></div>
+      <div class="atlas-stat"><div class="value">${levelNames.length}</div><div class="label">recorded level names</div></div>
+      <div class="atlas-stat"><div class="value">${totalQuestions.toLocaleString()}</div><div class="label">questions in loaded data</div></div>
+      <div class="atlas-stat"><div class="value">${totalTags.toLocaleString()}</div><div class="label">distinct question tags</div></div>
+      <div class="atlas-stat"><div class="value">${esc(latest.total_candidates || '—')}</div><div class="label">candidates in latest year</div></div>
+      <div class="atlas-stat"><div class="value">${globalWordTotal.toLocaleString()}</div><div class="label">words analysed (question text)</div></div>
+    </div>`;
+
+  /* ---- B. subject lifespan timeline ---- */
+  const displayCodes = selectedSubject ? [selectedSubject] : subjectCodes;
+  const rowH = 28, left = 190, top = 34, yearW = Math.max(58, Math.min(105, 900 / years.length));
+  const width = left + years.length * yearW + 25;
+  const height = top + displayCodes.length * rowH + 35;
+  let timelineSvg = `<svg class="atlas-svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg">`;
+  years.forEach((y,i) => {
+    const x = left + i*yearW + yearW/2;
+    timelineSvg += `<line x1="${x}" y1="${top-14}" x2="${x}" y2="${height-22}" stroke="rgba(43,38,33,.08)"/>`;
+    timelineSvg += `<text x="${x}" y="${top-18}" text-anchor="middle" font-size="10" fill="#4a4238">${y}</text>`;
+  });
+  displayCodes.forEach((code,ri) => {
+    const y = top + ri*rowH;
+    timelineSvg += `<text x="${left-10}" y="${y+5}" text-anchor="end" font-size="11" fill="#2b2621">${svgEsc(subjectNames[code] || code)}</text>`;
+    years.forEach((yr,yi) => {
+      const s = (subjectByYear[yr] || []).find(x => x.subject_code === code);
+      if(s){
+        const x = left + yi*yearW + 5;
+        const w = Math.max(12, yearW-10);
+        const col = sealColor(s.subject_category || 'Other');
+        timelineSvg += `<rect class="atlas-clickable" onclick='goto({type:"subject",code:${JSON.stringify(code)},levelIdx:0})' x="${x}" y="${y-8}" width="${w}" height="16" rx="3" fill="${col}" opacity=".82"><title>${svgEsc(s.subject_name)} — ${yr}</title></rect>`;
+      }
+    });
+  });
+  timelineSvg += `</svg>`;
+
+  /* ---- C. subject × level × year matrix ---- */
+  const matrixSubjects = displayCodes;
+  let matrix = `<table class="atlas-table"><thead><tr><th>Subject</th>${years.map(y=>`<th>${y}</th>`).join('')}</tr></thead><tbody>`;
+  matrixSubjects.forEach(code => {
+    matrix += `<tr><td><span class="atlas-subject-link" onclick='goto({type:"subject",code:${JSON.stringify(code)},levelIdx:0})'>${esc(subjectNames[code] || code)}</span></td>`;
+    years.forEach(y => {
+      const s = (subjectByYear[y] || []).find(x => x.subject_code === code);
+      let cell = '—';
+      if(s){
+        const ls = (s.levels || []).map(l => l.level || 'Unspecified');
+        const shown = selectedLevel ? ls.filter(x => x === selectedLevel) : ls;
+        if(shown.length) cell = shown.map(l => `<span class="pill">${esc(l)}</span>`).join(' ');
+      }
+      matrix += `<td>${cell}</td>`;
+    });
+    matrix += `</tr>`;
+  });
+  matrix += `</tbody></table>`;
+
+  /* ---- D. level terminology over time ---- */
+  const levelRows = selectedLevel ? [selectedLevel] : levelNames;
+  let levelSvg = `<svg class="atlas-svg" width="${left + years.length*yearW + 25}" height="${top + levelRows.length*rowH + 35}" xmlns="http://www.w3.org/2000/svg">`;
+  years.forEach((yr,i) => {
+    const x = left + i*yearW + yearW/2;
+    levelSvg += `<line x1="${x}" y1="${top-14}" x2="${x}" y2="${top + levelRows.length*rowH}" stroke="rgba(43,38,33,.08)"/>`;
+    levelSvg += `<text x="${x}" y="${top-18}" text-anchor="middle" font-size="10" fill="#4a4238">${yr}</text>`;
+  });
+  levelRows.forEach((lvl,ri) => {
+    const y = top + ri*rowH;
+    levelSvg += `<text x="${left-10}" y="${y+5}" text-anchor="end" font-size="11" fill="#2b2621">${svgEsc(lvl)}</text>`;
+    years.forEach((yr,yi) => {
+      const count = levelByYear[yr][lvl] || 0;
+      if(count){
+        const x = left + yi*yearW + 5;
+        const w = Math.max(12, yearW-10);
+        const opacity = Math.min(.95, .25 + count/Math.max(...years.map(y => levelByYear[y][lvl] || 0),1)*.7);
+        levelSvg += `<rect x="${x}" y="${y-8}" width="${w}" height="16" rx="3" fill="var(--ink-navy)" opacity="${opacity}"><title>${lvl}: ${count} subject(s) in ${yr}</title></rect>`;
+      }
+    });
+  });
+  levelSvg += `</svg>`;
+
+  /* ---- E. question type trends ---- */
+  const typeNames = Object.keys(globalTypes).sort((a,b)=>globalTypes[b]-globalTypes[a]).slice(0,12);
+  const typeMax = Math.max(...typeNames.map(t => Math.max(...years.map(y => questionStatsByYear[y][t] || 0))),1);
+  let typeHtml = `<table class="atlas-table"><thead><tr><th>Question type</th>${years.map(y=>`<th>${y}</th>`).join('')}</tr></thead><tbody>`;
+  typeNames.forEach(t => {
+    typeHtml += `<tr><td>${esc(t)}</td>`;
+    years.forEach(y => {
+      const n = questionStatsByYear[y][t] || 0;
+      const pct = n/typeMax*100;
+      typeHtml += `<td><div class="atlas-bar-wrap"><div class="atlas-bar" style="width:${pct}%"></div></div><span class="atlas-small">${n}</span></td>`;
+    });
+    typeHtml += `</tr>`;
+  });
+  typeHtml += `</tbody></table>`;
+
+  /* ---- F. topic/tag explorer ---- */
+  const topTags = Object.entries(globalTags).sort((a,b)=>b[1]-a[1]).slice(0,60);
+  const tagCloud = topTags.map(([tag,n]) =>
+    `<button class="atlas-tag" onclick='goto({type:"search",query:${JSON.stringify(tag)}})'>${esc(tag)} <span class="atlas-small">${n}</span></button>`
+  ).join('');
+
+  /* ---- G. selected subject paper anatomy ---- */
+  let anatomyHtml = '';
+  const anatomySubject = selectedSubject || subjectCodes[0];
+  const anatomyYear = years[years.length-1];
+  const anatomyObj = (subjectByYear[anatomyYear] || []).find(s => s.subject_code === anatomySubject);
+  if(anatomyObj){
+    const anatomyLevels = (anatomyObj.levels || []).filter(l => !selectedLevel || l.level === selectedLevel);
+    anatomyHtml = anatomyLevels.map(l => {
+      const sectionRows = (l.sections || []).map(sec => {
+        const qn = (sec.questions || []).length;
+        const types = {};
+        (sec.questions || []).forEach(q => {
+          const t = (q.question_type || 'unspecified').replace(/_/g,' ');
+          types[t] = (types[t] || 0) + 1;
+        });
+        const dominant = Object.entries(types).sort((a,b)=>b[1]-a[1])[0];
+        return `<tr><td>${esc(sec.section_identifier || '—')}</td><td>${qn}</td><td>${esc(dominant ? dominant[0] : '—')}</td><td>${sec.min_questions_to_attempt || '—'}</td></tr>`;
+      }).join('');
+      return `
+        <div style="margin-bottom:14px;">
+          <h3>${esc(anatomyObj.subject_name)} — ${esc(l.level || 'Unspecified')} (${anatomyYear})</h3>
+          <div class="atlas-small">${esc(l.date || '')} ${l.time ? '· '+esc(l.time) : ''} ${l.duration_minutes ? '· '+esc(l.duration_minutes)+' minutes' : ''}</div>
+          <table class="atlas-table"><thead><tr><th>Section</th><th>Questions</th><th>Most common type</th><th>Min. to attempt</th></tr></thead><tbody>${sectionRows || '<tr><td colspan="4">No sections recorded.</td></tr>'}</tbody></table>
+        </div>`;
+    }).join('');
+  } else {
+    anatomyHtml = `<div class="atlas-empty">No paper data matches the current filters in ${anatomyYear}.</div>`;
+  }
+
+  /* ---- H. candidate/school/papers trend ---- */
+  const scaleMax = Math.max(...years.map(y => Number(state.years[y].document_metadata?.total_candidates || 0)),1);
+  let scaleRows = `<table class="atlas-table"><thead><tr><th>Year</th><th>Candidates</th><th>Schools</th><th>Papers taken</th><th>Pages</th></tr></thead><tbody>`;
+  years.forEach(y => {
+    const m = state.years[y].document_metadata || {};
+    const n = Number(m.total_candidates || 0);
+    scaleRows += `<tr><td>${y}</td><td>${esc(m.total_candidates || '—')}</td><td>${esc(m.total_schools || '—')}</td><td>${esc(m.total_papers_taken || '—')}</td><td>${esc(m.total_pages || '—')}</td></tr>`;
+  });
+  scaleRows += `</tbody></table>`;
+
+  /* ---- I. pass rates & participation over time ---- */
+  const resultSubjectCodes = (selectedSubject ? [selectedSubject] : subjectCodes)
+    .filter(code => years.some(y => resultsByYear[y][code]));
+  let passHtml = `<table class="atlas-table"><thead><tr><th>Subject</th>${years.map(y=>`<th>${y}</th>`).join('')}</tr></thead><tbody>`;
+  let shareHtml = `<table class="atlas-table"><thead><tr><th>Subject</th>${years.map(y=>`<th>${y}</th>`).join('')}</tr></thead><tbody>`;
+  resultSubjectCodes.forEach(code => {
+    const name = subjectNames[code] || code;
+    passHtml += `<tr><td>${esc(name)}</td>`;
+    shareHtml += `<tr><td>${esc(name)}</td>`;
+    years.forEach(y => {
+      const r = resultsByYear[y][code];
+      const meta = state.years[y].document_metadata || {};
+      const totalCand = Number(meta.total_candidates || state.years[y].results?.candidate_count || 0);
+      if(r && r.presented){
+        const passRate = r.total_passes != null ? Math.round((r.total_passes / r.presented) * 100) : null;
+        passHtml += `<td>${passRate!=null ? `<div class="atlas-bar-wrap"><div class="atlas-bar" style="width:${passRate}%"></div></div><span class="atlas-small">${passRate}%</span>` : '<span class="atlas-small">—</span>'}</td>`;
+        const share = totalCand ? Math.round((r.presented / totalCand) * 1000)/10 : null;
+        shareHtml += `<td>${share!=null ? `<div class="atlas-bar-wrap"><div class="atlas-bar" style="width:${Math.min(100,share)}%"></div></div><span class="atlas-small">${share}%</span>` : '<span class="atlas-small">—</span>'}</td>`;
+      } else {
+        passHtml += `<td class="atlas-small">—</td>`;
+        shareHtml += `<td class="atlas-small">—</td>`;
+      }
+    });
+    passHtml += `</tr>`;
+    shareHtml += `</tr>`;
+  });
+  passHtml += `</tbody></table>`;
+  shareHtml += `</tbody></table>`;
+
+  /* ---- J. language of the questions ---- */
+  const langMax = Math.max(...years.map(y => {
+    const lang = langByYear[y];
+    return lang.totalQuestions ? lang.totalWords / lang.totalQuestions : 0;
+  }), 1);
+  let langTable = `<table class="atlas-table"><thead><tr><th>Year</th><th>Questions analysed</th><th>Avg. words / question</th><th>Avg. words / sentence</th></tr></thead><tbody>`;
+  years.forEach(y => {
+    const lang = langByYear[y];
+    const avgWords = lang.totalQuestions ? (lang.totalWords / lang.totalQuestions) : 0;
+    const avgSentWords = lang.totalSentences ? (lang.totalWords / lang.totalSentences) : 0;
+    const pct = avgWords / langMax * 100;
+    langTable += `<tr><td>${y}</td><td class="atlas-small">${lang.totalQuestions}</td><td><div class="atlas-bar-wrap"><div class="atlas-bar" style="width:${pct}%"></div></div><span class="atlas-small">${avgWords.toFixed(1)}</span></td><td class="atlas-small">${avgSentWords.toFixed(1)}</td></tr>`;
+  });
+  langTable += `</tbody></table>`;
+
+  const distinctiveHtml = years.map(y => {
+    const lang = langByYear[y];
+    const entries = Object.entries(lang.wordFreq).filter(([w,n]) => n >= 3);
+    const scored = entries.map(([w,n]) => {
+      const yearShare = n / Math.max(1, lang.totalWords);
+      const globalShare = (globalWordFreq[w] || 0) / Math.max(1, globalWordTotal);
+      return [w, n, globalShare ? yearShare / globalShare : 0];
+    }).sort((a,b) => b[2]-a[2]).slice(0,12);
+    const tags = scored.map(([w,n]) => `<button class="atlas-tag" onclick='goto({type:"search",query:${JSON.stringify(w)}})'>${esc(w)} <span class="atlas-small">${n}</span></button>`).join('');
+    return `<div style="margin-bottom:10px;"><div class="atlas-small" style="margin-bottom:4px;"><b>${y}</b>${selectedSubject ? ' &middot; '+esc(subjectNames[selectedSubject]||selectedSubject) : ''}</div><div class="atlas-tag-cloud">${tags || '<span class="atlas-empty">Not enough data (fewer than 3 uses of any word).</span>'}</div></div>`;
+  }).join('');
+
+  /* ---- K. readability ---- */
+  let readTable = `<table class="atlas-table"><thead><tr><th>Year</th><th>Sentences analysed</th><th>Avg. words / sentence</th><th>Avg. syllables / word</th><th>Approx. reading grade level</th></tr></thead><tbody>`;
+  years.forEach(y => {
+    const r = readByYear[y];
+    const avgSent = r.totalSentences ? r.totalWords / r.totalSentences : 0;
+    const avgSyll = r.totalWords ? r.totalSyllables / r.totalWords : 0;
+    const fk = (r.totalWords && r.totalSentences) ? (0.39*avgSent + 11.8*avgSyll - 15.59) : 0;
+    readTable += `<tr><td>${y}</td><td class="atlas-small">${r.totalSentences}</td><td class="atlas-small">${avgSent.toFixed(1)}</td><td class="atlas-small">${avgSyll.toFixed(2)}</td><td><b>${fk.toFixed(1)}</b></td></tr>`;
+  });
+  readTable += `</tbody></table>`;
+
+  /* ---- L. structural complexity ---- */
+  const structSubMax = Math.max(...years.map(y => {
+    const s = structByYear[y]; return s.totalQuestions ? s.totalSubParts / s.totalQuestions : 0;
+  }), 1);
+  const structListMax = Math.max(...years.map(y => {
+    const s = structByYear[y]; return s.totalQuestions ? s.totalListItems / s.totalQuestions : 0;
+  }), 1);
+  const structConnMax = Math.max(...years.map(y => {
+    const s = structByYear[y]; return s.totalSentences ? s.totalConnectives / s.totalSentences : 0;
+  }), 1);
+  let structTable = `<table class="atlas-table"><thead><tr><th>Year</th><th>Avg. sub-parts / question</th><th>Avg. listed items / question</th><th>Avg. connectives / sentence</th></tr></thead><tbody>`;
+  years.forEach(y => {
+    const s = structByYear[y];
+    const avgSub = s.totalQuestions ? s.totalSubParts / s.totalQuestions : 0;
+    const avgList = s.totalQuestions ? s.totalListItems / s.totalQuestions : 0;
+    const avgConn = s.totalSentences ? s.totalConnectives / s.totalSentences : 0;
+    structTable += `<tr>
+      <td>${y}</td>
+      <td><div class="atlas-bar-wrap"><div class="atlas-bar" style="width:${avgSub/structSubMax*100}%"></div></div><span class="atlas-small">${avgSub.toFixed(2)}</span></td>
+      <td><div class="atlas-bar-wrap"><div class="atlas-bar" style="width:${avgList/structListMax*100}%"></div></div><span class="atlas-small">${avgList.toFixed(2)}</span></td>
+      <td><div class="atlas-bar-wrap"><div class="atlas-bar" style="width:${avgConn/structConnMax*100}%"></div></div><span class="atlas-small">${avgConn.toFixed(2)}</span></td>
+    </tr>`;
+  });
+  structTable += `</tbody></table>`;
+
+  /* ---- M. cognitive demand (leading-verb tier) ---- */
+  const demandBars = years.map(y => {
+    const d = demandByYear[y];
+    const total = d.total || 1;
+    const segs = [
+      { n: d.recall, color: sealColor('Modern Language'), label: 'Recall' },
+      { n: d.explain, color: sealColor('Humanities'), label: 'Explain' },
+      { n: d.analyse, color: sealColor('Classical'), label: 'Analyse/Apply' },
+      { n: d.unclassified, color: 'var(--charcoal-soft)', label: 'Unclassified' }
+    ];
+    const bar = segs.map(s => `<div style="width:${(s.n/total*100).toFixed(2)}%; background:${s.color};" title="${s.label}: ${s.n} (${Math.round(s.n/total*100)}%)"></div>`).join('');
+    return `<div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+      <span class="atlas-small" style="width:44px; flex-shrink:0;">${y}</span>
+      <div style="flex:1; display:flex; height:14px; border-radius:3px; overflow:hidden; background:rgba(43,38,33,.08);">${bar}</div>
+    </div>`;
+  }).join('');
+  const demandLegend = `<div class="atlas-legend">
+    <span><i class="atlas-dot" style="background:${sealColor('Modern Language')}"></i>Recall (name, state, write, give…)</span>
+    <span><i class="atlas-dot" style="background:${sealColor('Humanities')}"></i>Explain (describe, illustrate, translate…)</span>
+    <span><i class="atlas-dot" style="background:${sealColor('Classical')}"></i>Analyse/Apply (discuss, prove, find, evaluate…)</span>
+    <span><i class="atlas-dot" style="background:var(--charcoal-soft)"></i>Unclassified</span>
+  </div>`;
+
+  /* ---- N. factual & numeric load ---- */
+  const entMax = Math.max(...years.map(y => {
+    const e = entityByYear[y]; return e.totalQuestions ? e.totalEntities / e.totalQuestions : 0;
+  }), 1);
+  let loadTable = `<table class="atlas-table"><thead><tr><th>Year</th><th>Avg. named entities / question</th><th>Avg. numeric values / question</th><th>Avg. math expressions / question</th></tr></thead><tbody>`;
+  years.forEach(y => {
+    const e = entityByYear[y];
+    const n = numericByYear[y];
+    const avgEnt = e.totalQuestions ? e.totalEntities / e.totalQuestions : 0;
+    const avgNum = n.totalQuestions ? n.totalDigitGroups / n.totalQuestions : 0;
+    const avgMath = n.totalQuestions ? n.totalMathExprs / n.totalQuestions : 0;
+    loadTable += `<tr>
+      <td>${y}</td>
+      <td><div class="atlas-bar-wrap"><div class="atlas-bar" style="width:${avgEnt/entMax*100}%"></div></div><span class="atlas-small">${avgEnt.toFixed(2)}</span></td>
+      <td class="atlas-small">${avgNum.toFixed(2)}</td>
+      <td class="atlas-small">${avgMath.toFixed(2)}</td>
+    </tr>`;
+  });
+  loadTable += `</tbody></table>`;
+
+  return `
+    <h1>📊 Analysis / Examination Atlas</h1>
+    <p style="color:var(--charcoal-soft);line-height:1.6;">
+      Explore the loaded examination years as a connected historical system: subjects, recorded levels,
+      paper structure, question types, topics and participation. Historical names are preserved rather than
+      treated as modern equivalents.
+    </p>
+
+    <div class="atlas-toolbar">
+      <label for="atlas-subject">Subject</label>
+      <select id="atlas-subject" onchange="render()">${subjectOptions}</select>
+      <label for="atlas-level">Level</label>
+      <select id="atlas-level" onchange="render()">${levelOptions}</select>
+      <button class="add-year-btn" onclick="document.getElementById('file-input').click()">+ Add year</button>
+    </div>
+
+    <div class="atlas-card">
+      <h2>At a glance</h2>
+      <p class="atlas-note">The scale of the currently loaded corpus.</p>
+      ${scaleStats}
+    </div>
+
+    <div class="atlas-card">
+      <h2>1. Subjects through time</h2>
+      <p class="atlas-note">A subject's presence is shown by year. Click a band to open that subject. This is continuity of the recorded subject code, not yet an inferred genealogy.</p>
+      <div class="atlas-scroll">${timelineSvg}</div>
+      <div class="atlas-legend">
+        ${CATEGORY_ORDER.map(c=>`<span><i class="atlas-dot" style="background:${sealColor(c)}"></i>${esc(c)}</span>`).join('')}
+      </div>
+    </div>
+
+    <div class="atlas-card">
+      <h2>2. Subject × level × year</h2>
+      <p class="atlas-note">This is deliberately based on the levels recorded in each JSON. It does not assume that similarly named levels in different periods are equivalent.</p>
+      <div class="atlas-scroll">${matrix}</div>
+    </div>
+
+    <div class="atlas-card">
+      <h2>3. Level terminology through time</h2>
+      <p class="atlas-note">Shows when each recorded level name occurs among the loaded subjects. Darker cells indicate more subjects carrying that level in that year.</p>
+      <div class="atlas-scroll">${levelSvg}</div>
+    </div>
+
+    <div class="atlas-card">
+      <h2>4. Paper anatomy</h2>
+      <p class="atlas-note">A structural view of the latest loaded year for the selected subject. It uses the sections, question counts, question types and minimum-attempt information already present in the JSON.</p>
+      ${anatomyHtml}
+    </div>
+
+    <div class="atlas-card">
+      <h2>5. Question types over time</h2>
+      <p class="atlas-note">Counts of recorded question types by year. This is a descriptive measure of the supplied classification, not a judgement of difficulty or cognitive demand.</p>
+      <div class="atlas-scroll">${typeHtml}</div>
+    </div>
+
+    <div class="atlas-card">
+      <h2>6. Topics & tags</h2>
+      <p class="atlas-note">The most frequent tags in the loaded corpus. Selecting one searches the existing question archive.</p>
+      <div class="atlas-tag-cloud">${tagCloud || '<div class="atlas-empty">No tags recorded.</div>'}</div>
+    </div>
+
+    <div class="atlas-card">
+      <h2>7. Pass rates over time</h2>
+      <p class="atlas-note">Total passes as a share of candidates presented, per subject per year, from the results ledger. Subjects with no recorded results in any loaded year are omitted.</p>
+      <div class="atlas-scroll">${passHtml}</div>
+    </div>
+
+    <div class="atlas-card">
+      <h2>8. Subject popularity (share of candidates)</h2>
+      <p class="atlas-note">Candidates presented for a subject as a percentage of that year's total candidates — a way to compare a subject's reach across years even as the exam itself grew.</p>
+      <div class="atlas-scroll">${shareHtml}</div>
+    </div>
+
+    <div class="atlas-card">
+      <h2>9. Language of the questions</h2>
+      <p class="atlas-note">Derived directly from question text (not from tags or metadata): average length and, per year, the vocabulary that is disproportionately common that year relative to the whole loaded corpus. Filtered by the subject/level pickers above like the rest of this page. Common function words are excluded from the vocabulary list.</p>
+      <div class="atlas-scroll">${langTable}</div>
+      <div style="margin-top:14px;">${distinctiveHtml}</div>
+    </div>
+
+    <div class="atlas-card">
+      <h2>10. Readability of the questions</h2>
+      <p class="atlas-note">A Flesch-Kincaid-style estimate (sentence length + estimated syllables per word) computed per year from the loaded question text. Syllable counting is a vowel-group heuristic, and the formula itself was built for modern English prose, not 19th/20th-century exam phrasing — treat this as a consistent relative measure across your loaded years, not an authoritative absolute grade level.</p>
+      <div class="atlas-scroll">${readTable}</div>
+    </div>
+
+    <div class="atlas-card">
+      <h2>11. Structural complexity</h2>
+      <p class="atlas-note">Three countable, deliberately non-composited signals per year: lettered sub-parts like "(a)/(b)" (read from the schema's <code>subparts</code> field where present, otherwise pattern-matched), enumerated list items (commas and semicolons), and clause-connecting words per sentence (and, which, because, although…). These aren't combined into one complexity score on purpose — a compound question offering wide choice among many options isn't necessarily harder than a short mandatory one, so the components are left visible rather than weighted into a false single answer.</p>
+      <div class="atlas-scroll">${structTable}</div>
+    </div>
+
+    <div class="atlas-card">
+      <h2>12. Cognitive demand</h2>
+      <p class="atlas-note">Each question classified into a rough cognitive-demand tier by scanning its text for the first recognised command verb (Name, Describe, Discuss, Prove…), with a fallback to question-stem words (What, How, Why) when no imperative is present — this catches both the old-style leading-imperative phrasing and the scenario-then-instruction style common in modern papers. This tracks <em>what kind of thinking</em> a question asks for, independent of how long or plainly it's phrased, so it's the direct counter-check to any "questions read simpler" trend from the readability section: if this mix holds steady while readability drops, that supports a plain-language reading rather than an easier-exam one. The tier list is a judgment call, not a fact in the data — some verbs are genuinely subject-dependent ("show" means prove in mathematics, describe in English) and are mapped to a single tier regardless of subject here. Non-English-medium papers (Gaelic, French, German, Mandarin, Italian, Urdu…) will show structurally lower coverage since the verb list is English-only — that's expected, not a defect.</p>
+      ${demandBars}
+      ${demandLegend}
+    </div>
+
+    <div class="atlas-card">
+      <h2>13. Factual & numeric load</h2>
+      <p class="atlas-note">Named entities are approximated by runs of capitalised, non-sentence-initial words — a proxy for how much specific prior knowledge (people, places, works, events) a question assumes, independent of its sentence complexity. This heuristic is noisy: 19th/20th-century prose capitalises plenty of ordinary nouns too, so treat it as a rough relative trend rather than a precise count. Numeric values and mathematical expressions (LaTeX-style <code>\\(...\\)</code> in this data) are counted directly from the text and are far more reliable.</p>
+      <div class="atlas-scroll">${loadTable}</div>
+    </div>
+
+    <div class="atlas-card">
+      <h2>14. Examination scale</h2>
+      <p class="atlas-note">Document-level participation and publication statistics where supplied.</p>
+      <div class="atlas-scroll">${scaleRows}</div>
+    </div>
+  `;
+}
+
+/* ============================================================
+   RENDER
+   ============================================================ */
+function render(){
+  renderSidebar();
+  renderMain();
+}
+
+document.getElementById('drawer-toggle').addEventListener('click', () => {
+  document.getElementById('sidebar').classList.add('open');
+  document.getElementById('scrim').classList.add('show');
+});
+document.getElementById('scrim').addEventListener('click', closeDrawer);
+
+/* ---------- auto-load hosted data (data/manifest.json + data/<file>.json) ---------- */
+async function loadFromManifest(){
+  let files;
+  try{
+    const res = await fetch('data/manifest.json', { cache: 'no-cache' });
+    if(!res.ok) return;
+    files = await res.json();
+    if(!Array.isArray(files) || !files.length) return;
+  }catch(e){
+    return; // no manifest, or not served over http(s) — drag-and-drop still works fine
+  }
+
+  let loadedCount = 0;
+  for(const f of files){
+    try{
+      const r = await fetch('data/' + f, { cache: 'no-cache' });
+      if(r.ok){
+        const json = await r.json();
+        loadYearData(json);
+        loadedCount++;
+      }
+    }catch(e){
+      // one bad file shouldn't block the rest
+      console.warn('Could not load data/' + f, e);
+    }
+  }
+  if(loadedCount){
+    state.view = { type: 'overview' };
+    render();
+  }
+}
+
+/* ---------- seed with 1889 ---------- */
+const SEED_DATA = /*__SEED_DATA__*/null/*__END_SEED__*/;
+if(SEED_DATA){
+  loadYearData(SEED_DATA);
+}else{
+  render();
+  loadFromManifest();
+}
+</script>
+</body>
+</html>

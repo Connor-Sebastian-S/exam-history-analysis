@@ -1,0 +1,938 @@
+{
+  "document_metadata": {
+    "document_id": "SQA_N5_2022",
+    "year": 2022,
+    "title": "National 5 Examinations",
+    "publisher": "Scottish Qualifications Authority",
+    "publication_date": "2022",
+    "price": null,
+    "total_pages": 151,
+    "total_candidates": null,
+    "total_schools": null,
+    "total_papers_taken": null,
+    "state_aided": null
+  },
+  "subjects": [
+    {
+      "subject_name": "Accounting",
+      "subject_code": "ACC",
+      "subject_category": "Vocational",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "30 May 2022",
+          "time": "9:00 AM - 11:00 AM",
+          "duration_minutes": 120,
+          "instructions": "Total marks - 130. SECTION 1 - 70 marks Attempt BOTH questions. SECTION 2 - 60 marks Attempt ALL questions. Write your answers clearly in the workbook provided. You may use a calculator. All working should be shown fully, and clearly labelled. Use blue or black ink. Before leaving the examination room you must give your workbook to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "min_questions_to_attempt": 2,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "The following balances were taken from the ledger of Pamela's Pastries, a sole trader, on 31 December Year 3. [List of balances provided]. NOTES AT 31 DECEMBER YEAR 3: Inventory is £2,000. Amounts Payable – Administrative Expenses is £250. Amounts Receivable – Interest due is £150. Provide for Depreciation for Year 3 on Furniture and Fittings at 10% on cost and on Motor Vehicles at 5% on cost. The Income Statement for year ending 31 December Year 3 showed a Profit for the Year of £23,000. (a) Select the relevant information and prepare the Statement of Financial Position as at 31 December Year 3 on pages 02-03 of your workbook. After the completion of the final accounts, Pamela's Pastries discovered the following errors: 1. Repairs to Motor Vehicles costing £48 had been entered in the Repairs Account as £84. 2. The Sales Revenue figure included £5,000 for the sale of a Motor Vehicle. 3. The Trade Receivables Account had been over-added by £100. 4. No entry had been made for the purchase of Furniture and Fittings costing £850. 5. Discount Allowed of £150 was entered in Discount Received by mistake. 6. An invoice for Cleaning Expenses valued at £64 had been entered into the accounts twice. 7. A payment for Electricity, £250, paid by direct debit had been entered in the Electricity Account but had not been entered in the Cash and Cash Equivalents Account. Use page 04 of your workbook to answer the following questions. (b) Complete the table in your workbook showing the effect of correcting these errors on Profit for the Year. You must highlight the effect as follows: Increase Decrease No effect (c) Calculate the new Profit for the Year for Pamela's Pastries. (d) Outline 2 duties of a Financial Accountant. (e) State 2 reasons why Non-current Assets depreciate.",
+                  "question_type": "bookkeeping",
+                  "tags": ["accounting", "financial_statements", "errors", "depreciation"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Prepare the Statement of Financial Position as at 31 December Year 3." },
+                    { "subpart_id": "b", "text": "Complete the table showing the effect of correcting errors on Profit for the Year." },
+                    { "subpart_id": "c", "text": "Calculate the new Profit for the Year for Pamela's Pastries." },
+                    { "subpart_id": "d", "text": "Outline 2 duties of a Financial Accountant." },
+                    { "subpart_id": "e", "text": "State 2 reasons why Non-current Assets depreciate." }
+                  ]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "The following data has been provided by Katrina Black, a sole trader, for Year 3 of her business. PER UNIT: Selling Price £80 per unit, Raw Materials £10 per unit, Labour (3 hours) £12 per labour hour, Overheads £8 per labour hour. ANNUAL COSTS: Administration £40,000, Advertising £30,000. (a) Using the above information, calculate the: (i) variable cost per unit (ii) contribution per unit (iii) fixed costs (iv) break-even point in units and sales value (v) margin of safety (in units and sales value) at a level of output of 10,000 units (vi) profit or loss at a level of output of 5,000 units (vii) number of units which must be sold to make a profit of £50,000. Katrina expects the following changes in Year 4: Fixed Costs will decrease by 10%. Labour increases to 4 hours but the rate per hour remains the same. Raw materials increase by £2 per unit. Overheads remain unchanged at £8 per labour hour. Selling price will increase by 25%. (b) (i) Calculate the new contribution per unit for Year 4. (ii) Calculate the difference in break-even point (in units) based on the expected changes. (iii) Calculate the number of units which would now need to be sold in order to make the same profit as in (a)(vii). (c) Katrina wishes to expand the business in Year 5. Other than borrowing funds: (i) Identify one source of finance available to a sole trader like Katrina. (ii) Outline 2 advantages and 2 disadvantages of your chosen source.",
+                  "question_type": "calculation",
+                  "tags": ["accounting", "costing", "break-even", "finance"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Calculate variable cost per unit, contribution per unit, fixed costs, break-even point, margin of safety, profit/loss at 5,000 units, and units for £50,000 profit." },
+                    { "subpart_id": "b", "text": "Calculate new contribution per unit, difference in break-even point, and units for same profit after changes." },
+                    { "subpart_id": "c", "text": "Identify one source of finance and outline 2 advantages and 2 disadvantages." }
+                  ]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "3",
+                  "question_text": "The following balances were extracted from the ledger of Zheng Zhi as at 30 April Year 2. [List of balances provided]. Complete the Trial Balance on the worksheet provided on page 09 of your workbook.",
+                  "question_type": "bookkeeping",
+                  "tags": ["accounting", "trial_balance"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Easy Paint is a decorating business. They have been contracted to paint a workplace within a week. A painter, S Richards, was assigned to the job and submitted the following time sheet: [Time sheet provided]. Wage information: The basic working week for a painter is 40 hours at a basic rate of 12 per hour. The first 5 hours of any overtime worked is paid at time and a half, and any hours above that are paid at double time. Easy Paint gave the customer an estimate that it would take 60 hours to complete the job. A bonus of one third of the basic rate will be paid on any time saved and charged to the customer. (a) Calculate the labour cost for the job. The following information for the job is also available. Paint Used: 65 litres of paint. Paint comes in 5 litre tubs at a cost of 25 per tub. Overheads: Charged at a rate of 0.50 per labour hour worked. Mark-up: 40% VAT: 20% (b) Using your answer from (a), prepare the Job Cost Statement to be sent to the customer clearly showing the final sales price.",
+                  "question_type": "calculation",
+                  "tags": ["accounting", "job_costing", "labour"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Calculate the labour cost for the job." },
+                    { "subpart_id": "b", "text": "Prepare the Job Cost Statement showing the final sales price." }
+                  ]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Jemma Turner commenced business on 1 June making candles. The following information relates to the movement of candle wax from her storeroom for the month of June. [Purchase and issue information provided]. Jemma returned 15 kg of candle wax that was bought on 2 June as it was found to be mouldy. Use page 12 of your workbook to answer the following questions. (a) Complete the Inventory Record Card for the month of June using the Last-In-First-Out (LIFO) method. (b) Outline one advantage and one disadvantage to Jemma of selling her candles on credit. (c) Jemma receives a Cash Discount from her supplier. State a reason why this type of discount is given. (d) Jemma is charged for 'Carriage' when she purchases candle wax. Outline how she would treat this in her Income Statement.",
+                  "question_type": "calculation",
+                  "tags": ["accounting", "inventory", "LIFO"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Complete the Inventory Record Card using LIFO method." },
+                    { "subpart_id": "b", "text": "Outline one advantage and one disadvantage of selling on credit." },
+                    { "subpart_id": "c", "text": "State a reason why Cash Discount is given." },
+                    { "subpart_id": "d", "text": "Outline how Carriage would be treated in the Income Statement." }
+                  ]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "NOTE - some ledger accounts already contain existing balances. The following transactions relate to the accounts of Brian Rankin: 5 October Brian purchased goods on credit from Champ Sports costing 1,000 plus VAT. 10 October Brian bought an office printer on credit from Office World for 550 plus VAT. 18 October Brian withdrew 700 from the business for his own personal use. 25 October Brian made a bank transfer to Champ Sports for 1,080, in full settlement of the amount owing, after taking up 10% Cash Discount. An adjustment should be made for the amount of VAT recorded on 5 October that now no longer has to be paid. VAT is to be applied at 20% where appropriate. Using the information given above, make the necessary entries in Brian Rankin's ledger accounts.",
+                  "question_type": "bookkeeping",
+                  "tags": ["accounting", "ledger", "VAT", "cash_discount"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Art and Design",
+      "subject_code": "ART",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "27 May 2022",
+          "time": "9:00 AM - 10:00 AM",
+          "duration_minutes": 60,
+          "instructions": "Total marks - 25. Attempt EITHER Section 1 OR Section 2. SECTION 1 - EXPRESSIVE ART STUDIES - 25 marks Attempt Question 1 and ONE other question from Section 1. OR SECTION 2 - DESIGN STUDIES - 25 marks Attempt Question 7 and ONE other question from Section 2. Write your answers clearly in the answer booklet provided. In the answer booklet you must clearly identify the question number you are attempting. You may use sketches to illustrate your answers. Use blue or black ink. Before leaving the examination room you must give your answer booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "section_title": "EXPRESSIVE ART STUDIES",
+              "min_questions_to_attempt": 2,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Identify two artworks by different artists that you have studied. These should be based on similar subject matter and/or the same theme. (a) With reference to these two selected artworks, comment on: composition/arrangement texture subject matter/imagery. Which of the two artworks is most successful? Give two justified reasons. (b) Select one artist from part (a). Identify two influences on this artist and describe how these influences can be seen in any of their work.",
+                  "question_type": "essay",
+                  "tags": ["art", "analysis", "comparison"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Comment on this painting [West Coast Love Affair (2017) by Hope Gangloff], referring to: colour, line, media handling and/or techniques. What is your opinion on the approach used to create this still life? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["art", "painting", "analysis"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Comment on this photograph [Boxing (1950) by Robert Doisneau], referring to: composition, subject matter, tone. What does this photograph communicate to you? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["art", "photography", "analysis"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Comment on this painting [The Lady of Shalott (1888) by John William Waterhouse], referring to: subject matter, colour, media handling and/or techniques. What is your opinion on the mood and atmosphere of this painting? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["art", "painting", "analysis", "pre-raphaelite"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Comment on this painting [The Moon, Skye (2019) by Gordon Wilson], referring to: composition, colour, pattern. What is your opinion on the style of this painting? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["art", "painting", "analysis", "landscape"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Comment on this sculpture [Skyscraper (The Bruges Whale) (2018) by StudioKCA], referring to: materials and/or techniques, form, scale. What does this sculpture communicate to you? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["art", "sculpture", "analysis", "environmental"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "section_title": "DESIGN STUDIES",
+              "min_questions_to_attempt": 2,
+              "questions": [
+                {
+                  "question_number": "7",
+                  "question_text": "Identify two designs by different designers that you have studied who have worked in the same design area. (a) With reference to these two selected design works, comment on: function, target market/audience, visual impact. Which of the two designs is the most appealing? Give two justified reasons. (b) Select one designer from part (a). Identify two influences on this designer and describe how these influences can be seen in any of their work.",
+                  "question_type": "essay",
+                  "tags": ["design", "analysis", "comparison"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Comment on this packaging design [Smoothie Safari' drink carton (2012) by Luke Thomson], referring to: imagery, lettering, style. What is your opinion on who would be the target market for this packaging design? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["design", "packaging", "graphic_design"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Comment on this wheelchair design [Carna folding wheelchair (1991) by Kazuo Kawasaki], referring to: fitness for purpose, materials, colour. What is your opinion on the style of this wheelchair? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["design", "product_design", "furniture"]
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "Comment on this housing design [Cube Houses, Rotterdam (1977) by Piet Blom], referring to: form, fitness for purpose, visual impact. What is your opinion on the style of this housing? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["design", "architecture", "housing"]
+                },
+                {
+                  "question_number": "11",
+                  "question_text": "Comment on this jewellery design [Ancient Egyptian Necklace (approximately 4000 years old)], referring to: sources of inspiration, materials and/or techniques, visual impact. What is your opinion on who might have worn this necklace and on what occasion? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["design", "jewellery", "ancient"]
+                },
+                {
+                  "question_number": "12",
+                  "question_text": "Comment on this bridal outfit [Bridal jumpsuit with detachable belted skirt (2019) by Naeem Khan], referring to: wearability, decoration, target market. What is your opinion on this approach to designing a bridal outfit? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["design", "fashion", "bridal"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Cantonese",
+      "subject_code": "CAN",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "28 April 2022",
+          "time": "9:00 AM - 11:00 AM",
+          "duration_minutes": 120,
+          "instructions": "Total marks - 30. Attempt ALL questions. Write your answers clearly, in English, in the spaces provided in this booklet. You may use a Chinese dictionary. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. There is a separate question and answer booklet for Writing. You must complete your answer for Writing in the question and answer booklet for Writing. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Text 1",
+                  "question_text": "Ruikai talks about wanting to become a pilot. [Text in Cantonese about wanting to become a pilot]. (a) Why does Ruikai want to become a pilot? Tick (✓) the correct box. (b) According to Ruikai, what are the advantages of becoming a pilot? Tick (✓) the two correct boxes. (c) What do Ruikai's parents think are the disadvantages of this job? State two things. (d) Ruikai talks about doing work experience. Why was it convenient for her? (e) What were her duties? Complete the grid below. (f) What does Ruikai say about the people she worked with? State any two things.",
+                  "question_type": "translation",
+                  "tags": ["cantonese", "reading", "comprehension"],
+                  "source_text": {
+                    "canonical": "我將來想做飛行員，因為我小就喜歡旅行。做飛行員有很多好處：你可以識很多人，也可以去很多有趣的地方，而且比在瓣公室工作更好。我父母支持我做飛行員，但是他們這份工作的處是壓力很大，時間也太長。去年寒假我在北京國際機場實習過。每天去上班很方便，因為我們家離機場不遠。虽然我没有工資，但是他們給我提供免費的午餐。每天早上我要在大門口歡迎旅客，下午我要帮旅客拿行李。我的同事都很熱情、幽默、外向，可是老間很兇，容易生氣。",
+                    "language": "Cantonese",
+                    "script": "Chinese Traditional"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 2",
+                  "question_text": "Xiao Ma writes about a trip to China to see her grandparents. [Text in Cantonese about visiting grandparents in China]. (a) What does Xiao Ma tell you about where her grandparents live? Tick (✓) the two correct boxes. (b) Xiao Ma writes about her grandparents' house. Are the following statements True or False? (c) What were some of the activities the family did? Complete the grid. (d) Xiao Ma writes about the end of the trip. Are the following statements True or False? (e) Why was it important to Xiao Ma to go to China to see her grandparents? State one thing. (f) Why did Xiao Ma find the trip useful? State one thing.",
+                  "question_type": "translation",
+                  "tags": ["cantonese", "reading", "comprehension"],
+                  "source_text": {
+                    "canonical": "去年我和家人一起去了中國河南省看我爺爺奶奶。他們家在農村，那裡附近有山，風景很漂亮。他們的房子只有一個卧室，所以我們住在旅馆。他們家有一個小花園，我奶奶喜歡種蔬菜，比如薯仔、番茄等等。然我爺爺很老，但是他每天早上带我去公園打羽毛球。我發現中國很多老年人早上會去公園散步、跳舞。每天晚上我爸爸都會助奶奶做饭，我覺得他們做的飯真好吃！在爺爺奶奶家的最後一天，我們一家人在花園裡吃了一顿特别的午餐。我們坐出租車去火車站的時候，奶奶哭了，爺爺也很難過。去中國看爺爺奶奶對我很重要，因為這是我第一次去他們家。虽然我爸爸是中國人，但是我們在家很少中文，這次去中國對我很有用，因為也是一個習中文口語的好機會。",
+                    "language": "Cantonese",
+                    "script": "Chinese Traditional"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 3",
+                  "question_text": "Lu Xi talks about holidaying in Lü Dao, Taiwan. [Text in Cantonese about holidaying in Taiwan]. (a) When did Lu Xi go on holiday? (b) What does she say about the hotel? State any two things. (c) She talks about the hotel breakfast. (i) Where did she have breakfast? (ii) What did she have? State any two things. (d) Why does she mention the hotel lobby? (e) What did the family do in the afternoon? State any two things. (f) What makes the island environmentally friendly? State one thing.",
+                  "question_type": "translation",
+                  "tags": ["cantonese", "reading", "comprehension"],
+                  "source_text": {
+                    "canonical": "緣島是個旅遊的好地方。上個月，我和家人去那兒度假，我們住在一個五星級的大酒店。這個酒店又新又漂亮，離海離很近。我每天在酒店的花園裡吃早餐。酒店提供中式和西式的早餐。我比较喜歡吃新鮮的水果、喝牛奶，有時候我也吃煎蛋。因為中午太熱了，所以我經常在酒店大廳裡喝冰咖啡。下午媽媽在游泳池曬太陽，我和弟弟一起去海邊騎馬，輕輕的海風人覺得非常舒服。在緣島度假，我們都很開心，因為每個人都能享受自己的愛好。緣島是一個環保的地方，這裡没有汽車。大多數的人都騎自行車，因此這裡的空氣特別新鮮。",
+                    "language": "Cantonese",
+                    "script": "Chinese Traditional"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Cantonese Writing",
+      "subject_code": "CAN-W",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "28 April 2022",
+          "time": "09:00 AM - 11:00 AM",
+          "duration_minutes": 120,
+          "instructions": "Total marks - 20. Write your answers clearly, in Chinese (Traditional), in the spaces provided in this booklet. You may use a Chinese dictionary. Additional space for answers is provided at the end of this booklet. Use blue or black ink. There is a separate question and answer booklet for Reading. You must complete your answer for Reading in the question and answer booklet for Reading. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "You are preparing an application for the job advertised below and you write an e-mail in Chinese (Traditional) to the company. [Job advertisement for ice cream shop assistant]. To help you to write your e-mail, you have been given the following checklist. You must include all of these points: personal details (name, age, where you live), school/college/education experience until now, skills/interests you have which make you right for the job, related work experience, ask how many hours a week you will be working, when you are available for interview. Use all of the above to help you write the e-mail in Chinese (Traditional). The e-mail should be approximately 150-200 characters. You may use a Chinese dictionary.",
+                  "question_type": "essay",
+                  "tags": ["cantonese", "writing", "application"],
+                  "target_language": "Chinese Traditional"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "German",
+      "subject_code": "GER",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "31 May 2022",
+          "time": "3:00 PM - 3:30 PM",
+          "duration_minutes": 30,
+          "instructions": "Total marks - 20. Attempt ALL questions. You will hear two items in German. Before you hear each item, you will have one minute to study the questions. You will hear each item three times, with an interval of one minute between playings. You will then have time to answer the questions before hearing the next item. You must NOT use a German dictionary. Write your answers clearly, in English, in the spaces provided in this booklet. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. You are not allowed to leave the examination room until the end of the test. Before leaving the examination room you must give this booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Item 1",
+                  "question_text": "Julia talks about technology. (a) More and more young people own a mobile phone. What percentage of young people own a mobile phone in Germany? Tick (✓) the correct box. (b) Mobile phones are important in teenagers' lives. Why? State any three things. (c) What problems can arise when you have a mobile phone? State any three things. (d) What was different for children and young people 10 years ago? State any one thing.",
+                  "question_type": "translation",
+                  "tags": ["german", "listening", "technology"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Item 2",
+                  "question_text": "Kai is talking to his aunt Julia about new technology. (a) Why is Kai's dad annoyed with him? (b) What does he have to do to make up for this? State any two things. (c) Why does Kai think his mobile phone is useful? State any two things. (d) Kai has a test tomorrow. (i) What test does he have? Tick (✓) the correct statement. (ii) How are he and his friends preparing for the test? State any one thing. (e) Kai says that using new technology is easy and practical. In which ways could his aunt use technology? State any two things. (f) Kai's aunt is interested in learning more about technology. (i) What help is available? State any two things. (ii) What does Kai say about the cost of this help?",
+                  "question_type": "translation",
+                  "tags": ["german", "listening", "technology"],
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "German Reading",
+      "subject_code": "GER-R",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "31 May 2022",
+          "time": "1:00 PM - 2:30 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 30. Attempt ALL questions. Write your answers clearly, in English, in the spaces provided in this booklet. You may use a German dictionary. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. There is a separate question and answer booklet for Writing. You must complete your answer for Writing in the question and answer booklet for Writing. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Text 1",
+                  "question_text": "This article talks about holidays. [Text in German about summer holidays]. (a) What does a summer holiday mean for most families? Tick (✓) the two correct statements. (b) Italy is the top destination for German holiday makers. (i) What is Sandra Dinkler's job? (ii) According to Sandra, German people like going to Italy because of the weather. What other reasons does she give? State any two things. (c) Germany is popular with families who have young children. What types of holiday do they enjoy? State two things. (d) How can couples with no children save money on their holidays? (e) What advice does Sandra give for a successful holiday? State any two things.",
+                  "question_type": "translation",
+                  "tags": ["german", "reading", "holidays"],
+                  "source_text": {
+                    "canonical": "Alle deutschen Arbeiter haben das Recht auf mindestens 24 Urlaubstage pro Jahr. Der Sommerurlaub ist etwas Schönes und ist wichtig für die körperliche und seelische Gesundheit, ungestört von dem Stress der normalen Arbeitswoche. Wo verbringen also die meisten Deutschen ihren wohlverdienten Sommerurlaub? Auf Platz eins steht Italien. Warum? Sandra Dinkler ist Chefin der Reisefirma 'Auf ins Blaue' in Hamburg: 'Die meisten Urlauber wollen natürlich gutes Wetter, aber die Italiener haben auch eine sehr entspannte Lebensweise und sind perfekte Gastgeber. Die italienische Küche ist bei den Deutschen sehr beliebt.' Sehr viele Deutsche aber verbringen ihre Sommerferien in Deutschland. Junge Paare zum Beispiel machen gern einen Stadturlaub in Berlin oder München. Familien mit kleinen Kindern entscheiden sich oft für einen Strandurlaub im Norden oder für einen Urlaub auf einem Bauernhof. Ehepaare ohne Kinder dagegen können Geld sparen, wenn sie schon im Frühjahr in den Urlaub fahren. Welche Tipps hat Sandra für einen schönen Urlaub? 'Vor allem sollte man an die Interessen aller Reisenden denken. Bei einer größeren Gruppe ist die Entscheidung für den richtigen Urlaub sehr schwierig. Man muss auch die Reisekosten in Betracht ziehen — wenn der Urlaub zu teuer wird, macht das gar keinen Spaß.'",
+                    "language": "German",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 2",
+                  "question_text": "You read an article about the shortage of teachers in Germany. [Text in German about teacher shortage]. (a) Complete the following sentence. In the German state of North Rhine-Westphalia, ____ of all teaching posts were not filled at the beginning of the school year. (b) What are politicians doing to solve the teacher shortage? (c) Rita Szczudlik talks about teaching in Germany. (i) What are the advantages of this? State any two things. (ii) What are the disadvantages? State any three things. (d) Some pupils made Rita's first year of teaching hard. What does Rita say? State two things. (e) Rita says that things are much better for her at work now. What shows this? State any one thing.",
+                  "question_type": "translation",
+                  "tags": ["german", "reading", "education"],
+                  "source_text": {
+                    "canonical": "In Deutschland fehlen 32.000 Lehrer und im Bundesland Nordrhein-Westfalen war fast die Hälfte aller Lehrerstellen am Anfang dieses Schuljahres nicht besetzt. Die Politiker suchen dringend eine Lösung zu diesem Problem. Es gibt jetzt eine Initiative, neue Lehrer im Ausland zu finden. Rita Szczudlik kommt aus Polen und hat Deutsch an einer polnischen Universität studiert. Seit drei Jahren unterrichtet sie Deutsch nicht mehr in Polen, sondern in einem Dorf in Ostdeutschland. Arbeiten in Deutschland hat viele Vorteile für Rita: Erstens gibt es hier bessere Arbeitsmöglichkeiten für Lehrer. Zweitens kann sie mehr Geld verdienen. Drittens hatte sie die Wahl, in welcher Schule sie arbeiten wollte. Andererseits gibt es natürlich auch Nachteile: Jeden Morgen muss Rita sehr früh aufstehen, um die 45 Kilometer mit dem Auto zur Arbeit zu fahren. Manchmal gibt es viel Verkehr und Benzin ist teuer. Im Winter können die Straßen gefährlich sein. 'In Deutschland zu arbeiten ist für mich eine Herausforderung. Mein erstes Jahr war sehr hart,' sagt Rita. 'Manche Schüler wollten mich prüfen, ob ich richtig Deutsch sprechen konnte. Sie haben mir komplizierte Fragen gestellt.' 'Jetzt geht es viel besser: Ich verstehe mich gut mit meinen Schülern. Meine Arbeit in Deutschland macht mir Spaß.'",
+                    "language": "German",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 3",
+                  "question_text": "You read an online article about unusual subjects taught in some German schools. [Text in German about unusual school subjects]. (a) Some German schools have been changing the range of subjects taught in recent years. Why have they been doing this? (b) In some schools in Dortmund, chess is a compulsory subject. What benefits does this bring to the pupils? State any two things. (c) A school in Berlin introduced graffiti as a subject. (i) Who teaches this subject? (ii) According to the head teacher, what shows that this subject has been a success? State any two things. (d) Meditation is taught in some schools in Heidelberg. What do pupils learn from this subject? State any three things. (e) According to a study by a German university, what is the impact of these new subjects? Complete the following sentence: The new subjects have ______ on the wellbeing of pupils.",
+                  "question_type": "translation",
+                  "tags": ["german", "reading", "education"],
+                  "source_text": {
+                    "canonical": "Seit Jahren lernen die Schüler in Deutschland nicht nur traditionelle Fächer wie Naturwissenschaften, Geschichte und Kunst, sondern sie können auch neue, alternative Kurse in Schach, Graffiti und Meditation wählen. Dabei versuchen deutsche Schulen, den Schultag interessanter zu gestalten. In Dortmund gibt es Schulen, die seit acht Jahren Schach als Pflichtfach auf dem Stundenplan haben, was viele Vorteile bringt: Die Schüler können mentale Ausdauer trainieren sowie logisches Denken entwickeln. Außerdem konzentrieren sie sich intensiver und bekommen bessere Noten in Deutsch und Mathe. Vor fünf Jahren hat eine Realschule in Berlin für die Schüler der zehnten Klasse Graffiti als Wahlfach eingeführt. Ein ehemaliger Graffitikünstler unterrichtet dieses Fach mit großem Erfolg. Der Schulleiter ist auch total überzeugt: 'Ich habe meine Schüler nie so begeistert gesehen. Viele bleiben am Nachmittag freiwillig in der Schule, um neue Techniken zu lernen.' In Heidelberg haben Schüler täglich das Fach Meditation, wo sie lernen: Respekt vor anderen zu haben, eigene Stärken und Talente zu erkennen, Stress zu bewältigen, inneren Frieden zu finden. Eine Studie einer deutschen Universität kommt zu dem Schluss, dass diese neuen Fächer einen positiven Einfluss auf das Wohlbefinden der Schüler haben.",
+                    "language": "German",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "German Writing",
+      "subject_code": "GER-W",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "31 May 2022",
+          "time": "1:00 PM - 2:30 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 20. Write your answers clearly, in German, in the spaces provided in this booklet. You may use a German dictionary. Additional space for answers is provided at the end of this booklet. Use blue or black ink. There is a separate question and answer booklet for Reading. You must complete your answer for Reading in the question and answer booklet for Reading. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "You are preparing an application for the job advertised below and you write an e-mail in German to the company. [Job advertisement for kitchen assistant at Hotel an der Spree, Berlin]. To help you to write your e-mail, you have been given the following checklist. You must include all of these points: personal details (name, age, where you live), school/college/education experience until now, skills/interests you have which make you right for the job, related work experience, what you do to help in the kitchen at home or around the house in general, two questions related to the job. Use all of the above to help you write the e-mail in German. The e-mail should be approximately 120-150 words. You may use a German dictionary.",
+                  "question_type": "essay",
+                  "tags": ["german", "writing", "application"],
+                  "target_language": "German"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Graphic Communication",
+      "subject_code": "GRA",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "16 May 2022",
+          "time": "1:00 PM - 2:30 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 65. Attempt ALL questions. All dimensions are in mm. All technical sketches and drawings use third angle projection. You may use rulers, compasses or trammels for measuring. In all questions you may use sketches and annotations to support your answer if you wish. Write your answers clearly in the spaces provided in this booklet. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give this booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "The website homepage for a fitness company is shown below. (a) Explain two ways the designer has successfully created a modern and simple website homepage. (b) Describe two ways the graphic designer has used each of the following design elements and principles in the layout. You may annotate the graphic on the opposite page to support your answer. (i) Alignment (ii) Depth (iii) Contrast (c) Explain two advantages to the fitness company of promoting their company online rather than in printed media.",
+                  "question_type": "short_answer",
+                  "tags": ["graphic_communication", "web_design", "design_principles"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "A 3D CAD illustration of a bicycle lock casing, and an orthographic drawing of Part A, are shown below. (a) Describe, using the correct dimensions and 3D CAD modelling terms, how you would use 3D CAD software to model Part A. You may use sketches to support your answer. 3D CAD illustrations of the bicycle lock with its packaging and a drawing of the packaging are shown. The packaging sleeve for the bicycle lock is made from card and fits between both parts of the lock. A surface development of the packaging sleeve is shown below. NOTE: The thickness of the card is not shown and the surface development is not to scale. (b) Calculate the minimum dimensions on the surface development for (i) diameter A (ii) length B (c) Describe how the environmental impact of manufacturing the packaging sleeve can be reduced.",
+                  "question_type": "short_answer",
+                  "tags": ["graphic_communication", "CAD", "packaging", "environmental"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "A designer has created preliminary sketches for a ceiling-mounted display sign for an airport. The preliminary sketches are shown below. (a) Explain the purpose of preliminary sketches. (b) State two input devices that could be used to make a digital copy of the preliminary sketches. Two pictorial views of the display sign are shown below. (c) State the names of the pictorial views. Pictorial A Pictorial B (d) The designer used constraints to assemble both parts of the display sign. The before and after of stage 1 of the assembly is shown below. The grey areas show the surfaces that were constrained in stage 1. (i) State the name of the CAD constraint used above. (ii) State the names of two other constraints used in 3D CAD modelling. (e) The designer added more parts to the assembly from a CAD library. Explain one advantage to the designer of using a CAD library. The finished production drawing of the assembly is shown below. (f) Identify the correct sectional end elevation A-A from the production drawing shown opposite, by ticking (✓) a box below. Two ideas for the airport signs are shown below. (g) Explain, giving two reasons, why sign 2 is more appropriate for the airport sign.",
+                  "question_type": "short_answer",
+                  "tags": ["graphic_communication", "CAD", "assembly", "design"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "A graphic designer has produced an instruction manual for a beehive, shown below. (a) Explain an advantage to both the user and the manufacturer of not including text within the instruction manual. (i) User (ii) Manufacturer Before the final printing of the instruction manual several changes were made to reduce environmental impact. (b) Describe one change that could be made to reduce the amount of ink used in the instruction manual opposite. The beehives are available in both primary and secondary colours. The lid and base are sold separately to allow customers to personalise their colour combinations. (c) A customer wants to purchase a red lid and a contrasting base. State the name of a suitable colour. (d) A customer wants to purchase a violet base and a harmonising lid. State the name of a suitable colour. (e) A customer plans to purchase a beehive for use in a school's garden, they have selected both parts in primary colours. (i) State the name of two primary colours that could be purchased. (ii) Explain why primary colours are suitable for a school garden. A range of vinyl wraps are being created for the beehive. (f) (i) Identify the correct surface development used to create the vinyl wrap for the base of the beehive by ticking (✓) a box below. (ii) Identify the correct surface development to create the vinyl wrap for the lid of the beehive by ticking (✓) a box below.",
+                  "question_type": "short_answer",
+                  "tags": ["graphic_communication", "instruction_design", "colour_theory", "surface_development"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "A new range of salt and pepper shakers are being developed. A 3D CAD illustration of the salt and pepper shakers is shown below. A series of 2D drawing tools were used when modelling the shaker. (a) State the name of the 2D CAD drawing tool highlighted in red that is used at each stage. The base of the shaker will be made in a range of different woods. For promotional purposes the designer produced a 3D CAD illustration. (b) State the name of the technique used to give the greyscale model the appearance of wood. (c) Describe two benefits of using 3D CAD models for manufacturing. The initial renders were dark, pixelated and poor quality. (d) Describe one way the designer could improve the final renders. Modifications were made to the base section of the shaker. A sealing ring was added to stop the two sections separating. The designer's development sketches for the changes are shown below. (e) Describe, using 3D CAD modelling techniques, how the sealing ring would be modelled. Do not refer to dimensions. You may annotate the line drawing on the opposite page and use sketches to support your answer.",
+                  "question_type": "short_answer",
+                  "tags": ["graphic_communication", "CAD", "modelling", "rendering"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "The Scottish Space Exploration Association (SSEA) are launching a proposal for a base on Mars. Three promotional badges have been developed for the proposal. Describe one way the designer has used the following design elements and principles in any of the badges. (a) (i) Dominance (ii) Line (iii) Unity (b) (i) State whether the font style used in the badges above is Serif or Sans Serif. (ii) Explain why this font style is a suitable choice. Detail from badge 3 is shown below. (c) State the name of the two DTP techniques applied to the word 'expedition'. It is proposed that a Mars base will be constructed using identical pods arranged in different ways. Orthographic elevations and a pictorial view of a single pod are shown below. (d) Several arrangements are shown below. The pod legs have been removed to simplify the drawings. Identify the two correct arrangements by ticking (✓) two boxes below. (e) An exploded pictorial of a pod leg is shown below. Identify the foot sleeve, retaining collar, connecting pin and foot pad by labelling the sectional elevation.",
+                  "question_type": "short_answer",
+                  "tags": ["graphic_communication", "design_principles", "DTP", "CAD"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Latin Literary Appreciation",
+      "subject_code": "LAT-LA",
+      "subject_category": "Classical",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "26 April 2022",
+          "time": "9:00 AM - 10:10 AM",
+          "duration_minutes": 70,
+          "instructions": "Total marks - 30. Choose ONE section. Attempt ALL questions in your chosen section. Section 1 - CATULLUS - 30 marks Section 2 - OVID - 30 marks Section 3 - VIRGIL - 30 marks Section 4 - PLINY - 30 marks Section 5 - CICERO - 30 marks. Write your answers clearly in the answer booklet provided. In the answer booklet you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give your answer booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "section_title": "Catullus",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Refer to Poem 1 (vivamus mea Lesbia . . .). (a) In lines 1-3 (vivamus . . . assis!) what does Catullus tell Lesbia they should do? (b) Suggest reasons why someone might have wanted to curse Catullus and Lesbia. (c) What can we learn about Roman curses from reading this poem?",
+                  "question_type": "essay",
+                  "tags": ["latin", "catullus", "poetry"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Refer to Poem 2 (That man seems . . .). (a) Suggest who 'that man' might be in line 1? (b) Refer to line 2. Explain why Catullus uses the phrase 'if it is allowed'. (c) Discuss the different emotions that Catullus feels in this poem.",
+                  "question_type": "essay",
+                  "tags": ["latin", "catullus", "poetry"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Refer to Poem 4 (nulli se dicit . . .). (a) Refer to lines 1-2 (nulli . . . petat). Summarise what Lesbia has said to Catullus. (b) In what ways does Catullus show that he does not believe what Lesbia says to him?",
+                  "question_type": "essay",
+                  "tags": ["latin", "catullus", "poetry"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Refer to Poem 6 (miser Catulle . . .). (a) Refer to lines 3-8 (fulsere . . . soles). Describe Catullus' happy memories of the past he used to share with Lesbia. (b) In lines 12-19 (vale . . . obdura), Catullus now looks towards the future. What does he predict will happen to Lesbia in the future?",
+                  "question_type": "essay",
+                  "tags": ["latin", "catullus", "poetry"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Refer to Poem 8 (multas per gentes . . .). In what ways does Catullus show his grief in this poem?",
+                  "question_type": "essay",
+                  "tags": ["latin", "catullus", "poetry"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Consider Poem 7 and Poem 9. Do you agree that the Romans had a good sense of humour or not? Refer to both these poems to support your answer.",
+                  "question_type": "essay",
+                  "tags": ["latin", "catullus", "humour"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "section_title": "Ovid",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "7",
+                  "question_text": "Refer to Extract 1, lines 1-7 (Daedalus . . . building). What evidence is there in these lines that Daedalus was very skilful?",
+                  "question_type": "essay",
+                  "tags": ["latin", "ovid", "daedalus"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Refer to Extract 2, lines 1-5 (Daedalus . . . Minos). In what ways did Minos cause problems for Daedalus?",
+                  "question_type": "essay",
+                  "tags": ["latin", "ovid", "daedalus"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Refer to Extract 2, lines 10-15 (puer . . . opus). In these lines, Ovid refers to Icarus as a 'puer' (a young child). In what ways was Icarus behaving like a young child?",
+                  "question_type": "essay",
+                  "tags": ["latin", "ovid", "icarus"]
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "Refer to Extract 2, lines 15-22 (postquam . . . ensem). (a) Refer to lines 15-17 (postquam . . . aura). After Daedalus completed the wings, what did he do to check that they worked? (b) Refer to lines 18-22 (instruit . . . ensem). Daedalus then gave Icarus instructions. Find clues to show that: (i) the journey would partly be over water (ii) the journey would take place partly during daylight (iii) the journey would take place partly during night.",
+                  "question_type": "essay",
+                  "tags": ["latin", "ovid", "daedalus"]
+                },
+                {
+                  "question_number": "11",
+                  "question_text": "Refer to Extract 2, lines 28-29 (velut . . . nido). Ovid compares Daedalus and Icarus to a bird taking out its young chick on its first flight from the nest. Do you think this is a good comparison? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["latin", "ovid", "comparison"]
+                },
+                {
+                  "question_number": "12",
+                  "question_text": "Refer to Extract 2, lines 32-35 (hos aliquis . . . deos). Three different men on the ground saw Daedalus and Icarus fly past. (a) Identify any two jobs they were doing. (b) Explain how these men tried to make sense of what they saw.",
+                  "question_type": "essay",
+                  "tags": ["latin", "ovid", "daedalus"]
+                },
+                {
+                  "question_number": "13",
+                  "question_text": "Refer to Extract 2, lines 38-40 (cum puer . . . iter). Describe the mistakes Icarus made at this point.",
+                  "question_type": "essay",
+                  "tags": ["latin", "ovid", "icarus"]
+                },
+                {
+                  "question_number": "14",
+                  "question_text": "Refer to Extract 2 lines 46-50 (at pater . . . sepulti). Ovid wants his readers to feel sorry for Daedalus at this point in the story. Explain how he does this by his use of language.",
+                  "question_type": "essay",
+                  "tags": ["latin", "ovid", "language"]
+                },
+                {
+                  "question_number": "15",
+                  "question_text": "Consider the whole story. Would you say that Daedalus or Icarus is more to blame for Icarus' death, or are they equally to blame? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["latin", "ovid", "blame"]
+                },
+                {
+                  "question_number": "16",
+                  "question_text": "The gods are mentioned several times in this story. What does the story of Daedalus and Icarus tell us about Roman beliefs about their gods?",
+                  "question_type": "essay",
+                  "tags": ["latin", "ovid", "roman_religion"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "3",
+              "section_title": "Virgil",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "17",
+                  "question_text": "Refer to Extract 2, lines 1-6 (et iam . . . incipiam). (a) Why is Aeneas not keen to tell his story now? (b) He nevertheless does tell his story. Suggest reasons why.",
+                  "question_type": "essay",
+                  "tags": ["latin", "virgil", "aeneas"]
+                },
+                {
+                  "question_number": "18",
+                  "question_text": "Refer to Extract 2, lines 6-13 (fracti . . . complent). Minerva, the goddess of wisdom, helped to build the horse. Which features of the horse were particularly clever?",
+                  "question_type": "essay",
+                  "tags": ["latin", "virgil", "trojan_horse"]
+                },
+                {
+                  "question_number": "19",
+                  "question_text": "Refer to Extract 2, lines 14-16 (est in . . . carinis). Give any two details about the island of Tenedos.",
+                  "question_type": "essay",
+                  "tags": ["latin", "virgil", "tenedos"]
+                },
+                {
+                  "question_number": "20",
+                  "question_text": "Refer to Extract 2, lines 18-23 (nos abiisse . . . solebant). The Trojans are now happy, believing the Greeks have gone. In what ways does Virgil show this?",
+                  "question_type": "essay",
+                  "tags": ["latin", "virgil", "trojans"]
+                },
+                {
+                  "question_number": "21",
+                  "question_text": "Refer to Extract 2, lines 24-27 (pars stupet . . . ferebant) and Extract 3 (But Capys . . . opposing groups). Describe the different reactions of the Trojans towards the horse.",
+                  "question_type": "essay",
+                  "tags": ["latin", "virgil", "trojan_horse"]
+                },
+                {
+                  "question_number": "22",
+                  "question_text": "Refer to Extract 4, lines 1-3 (primus . . . cives). In what ways does Virgil give a sense of urgency to Laocoon's words and behaviour?",
+                  "question_type": "essay",
+                  "tags": ["latin", "virgil", "laocoon"]
+                },
+                {
+                  "question_number": "23",
+                  "question_text": "Refer to Extract 4, lines 4-10 (creditis . . . ferentes). Summarise Laocoon's views concerning the horse.",
+                  "question_type": "essay",
+                  "tags": ["latin", "virgil", "laocoon"]
+                },
+                {
+                  "question_number": "24",
+                  "question_text": "Refer to Extract 5, lines 5-23 (At this . . . round shield). Explain why the death of Laocoon frightened the Trojans so much.",
+                  "question_type": "essay",
+                  "tags": ["latin", "virgil", "laocoon"]
+                },
+                {
+                  "question_number": "25",
+                  "question_text": "This story was written for Roman readers. What could the Romans have learned from this story about how the Greeks behaved?",
+                  "question_type": "essay",
+                  "tags": ["latin", "virgil", "greek_character"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "4",
+              "section_title": "Pliny",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "26",
+                  "question_text": "Refer to Extract 1, lines 1-4 (erat...quatiebatque). (a) Describe the house in Athens. (b) Do you agree that reading lines 1-4 could make a reader feel nervous? Explain your answer.",
+                  "question_type": "essay",
+                  "tags": ["latin", "pliny", "haunted_house"]
+                },
+                {
+                  "question_number": "27",
+                  "question_text": "Refer to Extract 3, lines 2-5 (ubi...fingeret). (a) In these lines, Athenodorus got ready for a night in the haunted house. List three items Athenodorus asked for. (b) Suggest why Athenodorus sent his slaves away to the back of the house.",
+                  "question_type": "essay",
+                  "tags": ["latin", "pliny", "haunted_house"]
+                },
+                {
+                  "question_number": "28",
+                  "question_text": "Refer to Extract 3, lines 5-10 (initio...incumbit). Explain the ways in which Pliny tries to make this part of the story particularly creepy.",
+                  "question_type": "essay",
+                  "tags": ["latin", "pliny", "haunted_house"]
+                },
+                {
+                  "question_number": "29",
+                  "question_text": "Refer to Extract 6, lines 1-3 (delphinus...terrae). (a) Describe the dolphin's behaviour in the water. (b) Do you think the boy was enjoying himself with the dolphin at this point? Explain your answer.",
+                  "question_type": "essay",
+                  "tags": ["latin", "pliny", "dolphin"]
+                },
+                {
+                  "question_number": "30",
+                  "question_text": "Refer to Extract 6, lines 5-10 (postero...praebentem). (a) In what ways did the dolphin try to get the boy's attention? (b) Why do you think the dolphin kept coming back?",
+                  "question_type": "essay",
+                  "tags": ["latin", "pliny", "dolphin"]
+                },
+                {
+                  "question_number": "31",
+                  "question_text": "Refer to Extract 6, lines 10-15 (maxime...comes). Find evidence in these lines to show the boy and the dolphin were becoming friends.",
+                  "question_type": "essay",
+                  "tags": ["latin", "pliny", "dolphin"]
+                },
+                {
+                  "question_number": "32",
+                  "question_text": "Consider Pliny's dolphin story. What can we learn from it about the different attitudes the Romans had towards animals?",
+                  "question_type": "essay",
+                  "tags": ["latin", "pliny", "roman_attitudes"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "5",
+              "section_title": "Cicero",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "33",
+                  "question_text": "Refer to Extract 1, lines 1-8 (Herculis...repelluntur). (a) Refer to lines 1-5 (Herculis...solent). Give any three details about the temple. (b) Refer to lines 5-8 (ad hoc...repelluntur). Describe how the guards dealt with the attack on the temple.",
+                  "question_type": "essay",
+                  "tags": ["latin", "cicero", "temple"]
+                },
+                {
+                  "question_number": "34",
+                  "question_text": "Refer to Extract 2, lines 2-5 (Meanwhile...and staff). In these lines, Cicero tells of the news which reached the people of Agrigentum. Which details do you think would shock the people most?",
+                  "question_type": "essay",
+                  "tags": ["latin", "cicero", "shock"]
+                },
+                {
+                  "question_number": "35",
+                  "question_text": "Refer to Extract 3, lines 6-10 (dant sese...oportere). In what ways does Cicero make fun of: Verres' men? what Verres' men stole? Verres being like Hercules?",
+                  "question_type": "essay",
+                  "tags": ["latin", "cicero", "satire"]
+                },
+                {
+                  "question_number": "36",
+                  "question_text": "Refer to Extract 4, lines 16-20 (It was...naked). Cicero describes the weather in great detail. Suggest reasons why he does this.",
+                  "question_type": "essay",
+                  "tags": ["latin", "cicero", "detail"]
+                },
+                {
+                  "question_number": "37",
+                  "question_text": "Refer to the whole of Extract 4 (But as...). What can we learn from this extract about the way some Roman governors behaved?",
+                  "question_type": "essay",
+                  "tags": ["latin", "cicero", "roman_governors"]
+                },
+                {
+                  "question_number": "38",
+                  "question_text": "Refer to Extract 5, lines 3-11 (in ea...aufertur). (a) Find evidence in these lines to show Verres' cruel treatment of Sopater. (b) The Senate waited for a long time before deciding to give Verres the statue. Suggest reasons why they did not decide straight away.",
+                  "question_type": "essay",
+                  "tags": ["latin", "cicero", "verres"]
+                },
+                {
+                  "question_number": "39",
+                  "question_text": "What can we learn about religious statues in the Roman world from reading this story?",
+                  "question_type": "essay",
+                  "tags": ["latin", "cicero", "religious_statues"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Mandarin (Simplified) Writing",
+      "subject_code": "MAN-W",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "28 April 2022",
+          "time": "09:00 AM - 11:00 AM",
+          "duration_minutes": 120,
+          "instructions": "Total marks - 20. Write your answers clearly, in Chinese (Simplified), in the spaces provided in this booklet. You may use a Chinese dictionary. Additional space for answers is provided at the end of this booklet. Use blue or black ink. There is a separate question and answer booklet for Reading. You must complete your answer for Reading in the question and answer booklet for Reading. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "You are preparing an application for the job advertised below and you write an e-mail in Chinese (Simplified) to the company. [Job advertisement for ice cream shop assistant - same as Cantonese]. To help you to write your e-mail, you have been given the following checklist. You must include all of these points: personal details (name, age, where you live), school/college/education experience until now, skills/interests you have which make you right for the job, related work experience, ask how many hours a week you will be working, when you are available for interview. Use all of the above to help you write the e-mail in Chinese (Simplified). The e-mail should be approximately 150-200 characters. You may use a Chinese dictionary.",
+                  "question_type": "essay",
+                  "tags": ["mandarin", "writing", "application"],
+                  "target_language": "Chinese Simplified"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Religious, Moral and Philosophical Studies",
+      "subject_code": "RMPS",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "16 May 2022",
+          "time": "9:00 AM - 11:20 AM",
+          "duration_minutes": 140,
+          "instructions": "Total marks - 80. SECTION 1 - WORLD RELIGION - 27 marks Attempt ONE part. SECTION 2 - MORALITY AND BELIEF - 27 marks Attempt ONE part. SECTION 3 - RELIGIOUS AND PHILOSOPHICAL QUESTIONS - 26 marks Attempt ONE part. Write your answers clearly in the answer booklet provided. In the answer booklet you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give your answer booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "section_title": "World Religion",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1-3",
+                  "question_text": "Part A - Buddhism. 1. (a) Describe how Buddhists perform puja. (b) Why do Buddhists perform puja? 2. Explain how the Three Marks of Existence are connected. 3. (a) Describe what Buddhists understand by Nibbana. (b) 'Nibbana is a realistic goal for all Buddhists.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "buddhism", "puja", "nibbana"]
+                },
+                {
+                  "question_number": "4-6",
+                  "question_text": "Part B - Christianity. 4. (a) Describe how Christians follow one of Jesus' teachings. (b) Why do Christians follow Jesus' teachings? 5. Explain how free will and judgement are connected. 6. (a) Describe the main points of the story of Jesus' resurrection. (b) 'It is essential for Christians to believe in the resurrection of Jesus.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "christianity", "jesus", "resurrection"]
+                },
+                {
+                  "question_number": "7-9",
+                  "question_text": "Part C - Hinduism. 7. (a) Describe one of the Margas. (b) Why do Hindus follow the Margas? 8. Explain how the Avidya and Samsara are connected. 9. (a) What do Hindus understand by Moksha? (b) 'Moksha is a realistic goal for all Hindus.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "hinduism", "margas", "moksha"]
+                },
+                {
+                  "question_number": "10-12",
+                  "question_text": "Part D - Islam. 10. (a) Describe one of the Five Pillars. (b) Why do Muslims follow the Five Pillars? 11. Explain how free will and judgement are connected. 12. (a) What do Muslims believe about Muhammad? (b) 'It is essential for Muslims to follow Muhammed as a role model.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "islam", "five_pillars", "muhammad"]
+                },
+                {
+                  "question_number": "13-15",
+                  "question_text": "Part E - Judaism. 13. (a) Describe one way that Jews keep the covenant. (b) Why do Jews keep the covenant? 14. Explain how free will and judgement are connected. 15. (a) What do Jews understand by 'Messiah'? (b) 'It is essential for Jews to expect the Messiah.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "judaism", "covenant", "messiah"]
+                },
+                {
+                  "question_number": "16-18",
+                  "question_text": "Part F - Sikhism. 16. (a) Describe how Sikhs practice Sewa. (b) Why do Sikhs practice Sewa? 17. Explain how the Atma and Karma are connected. 18. (a) What do Sikhs understand by Jivan Mukhti? (b) Jivan Mukhti is a realistic goal for all Sikhs.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "sikhism", "sewa", "jivan_mukhti"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "section_title": "Morality and Belief",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "19-23",
+                  "question_text": "Part A - Morality and justice. 19. Describe two purposes of punishment. 20. 'Crime prevention is essential.' Why might someone say this? 21. Explain two moral issues raised by capital punishment. 22. Explain one religious view on capital punishment. 23. 'Keeping someone in prison for the rest of their life is never morally acceptable.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "morality", "justice", "punishment"]
+                },
+                {
+                  "question_number": "24-28",
+                  "question_text": "Part B - Morality and relationships. 24. Describe two traditional gender roles. 25. 'Consent is essential in sexual relationships.' Why might someone say this? 26. Explain two moral issues raised by inequality. 27. Explain one religious view on equality. 28. 'There is no need to have rules about sexual relationships.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "morality", "relationships", "equality"]
+                },
+                {
+                  "question_number": "29-33",
+                  "question_text": "Part C - Morality, environment and global issues. 29. Describe two types of trade. 30. 'Giving aid is essential.' Why might someone say this? 31. Explain two moral issues raised by poverty. 32. Explain one religious view on poverty. 33. 'The way we use the world's natural resources is not morally acceptable.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "morality", "environment", "poverty"]
+                },
+                {
+                  "question_number": "34-38",
+                  "question_text": "Part D - Morality, medicine and the human body. 34. Describe two ways that people are cared for at the end of their life. 35. Personal autonomy is essential. Why might someone say this? 36. Explain two moral issues raised by belief in 'sanctity of life'. 37. Explain one religious view on the value of life. 38. Assisted dying is never morally acceptable. How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "morality", "medicine", "sanctity_of_life"]
+                },
+                {
+                  "question_number": "39-43",
+                  "question_text": "Part E - Morality and conflict. 39. Describe two consequences of war. 40. It is essential to follow the Geneva conventions.' Why might someone say this? 41. Explain two moral issues raised by sanctions. 42. Explain one religious view on alternatives to war. 43. There is no moral justification for going to war.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "morality", "conflict", "war"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "3",
+              "section_title": "Religious and Philosophical Questions",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "44-46",
+                  "question_text": "Part A - Origins. 44. Explain why people have different views about the origin of the universe. 45. (a) Describe the main points of one creation story. (b) 'It is reasonable to understand creation stories literally.' Why might someone say this? 46. (a) Explain the theory of evolution. (b) 'Science fully explains the origins of life.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "origins", "creation", "evolution"]
+                },
+                {
+                  "question_number": "47-49",
+                  "question_text": "Part B - The existence of God. 47. Explain why people have different views about the existence of God. 48. (a) What are the main points of Aquinas' cosmological argument? (b) 'Science supports the cosmological argument.' Why might someone say this? 49. (a) Explain the teleological argument. (b) 'The Teleological argument proves the existence of God.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "god", "cosmological_argument", "teleological_argument"]
+                },
+                {
+                  "question_number": "50-52",
+                  "question_text": "Part C - The problem of suffering and evil. 50. Explain why people have different explanations for suffering. 51. (a) 'Suffering and evil challenges the nature of God.' Why might someone say this? (b) What are the main points of one theodicy you have studied? 52. (a) Explain what people might believe about evil. (b) 'Humans are responsible for all the suffering in the world.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "suffering", "evil", "theodicy"]
+                },
+                {
+                  "question_number": "53-55",
+                  "question_text": "Part D - Miracles. 53. Explain why people have different views about miracles. 54. (a) Describe the main points of one non-scriptural miracle you have studied. (b) 'It is reasonable to understand scriptural miracles literally.' Why might someone say this? 55. (a) Explain what people might believe about the laws of nature. (b) 'Divine intervention is an essential part of religious belief.' How far do you agree? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["rmps", "miracles", "divine_intervention"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": null,
+  "report": null
+}

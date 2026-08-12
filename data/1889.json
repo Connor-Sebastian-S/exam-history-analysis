@@ -1,0 +1,1940 @@
+{
+  "document_metadata": {
+    "document_id": "SED_1889_LC",
+    "year": 1889,
+    "title": "Examination for Leaving Certificates",
+    "publisher": "Scotch Education Department",
+    "publication_date": "1889",
+    "price": "Sixpence",
+    "total_pages": 56,
+    "total_candidates": 2066,
+    "total_schools": 41,
+    "total_papers_taken": 9200
+  },
+  "subjects": [
+    {
+      "subject_name": "English",
+      "subject_code": "ENG",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "Second Grade",
+          "level_rank": 1,
+          "date": "21st June",
+          "time": "10 A.M. to 12.30 P.M.",
+          "duration_minutes": 150,
+          "instructions": "TEN questions ONLY to be attempted, of which at least one must be in Section II., and one in Section III.",
+          "passage_for_dictation": {
+            "canonical": "That there should be fits of discontent and insubordination among men enduring such misery, was inevitable. At one moment it was suspected that the Governor had laid up somewhere a secret store of food, and was revelling in private, while he exhorted others to suffer resolutely for the good cause. His house was strictly examined; his innocence was fully proved; he regained his popularity; and the garrison, with death in near prospect, thronged to the Cathedral to hear him preach, drank in his earnest eloquence with delight, and went forth from the house of God with haggard faces and tottering steps, but with spirits still unsubdued."
+          },
+          "sections": [
+            {
+              "section_identifier": "I",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Write out and punctuate the passage read for dictation.",
+                  "question_type": "dictation",
+                  "tags": ["punctuation", "comprehension"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "What different forms of comparison are found in English? Explain the origin of each.",
+                  "question_type": "essay",
+                  "tags": ["etymology", "grammar", "morphology"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "What do you understand by inflexion in nouns? What traces of it remain in our language?",
+                  "question_type": "essay",
+                  "tags": ["grammar", "morphology", "historical_linguistics"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Give three or four ordinary suffixes which are Teutonic in origin, and the same number which are of Romance origin. Explain the exact import of each.",
+                  "question_type": "short_answer",
+                  "tags": ["etymology", "linguistics", "teutonic_vs_romance"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Explain and comment upon the following compound words: Forsooth, Unless, Wherewithal, Afraid, Forgive, Foretell, Nathless, Asleep, To-morrow.",
+                  "question_type": "short_answer",
+                  "tags": ["etymology", "compound_words", "historical_linguistics"],
+                  "subparts": ["Forsooth","Unless","Wherewithal","Afraid","Forgive","Foretell","Nathless","Asleep","To-morrow"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Give the derivation of the following words: Husband, Bishop, Sister, Gossip, Lord, Lady, Curfew, Widow, Puny, Chivalry, Franchise.",
+                  "question_type": "short_answer",
+                  "tags": ["etymology", "loanwords", "historical_linguistics"],
+                  "subparts": ["Husband","Bishop","Sister","Gossip","Lord","Lady","Curfew","Widow","Puny","Chivalry","Franchise"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Explain the origin of either (1) The names of the days of the week. or (2) The cardinal numbers to twelve, inclusive. or (3) The names of the months.",
+                  "question_type": "essay",
+                  "tags": ["etymology", "cultural_history", "calendars"],
+                  "subparts": ["The names of the days of the week.","The cardinal numbers to twelve, inclusive.","The names of the months."]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Give the plot, and name the principal characters, in any one of Scott's novels.",
+                  "question_type": "essay",
+                  "tags": ["literary_analysis", "scott", "novel"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Name a leading poet belonging either to the fourteenth, the sixteenth, the seventeenth, or the eighteenth century, stating his chief works, and giving an account of any one of these works which you have read.",
+                  "question_type": "essay",
+                  "tags": ["poetry", "literary_history", "canon"]
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "Arrange in separate columns the italicised words in the following passage according as they are of Teutonic and of Classical origin, stating the derivation of each: 'Thus to relieve the wretched was his pride, And e'en his failings leaned to Virtue's side; But in his duty prompt at every call, He watched and wept, he prayed and felt for all; And, as a bird each fond endearment tries To tempt its new-fledged offspring to the skies, He tried each art, reproved each dull delay, Allured to brighter worlds, and led the way.'",
+                  "question_type": "analysis",
+                  "tags": ["etymology", "poetry", "linguistic_analysis"],
+                  "source_text": {
+                    "canonical": "Thus to relieve the wretched was his pride, And e'en his failings leaned to Virtue's side; But in his duty prompt at every call, He watched and wept, he prayed and felt for all; And, as a bird each fond endearment tries To tempt its new-fledged offspring to the skies, He tried each art, reproved each dull delay, Allured to brighter worlds, and led the way.",
+                    "language": "English",
+                    "script": "Latin"
+                  }
+                },
+                {
+                  "question_number": "11",
+                  "question_text": "Analyse the following passage: 'But if that spirit in his soul had place, It was the jealous pride that shuns disgrace; A pride in honest fame, by virtue gained, In sturdy boys to virtuous labours trained; Pride in the power that guards his country's coast, And all that Englishmen enjoy and boast; Pride in a life that slander's tongue defied In fact, a noble passion, misnamed pride.' 'That spirit' is equivalent to 'pride.'",
+                  "question_type": "analysis",
+                  "tags": ["poetry", "literary_analysis", "syntax"],
+                  "source_text": {
+                    "canonical": "But if that spirit in his soul had place, It was the jealous pride that shuns disgrace; A pride in honest fame, by virtue gained, In sturdy boys to virtuous labours trained; Pride in the power that guards his country's coast, And all that Englishmen enjoy and boast; Pride in a life that slander's tongue defied In fact, a noble passion, misnamed pride.",
+                    "language": "English",
+                    "script": "Latin"
+                  }
+                }
+              ]
+            },
+            {
+              "section_identifier": "II",
+              "min_questions_to_attempt": 1,
+              "questions": [
+                {"question_number": "12", "question_text": "State the period of the Roman occupation of Britain. What permanent results did it leave?", "question_type": "historical", "tags": ["roman_britain", "imperial_history"]},
+                {"question_number": "13", "question_text": "When did the Anglo-Saxon kingdoms become united into one? What causes contributed to this?", "question_type": "historical", "tags": ["anglo_saxon", "medieval_history"]},
+                {"question_number": "14", "question_text": "What were the principal changes produced by the Norman conquest, (1) in government, (2) in language, (3) in the relations between England and the Continent?", "question_type": "historical", "tags": ["norman_conquest", "medieval_history"], "subparts": ["in government","in language","in the relations between England and the Continent"]},
+                {"question_number": "15", "question_text": "Give an account of the work of Simon of Montfort.", "question_type": "historical", "tags": ["medieval_history", "politics", "simon_de_montfort"]},
+                {"question_number": "16", "question_text": "What can you tell of the relations between the Highlands and Lowlands of Scotland down to the Battle of Harlow?", "question_type": "historical", "tags": ["scottish_history", "highlands_lowlands"]},
+                {"question_number": "17", "question_text": "Show the effect upon the relations between England and Scotland of the following battles: Halidon Hill, Flodden Field, Solway Moss, Philippaugh, Dunbar.", "question_type": "historical", "tags": ["scottish_history", "anglo_scottish_relations", "battles"], "subparts": ["Halidon Hill","Flodden Field","Solway Moss","Philippaugh","Dunbar"]},
+                {"question_number": "18", "question_text": "Give a short account of the following: Cardinal Wolsey, Lady Jane Grey, Cardinal Pole, Archbishop Cranmer, William Cecil (Lord Burleigh).", "question_type": "historical", "tags": ["tudor_history", "reformation"], "subparts": ["Cardinal Wolsey","Lady Jane Grey","Cardinal Pole","Archbishop Cranmer","William Cecil (Lord Burleigh)"]},
+                {"question_number": "19", "question_text": "What do you know of the disputes between James I. and his Parliaments?", "question_type": "historical", "tags": ["stuart_history", "parliament"]},
+                {"question_number": "20", "question_text": "State what parts in the struggle between the Crown and the Parliament between 1634 and 1660 were taken by Strafford, Pym, Hampden, Fairfax, Cromwell, and Monk.", "question_type": "historical", "tags": ["english_civil_war", "parliament", "royalists"], "subparts": ["Strafford","Pym","Hampden","Fairfax","Cromwell","Monk"]},
+                {"question_number": "21", "question_text": "Give a short account of the chief wars in which Britain was engaged in the eighteenth century.", "question_type": "historical", "tags": ["eighteenth_century", "british_foreign_policy", "wars"]}
+              ]
+            },
+            {
+              "section_identifier": "III",
+              "min_questions_to_attempt": 1,
+              "questions": [
+                {"question_number": "22", "question_text": "Draw a map, marking thereon the chief rivers and towns, either of (1) Scotland, south of the Forth and Clyde. (2) England, north of the Humber. or (3) the counties of England which are bordered by the English Channel.", "question_type": "map_drawing", "tags": ["cartography", "domestic_geography"], "subparts": ["Scotland, south of the Forth and Clyde.","England, north of the Humber.","the counties of England which are bordered by the English Channel."]},
+                {"question_number": "23", "question_text": "State the chief centres of coal production in England and Scotland.", "question_type": "geographical", "tags": ["industrial_geography", "coal", "domestic_geography"]},
+                {"question_number": "24", "question_text": "Name the chief seaports in Great Britain, stating the principal lines of commerce which are connected with each.", "question_type": "geographical", "tags": ["maritime_geography", "commerce", "imperial_trade"]},
+                {"question_number": "25", "question_text": "Draw an outline map of Australia, showing thereon the different British colonies, and marking their chief towns.", "question_type": "map_drawing", "tags": ["imperial_geography", "australia", "colonies"]},
+                {"question_number": "26", "question_text": "Show in what way geographical conditions have shaped the industrial and commercial progress of Great Britain.", "question_type": "essay", "tags": ["industrial_geography", "determinism", "economic_history"]}
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "21st June",
+          "time": "10 A.M. to 1 P.M.",
+          "duration_minutes": 180,
+          "instructions": "TEN questions ONLY to be attempted, of which at least TWO must be in Section II. and TWO in Section III.",
+          "sections": [
+            {
+              "section_identifier": "I",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Write an Essay, of two or three pages, on one of the following subjects: (1.) The growth of the Drama in England. (2.) The functions of a University. (3.) The advantages and disadvantages of a standing army. (4.) The distinction between wit and humour.",
+                  "question_type": "essay",
+                  "tags": ["drama", "education", "military", "literary_theory"],
+                  "subparts": ["The growth of the Drama in England.","The functions of a University.","The advantages and disadvantages of a standing army.","The distinction between wit and humour."]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Give the derivation of the following words: apology, alert, church, provoke, sympathy, sincere, defeat, loyal, falter, receive, relieve, mayor, sheriff, bailiff, scarce, knife, logic, cherish, demure.",
+                  "question_type": "short_answer",
+                  "tags": ["etymology", "loanwords"],
+                  "subparts": ["apology","alert","church","provoke","sympathy","sincere","defeat","loyal","falter","receive","relieve","mayor","sheriff","bailiff","scarce","knife","logic","cherish","demure"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Name three leading historians living between 1700 and the present day, stating the titles and subjects of their chief works, and the qualities for which each is distinguished.",
+                  "question_type": "essay",
+                  "tags": ["historiography", "eighteenth_century", "nineteenth_century"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Whom do you consider to be the chief poet of the Victorian age? Name and give an account of his works.",
+                  "question_type": "essay",
+                  "tags": ["victorian_literature", "poetry", "tennyson", "browning"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "\"A literature which comprises within itself qualities so transcendent and yet so varied as are to be found in Chaucer... such a literature can surely hold its own against that of any age or country.\" Comment upon and illustrate this passage.",
+                  "question_type": "essay",
+                  "tags": ["literary_criticism", "canon", "chaucer", "milton", "dryden", "pope", "bacon", "addison", "swift"],
+                  "source_text": {
+                    "canonical": "A literature which comprises within itself qualities so transcendent and yet so varied as are to be found in Chaucer... such a literature can surely hold its own against that of any age or country.",
+                    "language": "English",
+                    "script": "Latin"
+                  }
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Give ten words derived directly from the Classical languages ; and ten others which have come to us through the medium of the Romance languages.",
+                  "question_type": "short_answer",
+                  "tags": ["etymology", "classical_inheritance", "romance_loanwords"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Name the chief Scottish writers who flourished in any period of fifty years from the fourteenth to the seventeenth century, and state their chief characteristics.",
+                  "question_type": "essay",
+                  "tags": ["scottish_literature", "medieval", "renaissance"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Discuss the various forms in which distinctions of (1) Number, (2) Gender, are marked in English, and explain the origin of each.",
+                  "question_type": "essay",
+                  "tags": ["grammar", "morphology", "gender", "number"],
+                  "subparts": ["Number","Gender"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Analyse the following, explaining the principles upon which you base your analysis :- 'Self-reverence, self-knowledge, self-control, These three alone lead life to sovereign power. Yet not for power (power of herself Would come uncall'd for) but to live by law, Acting the law we live by without fear; And, because right is right, to follow right, Were wisdom in the scorn of consequence.'",
+                  "question_type": "analysis",
+                  "tags": ["poetry", "literary_analysis", "syntax", "tennyson"],
+                  "source_text": {
+                    "canonical": "Self-reverence, self-knowledge, self-control, These three alone lead life to sovereign power. Yet not for power (power of herself Would come uncall'd for) but to live by law, Acting the law we live by without fear; And, because right is right, to follow right, Were wisdom in the scorn of consequence.",
+                    "language": "English",
+                    "script": "Latin"
+                  }
+                }
+              ]
+            },
+            {
+              "section_identifier": "II",
+              "min_questions_to_attempt": 2,
+              "questions": [
+                {"question_number": "10", "question_text": "Give an account of the principal features of the English Constitution in the tenth century, and the arrangements of local government.", "question_type": "historical", "tags": ["anglo_saxon", "constitutional_history", "local_government"]},
+                {"question_number": "11", "question_text": "Give some account of one of the following leading ecclesiastics: Dunstan, Anselm, Becket, Stephen Langton.", "question_type": "historical", "tags": ["medieval_church", "ecclesiastical_history"], "subparts": ["Dunstan","Anselm","Becket","Stephen Langton"]},
+                {"question_number": "12", "question_text": "Give an account of the relations between England and Scotland from the beginning of the reign of Henry VII. to the end of that of Elizabeth.", "question_type": "historical", "tags": ["tudor_history", "anglo_scottish_relations"]},
+                {"question_number": "13", "question_text": "Describe the proceedings of the Long Parliament from 1640 to 1642.", "question_type": "historical", "tags": ["english_civil_war", "long_parliament", "constitutional_crisis"]},
+                {"question_number": "14", "question_text": "Give an account of the chief Ministries under Charles II., and of the policy pursued by each.", "question_type": "historical", "tags": ["restoration", "charles_ii", "cabinet_history"]},
+                {"question_number": "15", "question_text": "State the part played by England in the War of the Spanish Succession. What were the objects of her intervention, and how far were they attained?", "question_type": "historical", "tags": ["war_of_spanish_succession", "foreign_policy", "eighteenth_century"]},
+                {"question_number": "16", "question_text": "Give an account of the foreign policy of England under the ministry of the younger Pitt, and the motives by which it was guided.", "question_type": "historical", "tags": ["pitt_the_younger", "foreign_policy", "eighteenth_century"]},
+                {"question_number": "17", "question_text": "What do you know of the following measures: Catholic Emancipation, Municipal Corporations Reform, the first Reform Act, the Abolition of the Corn Laws?", "question_type": "historical", "tags": ["nineteenth_century", "reform", "parliament", "catholic_emancipation", "corn_laws"], "subparts": ["Catholic Emancipation","Municipal Corporations Reform","the first Reform Act","the Abolition of the Corn Laws"]}
+              ]
+            },
+            {
+              "section_identifier": "III",
+              "min_questions_to_attempt": 2,
+              "questions": [
+                {"question_number": "18", "question_text": "Name the various points at which invasions of Great Britain have succeeded or have been attempted.", "question_type": "geographical", "tags": ["military_geography", "invasion", "british_isles"]},
+                {"question_number": "19", "question_text": "State the chief elements of the commercial importance of Manchester, Glasgow, Sheffield, Birmingham, Leeds, Dundee.", "question_type": "geographical", "tags": ["industrial_geography", "commerce", "urbanisation"], "subparts": ["Manchester","Glasgow","Sheffield","Birmingham","Leeds","Dundee"]},
+                {"question_number": "20", "question_text": "Draw a map (either) of British India, showing each Presidency and the chief towns therein; (or) of our possessions in North America.", "question_type": "map_drawing", "tags": ["imperial_geography", "india", "north_america"], "subparts": ["British India, showing each Presidency and the chief towns therein","our possessions in North America"]},
+                {"question_number": "21", "question_text": "Name the possessions of Britain in the Mediterranean, and state how each has been attached to the British Crown.", "question_type": "geographical", "tags": ["imperial_geography", "mediterranean", "colonial_history"]},
+                {"question_number": "22", "question_text": "State the chief places which would be passed on a voyage by sea from Southampton to India either by the Cape of Good Hope, or by the Suez Canal.", "question_type": "geographical", "tags": ["imperial_geography", "maritime_routes", "suez_canal"], "subparts": ["by the Cape of Good Hope","by the Suez Canal"]},
+                {"question_number": "23", "question_text": "Show how the commercial development of England and Scotland has been affected by the chief navigable rivers of each country.", "question_type": "essay", "tags": ["economic_geography", "rivers", "industrial_revolution"]}
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Honours",
+          "level_rank": 3,
+          "date": "21st June",
+          "time": "2 to 5 p.m.",
+          "duration_minutes": 180,
+          "instructions": "Additional to the Higher Grade paper.",
+          "sections": [
+            {
+              "section_identifier": "I",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {"question_number": "1", "question_text": "Discuss and illustrate the influence of style in securing permanence in literature.", "question_type": "essay", "tags": ["literary_theory", "style", "canon"]},
+                {"question_number": "2", "question_text": "At what different epochs has foreign influence upon English literature been most strong; and from what source has the influence come at the various epochs?", "question_type": "essay", "tags": ["literary_history", "foreign_influence", "continental"]},
+                {"question_number": "3", "question_text": "Trace, and account for, the decay of the drama in England.", "question_type": "essay", "tags": ["drama", "literary_history", "theatre"]},
+                {"question_number": "4", "question_text": "Describe the Renaissance movement in its bearing upon English literature.", "question_type": "essay", "tags": ["renaissance", "literary_history", "humanism"]},
+                {"question_number": "5", "question_text": "Enumerate the poets either (1) of the age of Elizabeth, or (2) of the age of Queen Anne, or (3) of the Lake School, and give some account of one poet belonging to the group chosen.", "question_type": "essay", "tags": ["poetry", "elizabethan", "augustan", "romantic"], "subparts": ["of the age of Elizabeth","of the age of Queen Anne","of the Lake School"]},
+                {"question_number": "6", "question_text": "Trace the growth of English Prose from the beginning of the sixteenth to the end of the eighteenth century, showing the influence thereon of Bacon, Addison, Johnson, and Burke.", "question_type": "essay", "tags": ["prose", "literary_history", "bacon", "addison", "johnson", "burke"], "subparts": ["Bacon","Addison","Johnson","Burke"]}
+              ]
+            },
+            {
+              "section_identifier": "II",
+              "section_title": "OPTIONAL QUESTIONS",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "7",
+                  "question_text": "Give a scheme of the declension of nouns in Anglo-Saxon, with specimens of three or four typical varieties.",
+                  "question_type": "essay",
+                  "tags": ["old_english", "grammar", "declension"],
+                  "language_metadata": {"primary_language": "English", "has_foreign_script": true, "foreign_scripts": ["Old English"]}
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Translate the following passages into modern English: (a.) Seo ylce rod siððan ðe Oswold þær arærde on wurðmynte þær stod. And wurdon fela gchelde untrumra manna and eae swilce nytena þurh ða ylcan rode, swa swa us richte Beda. Sum mann feoll on ise, þæt his carm toberst, and læg þa on bedde gebroced for ðearle, oð þæt man him fette of ðære foresædan rode sunne dæl þæs meoses þe heo mid beweaxen wæs, and se adliga sona on slæpe wearð gcheled on ðære ylcan milte þurh Oswoldes geearnungum.",
+                  "question_type": "translation",
+                  "tags": ["old_english", "translation", "bede"],
+                  "source_text": {
+                    "canonical": "Seo ylce rod siððan ðe Oswold þær arærde on wurðmynte þær stod. And wurdon fela gchelde untrumra manna and eae swilce nytena þurh ða ylcan rode, swa swa us richte Beda. Sum mann feoll on ise, þæt his carm toberst, and læg þa on bedde gebroced for ðearle, oð þæt man him fette of ðære foresædan rode sunne dæl þæs meoses þe heo mid beweaxen wæs, and se adliga sona on slæpe wearð gcheled on ðære ylcan milte þurh Oswoldes geearnungum.",
+                    "language": "Old English",
+                    "script": "Latin with Anglo-Saxon characters ð, þ",
+                    "transliteration": null,
+                    "translation": null
+                  },
+                  "target_language": "Modern English"
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "State the chief dialects in English of the thirteenth century, and explain their chief distinctive features.",
+                  "question_type": "essay",
+                  "tags": ["middle_english", "dialects", "historical_linguistics"]
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "Translate the following passages into modern English: (a.) Je last ende of mans lyfe es hard, Pat es, when he draws to ded-ward. For when he es seke, and bedreden lys, And swa feble pat he may nought rys, Pan er men in dout and nought certayn, Wethir he sal ever over agayn. Bot yhit can som men, pat er sleghe, Witte if he sal of pat yvel deghe By certayne takens, als yhe sal here, Pat byfalles when je ded es nere. (b.) But lordes and knyghtes and otherne noble and worthi men, that come Latyn but litylle, and han ben be3onde the see, knoven and undistonden, 3if I seye trouble or no, and 3if I erre in devisynge, for for3etynge, or elles; that their move redresse it and amendte it. For things passed out of longe tyme from a mannes mynde or from his syght, turnen sone into for3etynge: because that mynde of man ne may not ben comprehended ne withholden, for the frecltie of mankynde.",
+                  "question_type": "translation",
+                  "tags": ["middle_english", "translation", "dialect"],
+                  "source_text": {
+                    "canonical": "Je last ende of mans lyfe es hard, Pat es, when he draws to ded-ward. For when he es seke, and bedreden lys, And swa feble pat he may nought rys, Pan er men in dout and nought certayn, Wethir he sal ever over agayn. Bot yhit can som men, pat er sleghe, Witte if he sal of pat yvel deghe By certayne takens, als yhe sal here, Pat byfalles when je ded es nere. But lordes and knyghtes and otherne noble and worthi men, that come Latyn but litylle, and han ben be3onde the see, knoven and undistonden, 3if I seye trouble or no, and 3if I erre in devisynge, for for3etynge, or elles; that their move redresse it and amendte it. For things passed out of longe tyme from a mannes mynde or from his syght, turnen sone into for3etynge: because that mynde of man ne may not ben comprehended ne withholden, for the frecltie of mankynde.",
+                    "language": "Middle English",
+                    "script": "Latin"
+                  },
+                  "target_language": "Modern English"
+                },
+                {
+                  "question_number": "11",
+                  "question_text": "Explain and comment upon the words in italics in the above passages.",
+                  "question_type": "analysis",
+                  "tags": ["lexicology", "etymology", "middle_english"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Latin",
+      "subject_code": "LAT",
+      "subject_category": "Classical",
+      "levels": [
+        {
+          "level": "Second Grade",
+          "level_rank": 1,
+          "date": "19th June",
+          "time": "10 AM. to 12.30 PM.",
+          "duration_minutes": 150,
+          "instructions": "Candidates should in all cases attempt Question 6.",
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Translate: Haec quum in Achaia atque apud Dyrrhlachium gererentur, Scipionenque in Macedonian venisse constaret, non oblitus pristini instituti Caesar mittit ad eum A. Clodium, suum atque illius familiarem, quem, ab illo transditum initio et commendatum, in suorum necessariorum numero habere instituerat. Huic dat litteras mandataque ad eum, quorum haec erat summa: sese omnia de pace expertum: nihil adhuc arbitrari factum vitio eorum, quos esse auctores eins rei voluisset, quod sua mandata perferre non opportuno tempore ad Pompeium vererentur. Scipionem ea esse auctoritate, ut non solum libere, quae probasset, sed etiam ut sibi audacter suaderet, quae viderentur; neque dubitaturum illum, quo minus, quod esset utilissimum, suaderet. Hoc si fecisset, fore etiam, ut Caesar aliquam partem gravitatis suae posse imminuere videretur; ceterum sibi per eumdem eius familiarem hominem et perfacile esse de suis voluntatibus cognoscere: cuius rei etiam causa, si vellet, hunc ad se mitteret; neque quicquam de condicionibus pacis detrectaturum, quo minus aut per se aut per legatos de eis rebus inter eos conveniret.",
+                  "question_type": "translation",
+                  "tags": ["caesar", "civil_war", "historical_narrative", "diplomacy"],
+                  "source_text": {
+                    "canonical": "Haec quum in Achaia atque apud Dyrrhlachium gererentur, Scipionenque in Macedonian venisse constaret, non oblitus pristini instituti Caesar mittit ad eum A. Clodium, suum atque illius familiarem, quem, ab illo transditum initio et commendatum, in suorum necessariorum numero habere instituerat. Huic dat litteras mandataque ad eum, quorum haec erat summa: sese omnia de pace expertum: nihil adhuc arbitrari factum vitio eorum, quos esse auctores eins rei voluisset, quod sua mandata perferre non opportuno tempore ad Pompeium vererentur. Scipionem ea esse auctoritate, ut non solum libere, quae probasset, sed etiam ut sibi audacter suaderet, quae viderentur; neque dubitaturum illum, quo minus, quod esset utilissimum, suaderet. Hoc si fecisset, fore etiam, ut Caesar aliquam partem gravitatis suae posse imminuere videretur; ceterum sibi per eumdem eius familiarem hominem et perfacile esse de suis voluntatibus cognoscere: cuius rei etiam causa, si vellet, hunc ad se mitteret; neque quicquam de condicionibus pacis detrectaturum, quo minus aut per se aut per legatos de eis rebus inter eos conveniret.",
+                    "language": "Latin",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Give the reason for the mood of: gererentur, arbitrari, voluisset, perferre, posset; and for the case of: instituti, familiarem, numero, vitio, auctoritate.",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["grammar", "mood", "case", "syntax"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Write down the 1st person singular pluperfect subjunctive active, and the future participle active, of: reperio, discerno, percipio, veto, pango, faveo.",
+                  "question_type": "short_answer",
+                  "tags": ["morphology", "verbs", "conjugation"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Give the meaning, gender, and genitive plural of: arbor, magister, aes, quercus, palus, iter, senex.",
+                  "question_type": "short_answer",
+                  "tags": ["morphology", "nouns", "declension"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Write short phrases in Latin to show what construction should be used with the following words: similis, dono (the verb), placeo, careo, consulo; and distinguish between: decies, deni, decimus; quidam, quidem, quisquam, quisquis, quisque; alibi, aliter, alias, aliunde.",
+                  "question_type": "short_answer",
+                  "tags": ["syntax", "construction", "semantics"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Translate into Latin: The news of the battle arrived in the evening, about six o'clock. Crowds of excited citizens at once thronged the streets. Some denounced the Senate, others blamed the consuls; the greater number declared that the anger of the gods had been roused by the violation of the auspices. The Senate was at once convened by the magistrates, and sat in deliberation all through the night. The consuls implored the assembly not to fear: they still hoped that all would yet go well. After considering every plan, within hearing of the mob outside, the Senate determined to resist to the last, and ordered the consuls to provide for the safety of the state.",
+                  "question_type": "translation",
+                  "tags": ["prose_composition", "historical_narrative"],
+                  "target_language": "Latin"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "19th June",
+          "time": "10 A.M. to 1 P.M.",
+          "duration_minutes": 180,
+          "instructions": "Candidates must in all cases attempt Question 1.",
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Translate into Latin: The mob seemed for a moment taken by surprise at the loss of their general; but, before they had time to recover, the young king boldly rode up to them, begged them not to be concerned for the loss of an unworthy leader, and declared that he would henceforth lead them with the very wished. Then, turning his horse, he rode quickly towards the open country at the head of the multitude; they followed him unconsciously, as if scarcely knowing who he was, or why they had obeyed his command. A cry meanwhile had arisen inside the city that the king had fallen into the hands of the rebels. A thousand brave men flew to rescue him; terrified at the sight, the mob fell on their knees to ask for pardon; and, had not the king at once promised to spare them, they would have been all cut to pieces.",
+                  "question_type": "translation",
+                  "tags": ["prose_composition", "historical_narrative"],
+                  "target_language": "Latin"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Translate into English: Hæc inter seniores morti destinatos iactata solatia. Versæ inde adhortationes ad agmen iuvenum, quos in Capitolium atque in arcem prosequebantur, commendantes virtuti eorum iuventae- que urbis per trecentos sexaginta annos omnibus bellis victricis, quæcumque reliqua esset, fortunam. Digredientibus, qui spem omnem atque opem secum ferebant, ab iis, qui captæ urbis non superesse statuerant exitio, quum ipsa res speciesque miserabilis erat, tum muliebris fletus et concurratio incerta, nunc hos nunc illos sequentium, rogitantiumque viros natosque, cui se fato darent, nihil quod humanis superesset malis relinquebant. Magna pars tamen earum in arcem suos prosequutæ sunt, nec prohibente ullo, nec vocante: quia, quod utile obsessis ad minuen- dam imbellem multitudinem, id parum humanum erat.",
+                  "question_type": "translation",
+                  "tags": ["historical_narrative", "rome", "siege"],
+                  "source_text": {
+                    "canonical": "Hæc inter seniores morti destinatos iactata solatia. Versæ inde adhortationes ad agmen iuvenum, quos in Capitolium atque in arcem prosequebantur, commendantes virtuti eorum iuventae- que urbis per trecentos sexaginta annos omnibus bellis victricis, quæcumque reliqua esset, fortunam. Digredientibus, qui spem omnem atque opem secum ferebant, ab iis, qui captæ urbis non superesse statuerant exitio, quum ipsa res speciesque miserabilis erat, tum muliebris fletus et concurratio incerta, nunc hos nunc illos sequentium, rogitantiumque viros natosque, cui se fato darent, nihil quod humanis superesset malis relinquebant. Magna pars tamen earum in arcem suos prosequutæ sunt, nec prohibente ullo, nec vocante: quia, quod utile obsessis ad minuen- dam imbellem multitudinem, id parum humanum erat.",
+                    "language": "Latin",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Translate the following, and account for the moods and tenses employed: (1.) Peccasse mihi videor qui a te discesserim. (2.) Sunt qui non habeant, est qui non curat habere. (3.) Melius erat si dimicasest. (4.) Quid de preda faciendum censerent? And correct the following: Invidentur divites—parendi sunt hostes—primus erat Romanorum Danubium flumen traicere—contempsi Catilinae gladios, non eos Antonii pertimescam—dixi tibi quid ritare— optimus quisque speravit Cleopatram interfectam iri.",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["grammar", "syntax", "mood", "tense", "correction"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Translate into Latin: (1.) He gave me his name unwillingly. (2.) The sooner you come, the better shall I be pleased. (3.) He died at Carthage ten months before his eldest son. (4.) I hope you will ask his mother for her forgiveness. (5.) He has come back to Rome to stand for the Consulship.",
+                  "question_type": "translation",
+                  "tags": ["prose_composition", "idioms"],
+                  "target_language": "Latin"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Honours",
+          "level_rank": 3,
+          "date": "19th June",
+          "time": "10 A.M. to 1 P.M.",
+          "duration_minutes": 180,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Translate: Dixerat; at clipeum, tot ferri terga, tot aeris, quem pellis totiens obeat circumdata tauri, vibranti medium cuspis transverberat ictu, loricaeque moras et pectus perforat ingens. Ille rapit calidum frustra de volnere telum: una eademque via sanguis animusque sequuntur. Corruit in vulnus; sonitum super arma dedere; et terram hostilem moriens petit ore cruento. Quem Turnus super assistens: 'Arcades, haec' inquit 'memores mea dicta referte Evandro: qualem meruit, Pallanta remitto. Quisquis honos tumuli, quidquid solamen humanadi est, largior. Haud illi stabunt Aeneia parvo hospitia.' Et laevo pressit pede, talia fatus, exanimem, rapiens immania pondera baltei, impressumque nefas: una sub nocte iugali caesa manus invenum foede thalamique cruenti, quae Clonus Eurytides multo caelaverat auro; quo nunc Turnus ovat spolio gaudetque potitus. Nescia mens hominum fati sortisque futurae, et servare modum, rebus sublata secundis! Turno tempus erit, magno cum optaverit emptum intactum Pallanta, et cum spolia ista diemque oderit. At socii multo gemitu lacrimisque impositum scuto referunt Pallanta frequentes.",
+                  "question_type": "translation",
+                  "tags": ["virgil", "aeneid", "epic", "heroic"],
+                  "source_text": {
+                    "canonical": "Dixerat; at clipeum, tot ferri terga, tot aeris, quem pellis totiens obeat circumdata tauri, vibranti medium cuspis transverberat ictu, loricaeque moras et pectus perforat ingens. Ille rapit calidum frustra de volnere telum: una eademque via sanguis animusque sequuntur. Corruit in vulnus; sonitum super arma dedere; et terram hostilem moriens petit ore cruento. Quem Turnus super assistens: 'Arcades, haec' inquit 'memores mea dicta referte Evandro: qualem meruit, Pallanta remitto. Quisquis honos tumuli, quidquid solamen humanadi est, largior. Haud illi stabunt Aeneia parvo hospitia.' Et laevo pressit pede, talia fatus, exanimem, rapiens immania pondera baltei, impressumque nefas: una sub nocte iugali caesa manus invenum foede thalamique cruenti, quae Clonus Eurytides multo caelaverat auro; quo nunc Turnus ovat spolio gaudetque potitus. Nescia mens hominum fati sortisque futurae, et servare modum, rebus sublata secundis! Turno tempus erit, magno cum optaverit emptum intactum Pallanta, et cum spolia ista diemque oderit. At socii multo gemitu lacrimisque impositum scuto referunt Pallanta frequentes.",
+                    "language": "Latin",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Translate: Quid mihi Celsus agit? monitus multumque monendus, privatas ut quaerat opes et tangere vitet scripta, Palatinus quaecumque recepit Apollo; ne, si forte suas repetitum venerit olim grex avium plumas, moveat cornicula risum furtivis nudata coloribus. Ipse quid audes? quae circumvolitas agilis thyma? Non tibi parvum ingenium, non incultum est et turpiter hirtum: seu linguam causis acuis, seu civica iura respondere paras, seu condis amabile carmen, prima feres hederae victricis praemia. Quodsi frigida curarum fomenta relinquere posses, quo te caelestis sapientia duceret, ires. Hoc opus, hoc studium parvi properemus et ampli, si patriae volumus, si nobis vivere cari. Debes hoc etiam reseribere, si tibi curae, quantae conveniat, Munatius: an male sarta gratia nequidquam coit et rescinditur? At vos, seu calidus sanguis seu rerum inscitia vexat, indomita cervice feros, ubicumque locorum vivitis, indigni fraternum rumpere foedus, pascitur in vestrum reditum votiva iuvenca.",
+                  "question_type": "translation",
+                  "tags": ["horace", "satire", "epistolary"],
+                  "source_text": {
+                    "canonical": "Quid mihi Celsus agit? monitus multumque monendus, privatas ut quaerat opes et tangere vitet scripta, Palatinus quaecumque recepit Apollo; ne, si forte suas repetitum venerit olim grex avium plumas, moveat cornicula risum furtivis nudata coloribus. Ipse quid audes? quae circumvolitas agilis thyma? Non tibi parvum ingenium, non incultum est et turpiter hirtum: seu linguam causis acuis, seu civica iura respondere paras, seu condis amabile carmen, prima feres hederae victricis praemia. Quodsi frigida curarum fomenta relinquere posses, quo te caelestis sapientia duceret, ires. Hoc opus, hoc studium parvi properemus et ampli, si patriae volumus, si nobis vivere cari. Debes hoc etiam reseribere, si tibi curae, quantae conveniat, Munatius: an male sarta gratia nequidquam coit et rescinditur? At vos, seu calidus sanguis seu rerum inscitia vexat, indomita cervice feros, ubicumque locorum vivitis, indigni fraternum rumpere foedus, pascitur in vestrum reditum votiva iuvenca.",
+                    "language": "Latin",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Translate: Sed non alienum esse arbitror, quo minus saepe aut interpeller a nonnullis, aut tacitorum existimatione reprehendar, explicare breviter, quae mihi sit ratio et caussa cum Caesare. Ac primum illud tempus familiaritatis et consuetudinis, quae mihi cum illo, quae fratri meo, quae C. Varroni, consobrino nostro, ab omnium nostrum adolescentia fuit, praetermitto. Posteaquam sum pe- nitus in rempublicam ingressus, ita dissensi ab illo, ut, in disiunctione sententiae, coniuncti tamen amicitia maneremus. Consul ille egit eas res, quarum me participem esse voluit: quibus ego si minus assentiebar, tamen illius mihi iudicium gratum esse debebat. Me ille, ut quinqueviratum acciperem, rogavit: me in tribus sibi coniunctissimis consularibus esse voluit: mihi lega- tionem, quam vellem, quanto cum honore vellem, detulit. Quae ego omnia non ingrato animo, sed obstinatione quadam sententiae repudiavi. Quam sapienter, non disputo: multis enim non probabo; constanter quidem et fortiter certe: qui quum me fir- missimis opibus contra scelus inimicorum munire et populares impetus populari praesidio propulsare possem, quamvis excipere fortunam, subire vim atque iniuriam malui, quam aut a vestris sanctissimis mentibus dissidere aut de meo statu declinare.",
+                  "question_type": "translation",
+                  "tags": ["cicero", "autobiography", "politics"],
+                  "source_text": {
+                    "canonical": "Sed non alienum esse arbitror, quo minus saepe aut interpeller a nonnullis, aut tacitorum existimatione reprehendar, explicare breviter, quae mihi sit ratio et caussa cum Caesare. Ac primum illud tempus familiaritatis et consuetudinis, quae mihi cum illo, quae fratri meo, quae C. Varroni, consobrino nostro, ab omnium nostrum adolescentia fuit, praetermitto. Posteaquam sum pe- nitus in rempublicam ingressus, ita dissensi ab illo, ut, in disiunctione sententiae, coniuncti tamen amicitia maneremus. Consul ille egit eas res, quarum me participem esse voluit: quibus ego si minus assentiebar, tamen illius mihi iudicium gratum esse debebat. Me ille, ut quinqueviratum acciperem, rogavit: me in tribus sibi coniunctissimis consularibus esse voluit: mihi lega- tionem, quam vellem, quanto cum honore vellem, detulit. Quae ego omnia non ingrato animo, sed obstinatione quadam sententiae repudiavi. Quam sapienter, non disputo: multis enim non probabo; constanter quidem et fortiter certe: qui quum me fir- missimis opibus contra scelus inimicorum munire et populares impetus populari praesidio propulsare possem, quamvis excipere fortunam, subire vim atque iniuriam malui, quam aut a vestris sanctissimis mentibus dissidere aut de meo statu declinare.",
+                    "language": "Latin",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Translate: Ipse curiam ingreditur, summamque rem publicam agi obtestans veniam dicendi ante alios exposcit orditurque; gravissimos principes et antiquos oratores commemorat, quorum qui praesto essent. Deinde rem publicam labefactari dicit; non esse quemquam qui tanta fraude, tanta pecunia, tanto exercitu, tanto etiam favore improborum nitentem auderet coercere.",
+                  "question_type": "translation",
+                  "tags": ["cicero", "oratory", "politics"],
+                  "source_text": {
+                    "canonical": "Ipse curiam ingreditur, summamque rem publicam agi obtestans veniam dicendi ante alios exposcit orditurque; gravissimos principes et antiquos oratores commemorat, quorum qui praesto essent. Deinde rem publicam labefactari dicit; non esse quemquam qui tanta fraude, tanta pecunia, tanto exercitu, tanto etiam favore improborum nitentem auderet coercere.",
+                    "language": "Latin",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Translate into Latin: I set boldly forward the next morning. Every day lessened the burden of my movables, like Æsop and his basket of bread; for I paid them for my lodgings to the Dutch as I travelled on. When I came to Louvain I was resolved not to go to the lower professors, but openly tendered my talents to the Principal himself. I went, had admittance, and offered him my service as a master of the Greek language, which I had been told was a desideratum in his University. The Principal seemed at first to doubt of my abilities; but of these I offered to convince him, by turning a part of any Greek author into Latin. Finding me perfectly earnest in my proposal, he addressed me thus: 'You see me, young man; I never learned Greek, and I don't find that I have ever missed it. I have had a doctor's cap and gown without Greek; I eat heartily without Greek; and, in short,' continued he, 'as I don't know Greek, I do not believe there is any good in it.'",
+                  "question_type": "translation",
+                  "tags": ["prose_composition", "narrative", "humour"],
+                  "target_language": "Latin"
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Translate and comment on the following: (1.) Daphnis et Armenias curru subjungere tigres Instituit. (2.) Mortis fraternae fervidus ira. (3.) Demens! qui Rutulum in medio non agmine regem Viderit. (4.) Aut ego veri Vana feror. (5.) Sensit medios delapsus in hostes. (6.) Socii cesserunt aequore iusso. (7.) Ludum insolentem ludere pertinax. (8.) Nil mortalibus ardui est. (9.) Otia divitiis Arabum liberrima muto. (10.) Vera cano: sic usque sacras innoxia laurus Vescar, et aeternum sit mihi virginitas. (11.) Tibi deserit Hesperus Oetam. (12.) Satis ut in re trepida impavidus fuit. (13.) Quid vellent? quid expectarent? Festinarent modo: utinam salvi essent. (14.) HS. septies millies hereditatibus acceptum retuli.",
+                  "question_type": "analysis",
+                  "tags": ["literary_analysis", "commentary", "virgil", "horace", "epic"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "How far were the agitations about land in Roman history similar to those of the United Kingdom at the present time?",
+                  "question_type": "essay",
+                  "tags": ["comparative_history", "land_reform", "agrarian", "rome", "britain"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Give an account of the life of Virgil, with dates. Enumerate his works and state shortly the subject of each. Compare the Æneid with the Iliad.",
+                  "question_type": "essay",
+                  "tags": ["virgil", "biography", "literary_comparison", "homer"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Greek",
+      "subject_code": "GRE",
+      "subject_category": "Classical",
+      "levels": [
+        {
+          "level": "Second Grade",
+          "level_rank": 1,
+          "date": "20th June",
+          "time": "10 A.M. to 12.30 P.M.",
+          "duration_minutes": 150,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "I",
+                  "question_text": "Translate: Καὶ ὁ Σωκράτης ἔφη· Εἶτα οὐ λέγεις αὐτῆς τὸν τοῦ κινὸς λόγον; φασὶ γάρ, ὅτε φωνήεντα ζῇ τὰ ζῆφα, τὴν οὗν ὄν πρὸς τὸν δεσπότην εἰπεῖν, Θαυμαστὸν ποιεῖς, ὃς ᾠμῖν μὲν ταῖς καὶ ἐμὰ σοι καὶ ἄρνας· καὶ τυρὸν παρεχούσαις οὐδὲν δίδως, ὅ τι ἂν μὴ ἐκ τῆς γῆς λάβωμεν, τῷ δὲ κυνί, ὃς οὐδὲν τοιοῦτό σοι παρέχει, μεταδίδως οὔπερ αὐτὸς ἔχεις σίτου. Τὸν κύνα οὖν ἀκοόσατα εἰπεῖν, Ναὶ μὰ Δία· ἐγὼ γάρ εἰμι ὁ καὶ ὑμᾶς αὐτὰς σῶζων, ὥστε μήτε ὑπ' ἀνθρώπων κλέπεσθαι μήτε ὑπὸ λύκων ἀρπάζεσθαι, ἐπεὶ ὑμεῖς γε, εἰ μὴ ἐγὼ προφυλάττουμι ὑμᾶς, οὐδὲ ἄν νέμεσθαι δύναισθε, φοβοῦμεναι μὴ ἀπόλησθε. οὕτω δὴ λέγεται καὶ τὰ πρόβατα συγχωρήσαι τὸν κύνα προτιμᾶσθαι. καὶ στὸ οὖν ἐκεῖναις λέγε ὅτι ἀντὶ κινὸς ἐἰ φύλαξ καὶ ἐπιμελητής, καὶ διὰ σὲ οὐδ' ὑφ' ἑνὸς ἀδικοῦμεναι ἀσφαλῶς τε καὶ ᾠδὲνς ἐργαζόμεναι ζῶσιν.",
+                  "question_type": "translation",
+                  "tags": ["plato", "socrates", "fable", "dialogue"],
+                  "source_text": {
+                    "canonical": "Καὶ ὁ Σωκράτης ἔφη· Εἶτα οὐ λέγεις αὐτῆς τὸν τοῦ κυνὸς λόγον; φασὶ γάρ, ὅτε φωνήεντα ζῇ τὰ ζῆφα, τὴν οὗν ὄν πρὸς τὸν δεσπότην εἰπεῖν, Θαυμαστὸν ποιεῖς, ὃς ᾠμῖν μὲν ταῖς καὶ ἐμὰ σοι καὶ ἄρνας· καὶ τυρὸν παρεχούσαις οὐδὲν δίδως, ὅ τι ἂν μὴ ἐκ τῆς γῆς λάβωμεν, τῷ δὲ κυνί, ὃς οὐδὲν τοιοῦτό σοι παρέχει, μεταδίδως οὔπερ αὐτὸς ἔχεις σίτου. Τὸν κύνα οὖν ἀκοόσατα εἰπεῖν, Ναὶ μὰ Δία· ἐγὼ γάρ εἰμι ὁ καὶ ὑμᾶς αὐτὰς σῶζων, ὥστε μήτε ὑπ' ἀνθρώπων κλέπεσθαι μήτε ὑπὸ λύκων ἀρπάζεσθαι, ἐπεὶ ὑμεῖς γε, εἰ μὴ ἐγὼ προφυλάττουμι ὑμᾶς, οὐδὲ ἄν νέμεσθαι δύναισθε, φοβοῦμεναι μὴ ἀπόλησθε. οὕτω δὴ λέγεται καὶ τὰ πρόβατα συγχωρήσαι τὸν κύνα προτιμᾶσθαι. καὶ στὸ οὖν ἐκεῖναις λέγε ὅτι ἀντὶ κινὸς ἐἰ φύλαξ καὶ ἐπιμελητής, καὶ διὰ σὲ οὐδ' ὑφ' ἑνὸς ἀδικοῦμεναι ἀσφαλῶς τε καὶ ᾠδὲνς ἐργαζόμεναι ζῶσιν.",
+                    "language": "Greek",
+                    "script": "Greek",
+                    "transliteration": "Kai ho Sōkratēs ephē: Eita ou legeis autēs ton tou kynos logon; phasi gar, hote phōnēenta zē ta zēpha, tēn oun on pros ton despotēn eipein, Thaumaston poieis, hōs hēmin men tais kai ema soi kai arnas; kai tyron parechousais ouden didōs, ho ti an mē ek tēs gēs labōmen, tō de kyni, hos ouden toiouton soi parechei, metadidōs houper autos echeis sitou. Ton kyna oun akoōsata eipein, Nai ma Dia; egō gar eimi ho kai hymas autas sōzōn, hōste mēte hyp' anthrōpōn klepesthai mēte hypo lykōn arpazesthai, epei hymeis ge, ei mē egō prophylattoumi hymas, oude an nemesthai dynaisthe, phoboumenai mē apolēsthe. houtō dē legetai kai ta probata synchōrēsai ton kyna protimāsthai. kai sy oun ekeinais lege hoti anti kynos ei phylax kai epimelētēs, kai dia se oud' hyph' henos adikoumenai asphalōs te kai hōdens ergazomenai zōsin."
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "II",
+                  "question_text": "Give the stem, the genitive and dative singular, and the accusative plural of: ποῦς, ἡχὰ, θρίξ, σοφιστής, ἰχθῦς, ἤπαρ, λαγὰς. Parse: ῥῦ, ῥῦ, εἰσεσθαι, εσεσθαι, ἀπεῖη, ἀφεῖη. Decline in full: οὗτος, πολὺς, τίς. Give from λείπω, πράσσω, ἵστημι: 2nd plur. perfect indic. act. 3rd plur. aor. indic. passive. 2nd sing. pres. indic. passive.",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["greek_grammar", "morphology", "declension", "conjugation"]
+                },
+                {
+                  "question_number": "III",
+                  "question_text": "Translate into Greek: (1.) Thirty tyrants once ruled Athens. (2.) He said that he himself, and not his brother, killed the man. (3.) Do you think that anyone will believe you? (4.) Do not disobey the laws of your country. (5.) If you say this you will seem to everyone to be mad.",
+                  "question_type": "translation",
+                  "tags": ["greek_composition", "syntax", "idioms"],
+                  "target_language": "Greek"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "20th June",
+          "time": "10 A.M. to 1 P.M.",
+          "duration_minutes": 180,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "I",
+                  "question_text": "Translate: Καὶ μήν, ἄ Σάκρατες, φιλήκοος μὲν ἔργονε καὶ θέως ἄν τι μανθάνομι, κινύνευο μέντοι κάγω εἷς εἶναι τῶν οὐχ ὁμοίων Εὐθυδήμω ἀλλ' ἐκείνων, ἄν δὴ καὶ στ ὲλεγες, τῶν ᾅδιον ἄν ἐξελεγχομένων ὑπὸ τῶν τοιούτων λόγων ᾅ ἐξελεγχόντων. Ἀτὰρ γελοῖον υέν μοι δοκεῖ εἶναι τὸ νουθετεῖν σε, ὅμως δέ, ἄ γ' ᾅκουον, ἐθέλω σοι ἀπαγγεῖλαι. τῶν ἀφ' ὑμῶν ἀπιόντων οἶσθ' ὄτι πρσελθών τίς μοι περιπατοῦντι, ἀνὴρ οἶομενες πάνυ εἶναι σοφός, τούτων τις τῶν περὶ τοὺς λόγους τοὺς εἰς τὰ δικαστῆρια δεινῶν, Ὤ Κρίτων, ἔφη, οὐδὲν ἀκροᾷ τῶνδε τῶν σοφῶν; Οὗ μὰ τὸν Δία, ᾅν δ' ἐγώ· οὗ γὰρ οἷός τ' ᾅ προςστὰς κατακούειν ὑπὸ τοῦ ὄχλου. Καὶ μήν, ἔφη, ἄξιόν γ' ᾅν ἀκοῦσαι. Τί δέ; ᾅν δ' ἐγώ. Ἴνα ᾅκουσας ἀνδρῶν διαλεγομένων, οἳ γύν σοφάτατοὶ εἰσι τῶν περὶ τοὺς τοιούτους λόγους. Κάγω εἶπον, Τί οὖν ἐφαίνοντό σοι; Τί δέ ἀλλος, ᾅ δ' ὄς, ᾅ οἶαπερ ἀεὶ ἄν τις τῶν τοιούτων ἀκοῦσαι ληρούντων καὶ περὶ οὐδενὸς ἀξίων ἀναξίαν σπουδὴν ποιουμένων; οὕτωσὶ γὰρ πως καὶ εἶπε τοῖς δύμασι. Καὶ ἐγώ, Ἀλλὰ μέντοι, ἔφη, χαρίεν γέ τι πρᾶγμᾶ ἐστιν ᾅ φιλοσοφία. Ποῖον, ἔφη, χαρίεν, ἄ μακάριε; οὐδενὸς μὲν οὖν ἀξιον. ἀλλὰ καὶ εἰ νῦν παρεγένου, πάνυ ἄν σε οἶμαι αἰσχυνθῆναι ὑπὲρ τοῦ σεαυτοῦ ἐταίρου· οὕτως ᾅν ἀτοπος, ἐθέλων ἑαυτὸν παρέχειν ἀνθράποις, οἷς οὐδὲν μέλει δ τι ἄν λέγωσι, παντὸς δὲ ῥήματος ἀντέχονται.",
+                  "question_type": "translation",
+                  "tags": ["plato", "dialogue", "philosophy", "crito"],
+                  "source_text": {
+                    "canonical": "Καὶ μήν, ἄ Σάκρατες, φιλήκοος μὲν ἔργονε καὶ θέως ἄν τι μανθάνομι, κινύνευο μέντοι κάγω εἷς εἶναι τῶν οὐχ ὁμοίων Εὐθυδήμω ἀλλ' ἐκείνων, ἄν δὴ καὶ στ ὲλεγες, τῶν ᾅδιον ἄν ἐξελεγχομένων ὑπὸ τῶν τοιούτων λόγων ᾅ ἐξελεγχόντων. Ἀτὰρ γελοῖον υέν μοι δοκεῖ εἶναι τὸ νουθετεῖν σε, ὅμως δέ, ἄ γ' ᾅκουον, ἐθέλω σοι ἀπαγγεῖλαι. τῶν ἀφ' ὑμῶν ἀπιόντων οἶσθ' ὄτι πρσελθών τίς μοι περιπατοῦντι, ἀνὴρ οἶομενες πάνυ εἶναι σοφός, τούτων τις τῶν περὶ τοὺς λόγους τοὺς εἰς τὰ δικαστῆρια δεινῶν, Ὤ Κρίτων, ἔφη, οὐδὲν ἀκροᾷ τῶνδε τῶν σοφῶν; Οὗ μὰ τὸν Δία, ᾅν δ' ἐγώ· οὗ γὰρ οἷός τ' ᾅ προςστὰς κατακούειν ὑπὸ τοῦ ὄχλου. Καὶ μήν, ἔφη, ἄξιόν γ' ᾅν ἀκοῦσαι. Τί δέ; ᾅν δ' ἐγώ. Ἴνα ᾅκουσας ἀνδρῶν διαλεγομένων, οἳ γύν σοφάτατοὶ εἰσι τῶν περὶ τοὺς τοιούτους λόγους. Κάγω εἶπον, Τί οὖν ἐφαίνοντό σοι; Τί δέ ἀλλος, ᾅ δ' ὄς, ᾅ οἶαπερ ἀεὶ ἄν τις τῶν τοιούτων ἀκοῦσαι ληρούντων καὶ περὶ οὐδενὸς ἀξίων ἀναξίαν σπουδὴν ποιουμένων; οὕτωσὶ γὰρ πως καὶ εἶπε τοῖς δύμασι. Καὶ ἐγώ, Ἀλλὰ μέντοι, ἔφη, χαρίεν γέ τι πρᾶγμᾶ ἐστιν ᾅ φιλοσοφία. Ποῖον, ἔφη, χαρίεν, ἄ μακάριε; οὐδενὸς μὲν οὖν ἀξιον. ἀλλὰ καὶ εἰ νῦν παρεγένου, πάνυ ἄν σε οἶμαι αἰσχυνθῆναι ὑπὲρ τοῦ σεαυτοῦ ἐταίρου· οὕτως ᾅν ἀτοπος, ἐθέλων ἑαυτὸν παρέχειν ἀνθράποις, οἷς οὐδὲν μέλει δ τι ἄν λέγωσι, παντὸς δὲ ῥήματος ἀντέχονται.",
+                    "language": "Greek",
+                    "script": "Greek"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "II",
+                  "question_text": "Translate one of the two following passages: (α.) Lycaon entreats Achilles to spare his life. Γουνοῦμαί σ', Ἀχιλεῖ· σὺ δέ μ' αἰδεο καί μ' ἐλέησον· ἀντί τοί εἰμ' ἱκέταο, δυτρεφές, αἰδοίοο· πὰρ γὰρ σοὶ πράτῃ πασάμην Δημήτερος ἀκτήν, ᾅματι τῷ ὅτε μ' εἶλες εὐκτιμένη ἐν ἀλάῃ, καί μ' ἐπέρασσας ἄνευθεν ἄγων πατρὸς τε φίλων τε Αΐμνον ἐς ᾅγαθέην· ἐκατόμβοιον δέ τοι ᾅλφοι. νῦν δὲ λύμην τρὶς τόσσα παρόν· ῥᾶς δέ μοί ἐστιν ᾄδε δυαδεκάτη, ὅτ' ἐς 'Ιλων εὐλήοῦθα πολλά παθῶν· νῦν αὖ με τεῇς ἐν χερσὶν ἔθηκεν μοῖρ' ὀλοῇ· μέλλω ποι ἀπέχθεσθαι Διὶ πατρί, ὄς μέ σοι αὖτις ἔδωκε· μινυθάδιον δέ με μήτηρ γείνατο Λαοθόη, θυγάτηρ 'Αλταο γέροντος. (β.) The speaker is Macaria, daughter of Heracles, who has offered to die herself in order to save her brothers and sisters. Καὶ τὸν γέροντα τήν τ' ἔσω γραῖαν δόμων τιμᾶτε πατρὸς μητέρ' Ἀλκμήνην ἐμοῦ ξένους τε τούσδε. κάν ἀπαλλαγὴ πόνων καὶ νόστος ὑμῖν εὐρεθή ποτ' ἐκ θεῶν, μέμνησθε τὴν σώτεραν ὡς θάψαι χρεών· κάλλιστά τοι δίκαιον· οὗ γὰρ ἔνδεῇς ὑμῖν παρέστην, ἀλλά προθάνον γένους. τάδ' ἀντὶ παίδων ἐστί μοι κειμήλια καί παρθενείας, εἴ τι θὴ κατά χθονός· εἴη γε μέντοι μηδέν. εἴ γάρ ἔξομεν κάκεῖ μερίμνας οἱ θαυόμενοι βροτῶν, οὐκ ὁδ' ἔποι τις τρέψεται· τὸ γάρ θαυεῖν κακῶν μέγιστον φάρμακον νομίζεται.",
+                  "question_type": "translation",
+                  "tags": ["homer", "iliad", "lycaon", "euripides", "heraclidae"],
+                  "source_text": {
+                    "canonical": "Γουνοῦμαί σ', Ἀχιλεῖ· σὺ δέ μ' αἰδεο καί μ' ἐλέησον· ἀντί τοί εἰμ' ἱκέταο, δυτρεφές, αἰδοίοο· πὰρ γὰρ σοὶ πράτῃ πασάμην Δημήτερος ἀκτήν, ᾅματι τῷ ὅτε μ' εἶλες εὐκτιμένη ἐν ἀλάῃ, καί μ' ἐπέρασσας ἄνευθεν ἄγων πατρὸς τε φίλων τε Αΐμνον ἐς ᾅγαθέην· ἐκατόμβοιον δέ τοι ᾅλφοι. νῦν δὲ λύμην τρὶς τόσσα παρόν· ῥᾶς δέ μοί ἐστιν ᾄδε δυαδεκάτη, ὅτ' ἐς 'Ιλων εὐλήοῦθα πολλά παθῶν· νῦν αὖ με τεῇς ἐν χερσὶν ἔθηκεν μοῖρ' ὀλοῇ· μέλλω ποι ἀπέχθεσθαι Διὶ πατρί, ὄς μέ σοι αὖτις ἔδωκε· μινυθάδιον δέ με μήτηρ γείνατο Λαοθόη, θυγάτηρ 'Αλταο γέροντος.",
+                    "language": "Greek",
+                    "script": "Greek"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "III",
+                  "question_text": "Translate into Greek: (1.) As soon as you have done what you are doing you may leave the city. (2.) I am in doubt whether to come or not. (3.) Would that I had paid attention to all that you taught me. (4.) Nothing could ever prevent him from telling what he knew to be the truth. (5.) Do not go away till you hear from me what has happened at Athens.",
+                  "question_type": "translation",
+                  "tags": ["greek_composition", "syntax", "temporal_clauses"],
+                  "target_language": "Greek"
+                },
+                {
+                  "question_number": "IV",
+                  "question_text": "Correct the Greek of the following sentences: (1.) δεῖ υμῖν σκοπέσθαι τί οὗτος λέγῃ. (2.) φυσικὸν φαίνει πάντως ἀνθρώπους τὰ ἀλότρια ἐπιθυμεῖν. (3.) ει δονομεθα, δειλωμεν ἀνδρεοὺς εἶναι ἐν τούτῃ πράγματι. (4.) έάν άφικνεΐται ώς τήν πόλιν, άγγελήσει ίσσα άν έπίστατιο. (5.) οί βασιλίες άγαθοί τούς υπ' αύτοΐς άρχομένους έλβιοτέρους γίνεσθαι βαίλουσι.",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["greek_grammar", "correction", "syntax", "mood"]
+                },
+                {
+                  "question_number": "V",
+                  "question_text": "What is an Irregular Verb? Parse fully: δραμεῖται, ἔδομαι, ἀνεφύχθη, ἔωσα, κέχηνε, κατεοχάς, εἶλον, εἶπε. Conjugate fully: δμνυμι, γήνομαι, δνίημι, κτείνει, πνέα, δφιλοκάναι, ἀλίσκωμαι, ἐλαίνω.",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["greek_verbs", "conjugation", "irregular_verbs"]
+                },
+                {
+                  "question_number": "VI",
+                  "question_text": "Give the stem of: γάλα, στρατιάτης, γυνή, ξρης; and give nominative and genitive singular and dative plural from the following stems: τριχ, τείχες, ὕατ, κιν, νικτ. Give the comparative and superlative of: σώφραν, πτωχός, δλόγος, σαφής, πίων.",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["greek_nouns", "stem_formation", "comparatives"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "French",
+      "subject_code": "FRE",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "Second Grade",
+          "level_rank": 1,
+          "date": "18th June",
+          "time": "10 A.M. to 12.30 P.M.",
+          "duration_minutes": 150,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "I",
+                  "question_text": "Translate into English: Un homme qui se piquait d'être économe, apprit qu'un de ses voisins l'était plus que lui; il voulut s'en convaincre. 'Mon cher voisin,' lui dit-il un soir en entrant chez lui, 'j'ai entendu que personne n'était meilleur économe que vous; et comme je me fais gloire de l'être un peu moi-même, je voudrais m'entretenir avec vous sur les divers moyens que vous employez.' 'Si c'est là le motif qui vous amène chez moi,' lui répondit l'avare, 'donnez-vous la peine de vous asseoir et nous en parlerons.' En même temps, il éteignit sa chandelle, et dit, 'Nous n'avons pas besoin de lumière pour parler; nous en serons plus distraits.' 'Ah! cette leçon me suffit,' s'écria l'autre; 'je m'aperçois que je ne suis qu'un élève auprès de vous'; et il se retira en tâtonnant. Néanmoins, celui-ci était si ménager, que pour épargner son encre, il ne mettait pas de points sur les î, lorsqu'il écrivait. La plupart des avares sont de trop bonnes gens; ils ne cessent d'amasser des biens pour ceux qui souhaitent leur mort.",
+                  "question_type": "translation",
+                  "tags": ["french_literature", "moral_fable", "comedy", "miser"],
+                  "source_text": {
+                    "canonical": "Un homme qui se piquait d'être économe, apprit qu'un de ses voisins l'était plus que lui; il voulut s'en convaincre. 'Mon cher voisin,' lui dit-il un soir en entrant chez lui, 'j'ai entendu que personne n'était meilleur économe que vous; et comme je me fais gloire de l'être un peu moi-même, je voudrais m'entretenir avec vous sur les divers moyens que vous employez.' 'Si c'est là le motif qui vous amène chez moi,' lui répondit l'avare, 'donnez-vous la peine de vous asseoir et nous en parlerons.' En même temps, il éteignit sa chandelle, et dit, 'Nous n'avons pas besoin de lumière pour parler; nous en serons plus distraits.' 'Ah! cette leçon me suffit,' s'écria l'autre; 'je m'aperçois que je ne suis qu'un élève auprès de vous'; et il se retira en tâtonnant. Néanmoins, celui-ci était si ménager, que pour épargner son encre, il ne mettait pas de points sur les î, lorsqu'il écrivait. La plupart des avares sont de trop bonnes gens; ils ne cessent d'amasser des biens pour ceux qui souhaitent leur mort.",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "II",
+                  "question_text": "Grammatical questions on this passage: (1.) Give the present throughout of this verb. (2.) The future indicative of this verb. (3.) The feminine of this substantive. (4.) The feminine of this pronoun. (5.) The present subjunctive of this verb. (6.) The conditional of this verb. (7.) What is cut off here? (8.) The past indefinite of this verb throughout. (9.) The future indicative of this verb throughout. (10.) The present of this verb throughout. (11.) The past participle of this verb. (12.) The infinitive of this verb. (13.) When is the cedilla employed? (14.) What part of speech is this word? Name three others. (15.) What is the feminine of this word? (16.) Why not des trop bonnes gens?",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["french_grammar", "conjugation", "agreement"]
+                },
+                {
+                  "question_number": "III",
+                  "question_text": "Translate into French: Harpagon is a miser: he loves and adores money: he loves it not for the pleasures he can procure by its means, but for the sole pleasure of handling it and possessing it. He is always afraid of being robbed. He is not a little puzzled how to find a sure hiding place in his house: for in his eyes strong boxes are suspected, and he will not trust them. He looks upon them simply as a plain bait for robbers, and according to him they are always the first thing to be attacked. He has quite recently buried in his garden ten thousand crowns of gold; which involves him in the greatest anxiety. If Harpagon loves to receive money, he does not love to give it away.",
+                  "question_type": "translation",
+                  "tags": ["french_composition", "molière", "harpagon"],
+                  "target_language": "French"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "18th June",
+          "time": "10 A.M. to 1 P.M.",
+          "duration_minutes": 180,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "I",
+                  "question_text": "Translate: Puis Septembre arriva, l'armée sous Metz, le blocus, et cette longue halte dans la boue où les canons se rouillaient, où les premières troupes du monde, démoralisées par l'inaction, le manque de vivres, de nouvelles, mouraient de fièvre et d'ennui au pied de leurs faisceaux. Ni chefs, ni soldats, personne ne croyait plus; seul, Hornus avait encore confiance. Sa loque tricolore lui tenait lieu de tout, et tant qu'il la sentait là, il lui semblait que rien n'était perdu. Malheureusement, comme on ne se battait plus, le Colonel gardait le drapeau chez lui dans un des faubourgs de Metz; et le brave Hornus était à peu près comme une mère qui a son enfant en nourrice. Il y pensait sans cesse. Alors, quand l'ennui le tenait trop fort, il s'en allait à Metz tout d'une course, et rien que de l'avoir vu toujours à la même place, bien tranquille contre le mur, il s'en revenait plein de courage, de patience, rapportant, sous sa tente trempée, des rêves de bataille, de marche en avant, avec les trois couleurs toutes grandes déployées flottant là-bas sur les tranchées prussiennes. Un ordre du jour du Maréchal Bazaine fit crouler ses illusions. Un matin, Hornus, en s'éveillant, vit tout le camp en rumeur, les soldats par groupes, très-animés, s'excitant, avec des cris de rage, des poings levés tous du même côté de la ville, comme si leur colère désignait un coupable. On criait, 'Enlevons-le!... Qu'on le fusille!...' Et les officiers laissaient dire.... Ils marchaient à l'écart, la tête basse, comme s'ils avaient eu honte devant leurs hommes. C'était honteux, en effet. On venait de lire à cent cinquante mille soldats, bien armés, encore valides, l'ordre du Maréchal qui les livrait à l'ennemi sans combat. 'Et les drapeaux?' demanda Hornus en pâlissant.... Les drapeaux étaient livrés avec le reste, avec les fusils, ce qui restait des équipages, tout. — DAUDET.",
+                  "question_type": "translation",
+                  "tags": ["french_literature", "daudet", "franco_prussian_war", "patriotism"],
+                  "source_text": {
+                    "canonical": "Puis Septembre arriva, l'armée sous Metz, le blocus, et cette longue halte dans la boue où les canons se rouillaient, où les premières troupes du monde, démoralisées par l'inaction, le manque de vivres, de nouvelles, mouraient de fièvre et d'ennui au pied de leurs faisceaux. Ni chefs, ni soldats, personne ne croyait plus; seul, Hornus avait encore confiance. Sa loque tricolore lui tenait lieu de tout, et tant qu'il la sentait là, il lui semblait que rien n'était perdu. Malheureusement, comme on ne se battait plus, le Colonel gardait le drapeau chez lui dans un des faubourgs de Metz; et le brave Hornus était à peu près comme une mère qui a son enfant en nourrice. Il y pensait sans cesse. Alors, quand l'ennui le tenait trop fort, il s'en allait à Metz tout d'une course, et rien que de l'avoir vu toujours à la même place, bien tranquille contre le mur, il s'en revenait plein de courage, de patience, rapportant, sous sa tente trempée, des rêves de bataille, de marche en avant, avec les trois couleurs toutes grandes déployées flottant là-bas sur les tranchées prussiennes. Un ordre du jour du Maréchal Bazaine fit crouler ses illusions. Un matin, Hornus, en s'éveillant, vit tout le camp en rumeur, les soldats par groupes, très-animés, s'excitant, avec des cris de rage, des poings levés tous du même côté de la ville, comme si leur colère désignait un coupable. On criait, 'Enlevons-le!... Qu'on le fusille!...' Et les officiers laissaient dire.... Ils marchaient à l'écart, la tête basse, comme s'ils avaient eu honte devant leurs hommes. C'était honteux, en effet. On venait de lire à cent cinquante mille soldats, bien armés, encore valides, l'ordre du Maréchal qui les livrait à l'ennemi sans combat. 'Et les drapeaux?' demanda Hornus en pâlissant.... Les drapeaux étaient livrés avec le reste, avec les fusils, ce qui restait des équipages, tout.",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "II",
+                  "question_text": "Translate: Oh! que j'honore en sa misère, Cet aveugle errant sur la terre, Sous le fardeau des ans pressé, Jadis si grand par la victoire, Maintenant puni de sa gloire, Qu'un pauvre enfant déjà lassé Quand le jour est presque effacé, Conduit pieds nus pendant l'orage. — DUCIS.",
+                  "question_type": "translation",
+                  "tags": ["french_poetry", "ducis", "romantic"],
+                  "source_text": {
+                    "canonical": "Oh! que j'honore en sa misère, Cet aveugle errant sur la terre, Sous le fardeau des ans pressé, Jadis si grand par la victoire, Maintenant puni de sa gloire, Qu'un pauvre enfant déjà lassé Quand le jour est presque effacé, Conduit pieds nus pendant l'orage.",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "III",
+                  "question_text": "Grammatical Questions: (1.) Give the plurals of the following and their meanings: ton chapeau neuf; cet heureux garçon; la belle fleur; cette eau douce. (2.) Give the French for the following: (a) He has no bread; (b) the brother and sister are dead; (c) Sophie, you are idle; (d) I have no friends; (e) she is the oldest of the three. (3.) What is the difference between il y a du pain, and voilà du pain; aussi bien que, si bien que; j'ai lu de nouveaux livres, j'ai lu des livres nouveaux; j'ai lu un livre neuf? (4.) Write down (a) the first person imperfect active of rendre, célébrer, réussir, apercevoir; and the whole of the present tense of mener. (b) The imperative of appuyer, dire, se tromper, se lever. (c) The past indefinite of se cacher, conjugated negatively and interrogatively. (5.) Give the French for (a) do you see that man? (b) can that be true? (c) some presents have been given them; (d) I think of you; (e) I believe what you tell me.",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["french_grammar", "agreement", "verbs", "idioms"]
+                },
+                {
+                  "question_number": "IV",
+                  "question_text": "Translate into French: The fleet put to sea in March, 1513, under the command of the Lord Admiral Sir Edward Howard. The French fleet was far superior in numbers, and prepared to prevent the English from landing on the French coast. Sir Edward Howard was burning with desire for a decisive engagement, and on 25th April attacked the French galleys as they lay in shallow water. He boarded them with his boats, and himself leapt on to the ship of the French Admiral; but before his men could follow him, their cable was cut away, and he was left almost alone. Seeing that there was no hope of support, he took his whistle from his neck and cast it into the sea; and then with his shield upon his arm he fought till the enemy thrust him overboard, and he was drowned. The English attack was driven back; but its gallantry, and the bravery of Sir Edward Howard, made a great impression. It was clear that after all the Englishmen had not forgotten how to fight.",
+                  "question_type": "translation",
+                  "tags": ["french_composition", "historical_narrative", "naval_history"],
+                  "target_language": "French"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Honours",
+          "level_rank": 3,
+          "date": "18th June",
+          "time": "10 A.M. to 1 P.M.",
+          "duration_minutes": 180,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "I",
+                  "question_text": "Translate into English: Je ne puis ouvrir les yeux sans admirer l'art qui éclate dans toute la nature. Le moindre coup d'œil suffit pour apercevoir la Main qui fait tout. Les hommes les moins exercés au raisonnement et les plus attachés aux préjugés des sens, peuvent d'un seul regard découvrir Celui qui se peint dans tous ses ouvrages. La sagesse et la puissance qu'il a marquées dans tout ce qu'il a fait se font voir comme dans un miroir à ceux qui ne le peuvent contempler dans son essence. C'est une philosophie sensible et populaire, dont tout homme sans passions et sans préjugés est capable. Toute la nature montre l'art infini de son Auteur. Quand je parle d'un art, je veux dire un assemblage de moyens choisis tout exprès pour parvenir à une fin précise. C'est un ordre, un arrangement, une industrie, un dessein suivi. Le hasard est tout au contraire une cause aveugle et nécessaire qui ne prépare, qui n'arrange, qui ne choisit rien, et qui n'a ni volonté, ni intelligence. — FÉNELON.",
+                  "question_type": "translation",
+                  "tags": ["fénelon", "philosophy", "religion", "natural_theology"],
+                  "source_text": {
+                    "canonical": "Je ne puis ouvrir les yeux sans admirer l'art qui éclate dans toute la nature. Le moindre coup d'œil suffit pour apercevoir la Main qui fait tout. Les hommes les moins exercés au raisonnement et les plus attachés aux préjugés des sens, peuvent d'un seul regard découvrir Celui qui se peint dans tous ses ouvrages. La sagesse et la puissance qu'il a marquées dans tout ce qu'il a fait se font voir comme dans un miroir à ceux qui ne le peuvent contempler dans son essence. C'est une philosophie sensible et populaire, dont tout homme sans passions et sans préjugés est capable. Toute la nature montre l'art infini de son Auteur. Quand je parle d'un art, je veux dire un assemblage de moyens choisis tout exprès pour parvenir à une fin précise. C'est un ordre, un arrangement, une industrie, un dessein suivi. Le hasard est tout au contraire une cause aveugle et nécessaire qui ne prépare, qui n'arrange, qui ne choisit rien, et qui n'a ni volonté, ni intelligence.",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "II",
+                  "question_text": "Translate (Le Roi Alphonse): Certain roi qui régnait sur les rives du Tage, Et que l'on surnomma le Sage, Non parce qu'il était prudent, Mais parce qu'il était savant, Alphonse fut surtout un habile astronome; Il connaissait le ciel bien mieux que son royaume, Et quittait souvent son conseil Pour la lune ou pour le soleil. Un soir qu'il retournait à son observatoire, Entouré de ses courtisans, Mes amis, disait-il, enfin j'ai lieu de croire Qu'avec mes nouveaux instruments Je verrai cette nuit des hommes dans la lune. Votre Majesté les verra, Répondait-on; la chose est même trop commune: Elle doit voir mieux que cela. Pendant tous ces discours, un pauvre, dans la rue, S'approche, en demandant humblement, chapeau bas, Quelques maravédis; le roi ne l'entend pas, Et sans le regarder, son chemin continue. Le pauvre suit le roi, toujours tendant la main, Toujours renouvelant sa prière importune; Mais les yeux vers le ciel, le roi, pour tout refrain, Répétait 'Je verrai des hommes dans la lune.' Enfin le pauvre le saisit Par son manteau royal, et gravement lui dit: Ce n'est pas de là-haut, c'est des lieux où nous sommes Que Dieu vous a fait souverain. Regardez à vos pieds: là vous verrez des hommes, Et des hommes manquant de pain. — FLORIAN.",
+                  "question_type": "translation",
+                  "tags": ["florian", "fable", "moral_lesson", "satire", "royal"],
+                  "source_text": {
+                    "canonical": "Certain roi qui régnait sur les rives du Tage, Et que l'on surnomma le Sage, Non parce qu'il était prudent, Mais parce qu'il était savant, Alphonse fut surtout un habile astronome; Il connaissait le ciel bien mieux que son royaume, Et quittait souvent son conseil Pour la lune ou pour le soleil. Un soir qu'il retournait à son observatoire, Entouré de ses courtisans, Mes amis, disait-il, enfin j'ai lieu de croire Qu'avec mes nouveaux instruments Je verrai cette nuit des hommes dans la lune. Votre Majesté les verra, Répondait-on; la chose est même trop commune: Elle doit voir mieux que cela. Pendant tous ces discours, un pauvre, dans la rue, S'approche, en demandant humblement, chapeau bas, Quelques maravédis; le roi ne l'entend pas, Et sans le regarder, son chemin continue. Le pauvre suit le roi, toujours tendant la main, Toujours renouvelant sa prière importune; Mais les yeux vers le ciel, le roi, pour tout refrain, Répétait 'Je verrai des hommes dans la lune.' Enfin le pauvre le saisit Par son manteau royal, et gravement lui dit: Ce n'est pas de là-haut, c'est des lieux où nous sommes Que Dieu vous a fait souverain. Regardez à vos pieds: là vous verrez des hommes, Et des hommes manquant de pain.",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "III",
+                  "question_text": "Translate into French: A young man called Peter had lost his father and mother at the early age of six years. As he had always been ill-treated by his uncle, he determined to escape from his home and see the world. He arrived at the court of a certain prince, whom he had the good fortune to please. This prince took him into his service, promising to advance him in good time to the highest honours of his court, should he fulfil his duties satisfactorily, but should he neglect them to hang him. But, as he had the misfortune to displease the princess, he was driven from the palace after a fortnight. In this extremity he determined on endeavouring to find a friend who lived some fifty leagues off. But, alas! on arriving there he found that his old friend was dead. Penniless, and friendless, he was in despair: and, to add to his afflictions, he fell ill. His situation became desperate; he was unable to summon a doctor or an apothecary, and still he recovered after a few days. He then started for America, where he had a cousin living who was very rich.",
+                  "question_type": "translation",
+                  "tags": ["french_composition", "narrative", "picaresque"],
+                  "target_language": "French"
+                },
+                {
+                  "question_number": "IV",
+                  "question_text": "1. From what language is French derived, and what dialect of French formed the classical French of the present day? 2. In what cases does the past participle of a reflexive verb agree in gender and number with the pronoun? Illustrate your answer by translating into French the following sentences: (a.) She has taken a walk. (b.) We should have risen earlier. (c.) We should have spoken to each other. (d.) Here are the letters which we wrote to each other. 3. Explain shortly the relation between the primary and secondary tenses of the English verb and those of the French subjunctive mood, and translate: (a.) I doubt whether she knows it. (b.) I am afraid he will die. (c.) I feared he would die. (d.) I fear he is dead. (e.) I feared he would have died. 4. When must chacun be followed by son, sa, ses? and when by leur, leurs? 5. In what way has French utilised its genders to give different significations to the same word? 6. Turn the following expressions into French: (a.) I have had a good ride. (b.) I am very dull here. (c.) He has been making fun of me. (d.) My eyes have got used to the darkness. (e.) Still waters run deep. And the following into English: (a.) Cela ne te regarde pas. (b.) Il recule pour mieux sauter. (c.) Il y a une anguille sous roche. (d.) Dire le fin mot. (e.) Il chasse de race.",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["french_grammar", "historical_linguistics", "agreement", "subjunctive", "idioms"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "German",
+      "subject_code": "GER",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "Second Grade",
+          "level_rank": 1,
+          "date": "18th June",
+          "time": "2 p.m. to 4.30 p.m.",
+          "duration_minutes": 150,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "I",
+                  "question_text": "Translate into English: Eine arme Frau sprach zu ihrem Sohne: 'Hans, wir haben kein Holz mehr; geh' in den Wald und hole uns einen Schlitten voll! Bleib aber nicht zu lange!' Der Knabe, welcher erst neun Jahre alt war, antwortete: 'In zwei Stunden bin ich wieder hier, Mutter.' Er zog seinen Schlitten aus dem Stalle und trat mit Eiras, dem großen Hofhund, hinaus. Es war mitten im Winter, und ein kalter Wind wehte über die Felder. Sie waren noch nicht weit gegangen, da fing es an zu schneien; und als sie in den Wald kamen, war schon alles mit Schnee bedeckt. Ihr könnt euch denken, daß es nicht leicht war für den kleinen Kerl, einen Haufen trocknes Holz zu sammeln. Es dauerte auch länger als er gedacht hatte. Als er endlich genug hatte, band er es mit einem Strick fest auf sein kleines Fuhrwerk. Nun aber war er ganz müde und setzte sich unter einen Baum, um ein wenig zu ruhen. Der treue Hund war jedoch weiser als sein junger Herr; er faßte ihn mit den Zähnen an der Jacke und ließ ihn nicht los, bis er aufstand. Es wurde schon dunkel, als sie das Haus sahen. Die Mutter stand in der Türe; wie freute sie sich, als sie ihren Liebling erblickte!",
+                  "question_type": "translation",
+                  "tags": ["german_literature", "moral_fable", "simple_narrative"],
+                  "source_text": {
+                    "canonical": "Eine arme Frau sprach zu ihrem Sohne: 'Hans, wir haben kein Holz mehr; geh' in den Wald und hole uns einen Schlitten voll! Bleib aber nicht zu lange!' Der Knabe, welcher erst neun Jahre alt war, antwortete: 'In zwei Stunden bin ich wieder hier, Mutter.' Er zog seinen Schlitten aus dem Stalle und trat mit Eiras, dem großen Hofhund, hinaus. Es war mitten im Winter, und ein kalter Wind wehte über die Felder. Sie waren noch nicht weit gegangen, da fing es an zu schneien; und als sie in den Wald kamen, war schon alles mit Schnee bedeckt. Ihr könnt euch denken, daß es nicht leicht war für den kleinen Kerl, einen Haufen trocknes Holz zu sammeln. Es dauerte auch länger als er gedacht hatte. Als er endlich genug hatte, band er es mit einem Strick fest auf sein kleines Fuhrwerk. Nun aber war er ganz müde und setzte sich unter einen Baum, um ein wenig zu ruhen. Der treue Hund war jedoch weiser als sein junger Herr; er faßte ihn mit den Zähnen an der Jacke und ließ ihn nicht los, bis er aufstand. Es wurde schon dunkel, als sie das Haus sahen. Die Mutter stand in der Türe; wie freute sie sich, als sie ihren Liebling erblickte!",
+                    "language": "German",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "II",
+                  "question_text": "Translate into German: Do you know that gentleman? I saw him yesterday on the street. He was speaking with your brother. Yes, I know him very well. Who is he? It is Dr. Ward, the best physician in the town. He is very good to poor people. He has written many books. Where does he live? His house is not far from us. Has he children? Yes, he has two daughters, who are very pretty. The younger, Mary, is a friend of my sister. She often comes to our house. She is there now. Come in, and you will see her. No, thank you, I must go home. It is already half-past three o'clock.",
+                  "question_type": "translation",
+                  "tags": ["german_composition", "conversational_german"],
+                  "target_language": "German"
+                },
+                {
+                  "question_number": "III",
+                  "question_text": "(1.) Give the German words—in the nominative and genitive singular, and nominative plural, with the definite article—of any ten of the following: girl, tree, bed, cow, plate, stone, day, year, carriage, coat, apple, horse, man, cloud, name. (2.) Decline (singular and plural) the German for 'my friend,' and the first and second personal pronouns. (3.) Compare (and give meanings of): groß, jung, gut, hoch, nahe, wenig, viel, hart. (4.) Give the 2nd person singular present, imperfect and perfect indicative active of: geben, sehen, liegen, tun, trinken, nehmen, bitten, verlieren. (5.) Write out the future indicative active, and the perfect indicative passive of lieben.",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["german_grammar", "declension", "conjugation", "comparison"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "18th June",
+          "time": "2 P.M. to 5 P.M.",
+          "duration_minutes": 180,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "I",
+                  "question_text": "Translate into English: a. Ein Herr kam in übler Laune nach Hause und setzte sich zum Mittagessen. Aber die Suppe war entweder zu heiß oder zu kalt, zu viel gesalzen oder zu wenig;—kurz, er faßte die Schüssel und warf sie durch das offene Fenster in den Hof hinab. Was tat der Diener? Er nahm das Fleisch, welches er gerade auf den Tisch stellen wollte, und warf es auch aus dem Fenster hinaus; dann das Brot, dann den Wein und endlich das ganze Tischtuch mit allem, was noch darauf war. — 'Drecher Mensch! was soll das heissen?' fragte der Herr und sprang zornig von seinem Stuhle auf. Aber der Bediente erwiderte ruhig: 'Verzeihen Sie, wenn ich Sie mitverstanden habe. Ich glaubte, Sie wollten heute in dem Hofe speisen. Die Luft ist so sonnig, und der Himmel so blau; und sehen Sie nur, wie lieblich der Apfelbaum blüht, und wie fröhlich die Bienen ihr Mittagsmahl halten!' — Der Herr erkannte seinen Fehler und wurde wieder heiter beim Anblick des schönen Frühlingshimmels. Heimlich lächelte er über den guten Einfall seines Dieners und dankte ihm in seinem Herzen für die gute Lehre. — P. Hebel. b. 's war damals, als der alte Fritz Noch stritt um Schleifens Besitz; Hier in den Schluchten lag sein Heer, Der Feind dort auf den Hoh'n umher. Da sah's im Dorf gar übel aus, Die Scheuern leer, kein Brot im Haus, Im Stalle weder Pferd noch Kuh, Und vor dem Feind die Furcht dazu. So hatt' ich eben eine Nacht Mit Seufzen und Gebet durchwacht Und stieg beim ersten Morgengrau'n Den Turm hinauf, um auszuschaun, Wie's brausen wär; 's war still umher Und ich sah keine Feinde mehr. Da zog ich still mein Kapplein ab, Dem lieben Gott die Ehre gab. Hörsch! plötzlich trabt's ins Dorf hinein, — Der Himmel wolle uns gnädig sein! — Sturm.",
+                  "question_type": "translation",
+                  "tags": ["german_literature", "hebel", "sturm", "moral_fable", "historical_poetry"],
+                  "source_text": {
+                    "canonical": "Ein Herr kam in übler Laune nach Hause und setzte sich zum Mittagessen. Aber die Suppe war entweder zu heiß oder zu kalt, zu viel gesalzen oder zu wenig;—kurz, er faßte die Schüssel und warf sie durch das offene Fenster in den Hof hinab. Was tat der Diener? Er nahm das Fleisch, welches er gerade auf den Tisch stellen wollte, und warf es auch aus dem Fenster hinaus; dann das Brot, dann den Wein und endlich das ganze Tischtuch mit allem, was noch darauf war. — 'Drecher Mensch! was soll das heissen?' fragte der Herr und sprang zornig von seinem Stuhle auf. Aber der Bediente erwiderte ruhig: 'Verzeihen Sie, wenn ich Sie mitverstanden habe. Ich glaubte, Sie wollten heute in dem Hofe speisen. Die Luft ist so sonnig, und der Himmel so blau; und sehen Sie nur, wie lieblich der Apfelbaum blüht, und wie fröhlich die Bienen ihr Mittagsmahl halten!' — Der Herr erkannte seinen Fehler und wurde wieder heiter beim Anblick des schönen Frühlingshimmels. Heimlich lächelte er über den guten Einfall seines Dieners und dankte ihm in seinem Herzen für die gute Lehre.",
+                    "language": "German",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "II",
+                  "question_text": "Translate into German: After Henry's death his son Richard came to the throne. He was a brave, but not a very wise prince. He liked better to go out, like a knight, and seek dangers, than to reign in peace. He went to the Holy Land, and fought there with great zeal. His brother John, a sly and bad man, ruled meanwhile for him, and did much mischief by his wicked schemes. When the king heard of this, he made up his mind to return home. The fleet in which he sailed was struck by a storm, and he had to land at the Island of Corfu. But Richard was a proud man, who would have his own way in all things. As the Greeks did not like this, he quarrelled with them, and left them. But soon it fared worse with him. The Duke of Austria was his greatest enemy, and when Richard passed through his land, he was seized, and shut up in a castle. He was not set free until a large ransom was sent from England.",
+                  "question_type": "translation",
+                  "tags": ["german_composition", "historical_narrative", "richard_i"],
+                  "target_language": "German"
+                },
+                {
+                  "question_number": "III",
+                  "question_text": "(1.) Give the German words—in the nominative and genitive singular, and nominative plural, with the definite article—of any ten of the following: king, queen, pupil, thief, meadow, letter, valley, thought, bird, egg, sword, sound, ear, student, neighbour. (2.) Decline (singular and plural) the German for: red wine and this good wine. (3.) Give the German for 11, 14, 31, 54, 117; the 101st, 103rd; 1889. (4.) Give the second singular present, imperfect, and perfect indicative active (with the meaning) of: verstehen, aufstehen, gewinnen, aufsehen, bereiten, abschreiben, übersetzen, übersetzen. (5.) Translate idiomatically: a. He could have done it. b. He ought to do it. c. He ought to have done it. d. I must not do it. e. I have not been able to do it. f. It is not a quarter to seven, but a quarter-past seven. (6.) Give the German for the conjunctions: because, whilst, though, if, since, as soon as.",
+                  "question_type": "grammatical_analysis",
+                  "tags": ["german_grammar", "declension", "numerals", "verbs", "idioms"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Honours",
+          "level_rank": 3,
+          "date": "18th June",
+          "time": "2 p.m. to 5 p.m.",
+          "duration_minutes": 180,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "I",
+                  "question_text": "Translate into English: Gegen das Frühjahr, als der Zustand des Königs einige Besserung hoffen ließ, hatte sich Friedrich nach Rheinsberg begeben. Da rief ihn ein Bote, der die Nachricht von dem nahe bevorstehenden Tode des Vaters brachte, wieder zurück. Friedrich eilte nach Potsdam, wo der König die größere Zeit der Krankheit zugebracht hatte. Doch war die Lebenskraft Friedrich Wilhelms noch einmal aufgeflackert. Friedrich fand ihn auf öffentlichem Platze neben dem Schlosse, auf seinem Rollstuhl sitzend. Er sah der Grundsteinlegung eines benachbarten Hauses zu. Sobald er den Sohn von weitem erblickte, streckte er die Arme nach ihm aus, in die der Prinz sich weinend führte. In dieser Umarmung verharrten sie lange Zeit, ohne zu sprechen. Der König unterbrach endlich das Schweigen. Er sei zwar immer, so sagte er zu dem Sohne, streng gegen ihn gewesen, gleichwohl habe er ihn stets mit väterlicher Zärtlichkeit geliebt; es sei für ihn ein großer Trost, daß er ihn noch einmal wiedersehe. Friedrich erwiderte mit Worten, welche den erregten Gefühlen seines Innern angemessen waren. Der König ließ sich hierauf in sein Zimmer bringen und unterhielt sich über die Regierungsgeschäfte mit dem Prinzen, bis die hereinbrechende Nacht ihn zur Ruhe nötigte.",
+                  "question_type": "translation",
+                  "tags": ["german_history", "friedrich_der_grosse", "biography", "emotional_narrative"],
+                  "source_text": {
+                    "canonical": "Gegen das Frühjahr, als der Zustand des Königs einige Besserung hoffen ließ, hatte sich Friedrich nach Rheinsberg begeben. Da rief ihn ein Bote, der die Nachricht von dem nahe bevorstehenden Tode des Vaters brachte, wieder zurück. Friedrich eilte nach Potsdam, wo der König die größere Zeit der Krankheit zugebracht hatte. Doch war die Lebenskraft Friedrich Wilhelms noch einmal aufgeflackert. Friedrich fand ihn auf öffentlichem Platze neben dem Schlosse, auf seinem Rollstuhl sitzend. Er sah der Grundsteinlegung eines benachbarten Hauses zu. Sobald er den Sohn von weitem erblickte, streckte er die Arme nach ihm aus, in die der Prinz sich weinend führte. In dieser Umarmung verharrten sie lange Zeit, ohne zu sprechen. Der König unterbrach endlich das Schweigen. Er sei zwar immer, so sagte er zu dem Sohne, streng gegen ihn gewesen, gleichwohl habe er ihn stets mit väterlicher Zärtlichkeit geliebt; es sei für ihn ein großer Trost, daß er ihn noch einmal wiedersehe. Friedrich erwiderte mit Worten, welche den erregten Gefühlen seines Innern angemessen waren. Der König ließ sich hierauf in sein Zimmer bringen und unterhielt sich über die Regierungsgeschäfte mit dem Prinzen, bis die hereinbrechende Nacht ihn zur Ruhe nötigte.",
+                    "language": "German",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Arithmetic",
+      "subject_code": "ARI",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Second Grade",
+          "level_rank": 1,
+          "date": "17th June",
+          "time": "10 a.m. to 11.30 a.m.",
+          "duration_minutes": 90,
+          "instructions": "Candidates are not expected to attempt more than about three-fourths of this paper. But any omissions, whether of reasoning, explanation, or calculation, will be treated as errors. Additional marks will be given for neatness and good style.",
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Express as a single decimal (47 + .047)×(47 - .047)÷ .0047.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "decimals"],
+                  "math_notation": {"format": "latex", "structured": "(47 + .047)\\times(47 - .047)\\div .0047"}
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Find the simple interest on £500 6s. 4d. for 23 years at 3½ per cent.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "interest"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Find the value of a property when a person who possesses ⅗ of it sells ¾ of his share for £620 8s.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "fractions", "property"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "When the number 2566524 is divided by a certain divisor, the quotient is 875, and the remainder 149: find the divisor.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "division", "remainders"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "A person, having £5, pays away .05 of his money, and then .15 of the remainder. Express the money he now has as a decimal of £10.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "decimals", "money"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "A tradesman by selling an article for 6s. 9d. gains 35 per cent. What would he have gained per cent. if he had sold it for 8s. 3d.?",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "profit_percentage"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Find the square root of 46362481.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "square_root"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "A piece of work can be done in 48 days by 15 men, but after 9 days' work two of the men leave off working. How many additional days will the men who remain require to finish the work?",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "work_problems"],
+                  "math_notation": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "17th June",
+          "time": "10 a.m. to 11.30 a.m.",
+          "duration_minutes": 90,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Which is the greatest, and which is the least, of the following expressions: 1 - 1/67, 1/(2 + 1/(1 + 1/(8 7/7))), 34/7",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "comparison", "complex_fractions"],
+                  "math_notation": {"format": "latex", "structured": "1 - \\frac{1}{67}, \\frac{1}{2 + \\frac{1}{1 + \\frac{1}{8\\frac{7}{7}}}}, \\frac{34}{7}"}
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "A square field contains an acre. Find the length of one side in yards to three places of decimals.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "mensuration", "square_roots"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Simplify the expressions (1) 0.15/(423 - 423) of (485/487 - 1/15); (2) 83 of a shilling + .03 of a half-crown + .05416 of a pound.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "simplification", "decimal_fractions"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "A hundred pfennige = one mark, and £1 is worth 20 marks 35 pfennige. Calculate, in marks and pfennige, the value of a bill of exchange for £476 15s.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "exchange_rates", "foreign_currency"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Show that, in finding the Greatest Common Measure of two numbers by the method of division, it is permissible to reject from each remainder, before using it as a divisor, any factors which do not divide the preceding divisor.",
+                  "question_type": "proof",
+                  "tags": ["number_theory", "gcm", "proof"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Four months before the half-yearly dividend is payable, an investor buys stock in the 2½ per cents. at 93½, paying also 1½th per cent. for brokerage. Immediately after the dividend is paid, he sells out at 93½ (no charge for brokerage). Find the rate of interest per cent. per annum which he obtains on the transaction.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "stocks", "interest_rate", "brokerage"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Assuming that the ratio of the diameter of a circle to the circumference is as 113 to 355, and that the diameter of the earth is 7912 miles, and that 10,000,000 metres are equal to one-fourth of the earth's circumference, find the value of a metre in inches to two places of decimals.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "geodesy", "unit_conversion"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Find, by Horner's method or otherwise, the cube root of 10 to four places of decimals.",
+                  "question_type": "calculation",
+                  "tags": ["arithmetic", "cube_roots", "horner"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "State and prove the rule for finding whether a number is divisible by nine, without actual division. If the basis of our system of notation were seven instead of ten, what would be the tests of divisibility by 2, 3, and 4?",
+                  "question_type": "proof",
+                  "tags": ["number_theory", "divisibility", "base_7"],
+                  "math_notation": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Algebra",
+      "subject_code": "ALG",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Second Grade",
+          "level_rank": 1,
+          "date": "17th June",
+          "time": "3 P.M. to 4.30 P.M.",
+          "duration_minutes": 90,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Add together a(a - b + c + d) + b(a + b - c + d) + c(a + b + c - d) + d(-a + b + c + d), and divide x⁴ - x³y - xy³ + y⁴ by x² + xy + y².",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "expansion", "division"],
+                  "math_notation": {"format": "latex", "structured": "a(a - b + c + d) + b(a + b - c + d) + c(a + b + c - d) + d(-a + b + c + d), \\frac{x^4 - x^3y - xy^3 + y^4}{x^2 + xy + y^2}"}
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Simplify the expressions: (i) x - [{2x - x - 3(2x + y)} - 6(x + 2y)]; (ii) (√(x²+y²)+z)(√(x²+y²)-z)(√(x²+z²)+y)(√(x²+z²)-y).",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "simplification", "surds"],
+                  "math_notation": {"format": "latex", "structured": "x - [\\{2x - x - 3(2x + y)\\} - 6(x + 2y)]; (\\sqrt{x^2+y^2}+z)(\\sqrt{x^2+y^2}-z)(\\sqrt{x^2+z^2}+y)(\\sqrt{x^2+z^2}-y)"}
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Resolve into elementary factors: (i) x² - 11x + 18 (ii) a³ + a²b - ab² - b³ (iii) mnx² + (m - n)xy - y² (iv) (2a + b)³ + (a + 2b)³.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "factorisation"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Find both the highest common factor and the lowest common multiple of: x³ - 4ax² + 5a²x - 2a³ and x³ - 2a²x - 4a³.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "hcf_lcm"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Solve the equations: (i) (2x+1)/5 - (3x+1)/11 = x - 6; (ii) (x-a)/b + (x+b)/a = (a²-b²)/(ab); (iii) 3x - 2y = 19, 2x + 4y = 2.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "linear_equations", "simultaneous"],
+                  "math_notation": {"format": "latex", "structured": "\\frac{2x+1}{5} - \\frac{3x+1}{11} = x - 6; \\frac{x-a}{b} + \\frac{x+b}{a} = \\frac{a^2-b^2}{ab}; 3x - 2y = 19, 2x + 4y = 2"}
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Extract the square root of: 4x⁴ - 12x³ + 5x² + 6x + 1.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "square_roots"],
+                  "math_notation": {"format": "latex", "structured": "4x^4 - 12x^3 + 5x^2 + 6x + 1"}
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Simplify the expressions: (i) (a/(a+b) + b/(a-b)); (ii) x/((x-y)(x-z)) + y/((y-z)(y-x)) + z/((z-x)(z-y)); (iii) 4/(x²+2x) - 3/(x²+x-2) + 1/(x²-x).",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "rational_expressions", "simplification"],
+                  "math_notation": {"format": "latex", "structured": "\\frac{a}{a+b} + \\frac{b}{a-b}; \\frac{x}{(x-y)(x-z)} + \\frac{y}{(y-z)(y-x)} + \\frac{z}{(z-x)(z-y)}; \\frac{4}{x^2+2x} - \\frac{3}{x^2+x-2} + \\frac{1}{x^2-x}"}
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "In an election there were two candidates A and B; A was elected by a majority of 200, and obtained ¼ of the whole votes. How many votes did each obtain?",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "word_problem", "election"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Solve the equations: (i) 2/(x-2) - 3/x = 1/(2x+5); (ii) x²+xy+y²=19, x²-xy+y²=7.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "rational_equations", "quadratic_systems"],
+                  "math_notation": {"format": "latex", "structured": "\\frac{2}{x-2} - \\frac{3}{x} = \\frac{1}{2x+5}; x^2+xy+y^2=19, x^2-xy+y^2=7"}
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "Find the roots of the equation: Ax² + Bx + C = 0.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "quadratic", "roots"],
+                  "math_notation": {"format": "latex", "structured": "Ax^2 + Bx + C = 0"}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "17th June",
+          "time": "3 p.m. to 4.30 p.m.",
+          "duration_minutes": 90,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "A merchant mixed a lbs. of tea, which he bought at m shillings per pound, with b lbs. at n shillings, and sold the whole so as to gain r per cent. What did he charge per pound?",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "word_problem", "commercial_maths"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Resolve into their simplest factors: x² - (2a+3b)x + 6ab. If x²+mx+15 can be resolved into two simple factors, x+a and x+b, a and b being whole numbers, calculate the possible values of m, and say how many pairs of factors there may be.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "factorisation", "integer_roots"],
+                  "math_notation": {"format": "latex", "structured": "x^2 - (2a+3b)x + 6ab; x^2+mx+15"}
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "If A and B denote numbers having f for their G.C.M., what are the least numbers such that the product of A by one of them shall be equal to the product of B by the other? Apply your reasoning to 689 and 611.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "gcm", "number_theory"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Solve the equations: 1/(x+2) + 1/(x+3) - 3(x+6)/((x+2)(x+3)) = 6 - (6x+13)/(x+3); (x-y-1)/(y+1) = 5/3; (x-y-1)/(y+3) = 1/2.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "rational_equations", "simultaneous"],
+                  "math_notation": {"format": "latex", "structured": "\\frac{1}{x+2} + \\frac{1}{x+3} - \\frac{3(x+6)}{(x+2)(x+3)} = 6 - \\frac{6x+13}{x+3}; \\frac{x-y-1}{y+1} = \\frac{5}{3}; \\frac{x-y-1}{y+3} = \\frac{1}{2}"}
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Show that if (a^m)^n = a^{m,n} for all values of m and n, a^n must mean the pth power of the qth root of a; p and q being positive whole numbers. Calculate 32^{-3/5} and 2^{3/5}, the latter to two decimal places.",
+                  "question_type": "proof",
+                  "tags": ["algebra", "exponents", "proof"],
+                  "math_notation": {"format": "latex", "structured": "(a^m)^n = a^{m,n}; 32^{-3/5}; 2^{3/5}"}
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "What is a surd? Show how to change 1/(√a+√b) into an equivalent fraction whose denominator shall be rational. Prove that if a, b, c are three quantities in Arithmetic Progression, 1/(√a+√b) and 1/(√a+√c) are also in Arithmetic Progression.",
+                  "question_type": "proof",
+                  "tags": ["algebra", "surds", "rationalisation", "arithmetic_progression"],
+                  "math_notation": {"format": "latex", "structured": "\\frac{1}{\\sqrt{a}+\\sqrt{b}}; \\frac{1}{\\sqrt{a}+\\sqrt{b}}, \\frac{1}{\\sqrt{a}+\\sqrt{c}}"}
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Solve the equations: x² + y² = 9, x + y = 3.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "simultaneous", "quadratic"],
+                  "math_notation": {"format": "latex", "structured": "x^2 + y^2 = 9, x + y = 3"}
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Show that the sum of any number of terms, however many, of a Geometric Progression, whose common factor is less than unity, falls short of a certain finite quantity. Find the smallest number of terms of the series 2, ¾, ¾, which must be taken that their sum may differ from 3 by less than .000001.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "geometric_progression", "summation", "limits"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "What is the relation between the number of permutations of n things r together, and the number (r-1) together. Find this from first principles. Deduce the number of combinations of n things r together. Two friends, A and B, form part of a company of 10. How many parties of 5 each may be made up in which A is present and not B?",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "permutations", "combinations"],
+                  "math_notation": null
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "Calculate the coefficient of x³⁹ in the expansion of (2x - x³)¹⁵.",
+                  "question_type": "calculation",
+                  "tags": ["algebra", "binomial_theorem", "expansion"],
+                  "math_notation": {"format": "latex", "structured": "(2x - x^3)^{15}"}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Geometry",
+      "subject_code": "GEO",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Second Grade",
+          "level_rank": 1,
+          "date": "17th June",
+          "time": "12 noon to 1.30 p.m.",
+          "duration_minutes": 90,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Define a straight line, a right angle, a square, and a parallelogram. The angles which one straight line makes with another straight line on one side of it are either two right angles or are together equal to two right angles.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "euclid", "definitions", "angles"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "If a side of any triangle be produced, the exterior angle is equal to the two interior and opposite angles, and the three interior angles of every triangle are equal to two right angles. ABCD is a square. On CD an equilateral triangle CDE is described, so that E lies within the square. AE is joined. Find what part of a right angle the angle EAB is.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "euclid", "triangle_angles", "deductions"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Parallelograms on the same base and between the same parallels are equal. ABC is a triangle, and AB is bisected in D. From D, DE is drawn parallel to BC, meeting AC in E. Prove that AE = EC.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "euclid", "parallelograms", "midpoint"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "If a straight line be bisected and produced to any point, the rectangle contained by the whole line thus produced and the part produced, together with the square on half the line bisected, is equal to the square on the line made up of the half and the part produced. Show that the preceding proposition is equivalent to the following: The rectangle contained by the sum and difference of two straight lines is equal to the difference of their squares.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "euclid", "rectangles", "squares"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Draw a straight line from an external point to touch a given circle. Show that your construction enables two tangents to be drawn, and that these tangents are equal in length.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "euclid", "tangents", "construction"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "The angle at the centre of a circle is double of the angle at the circumference subtended by the same arc. From a point P outside a circle, two straight lines PQR, PST are drawn, cutting the circle. Show that the difference between the angles which RT and QS subtend at the centre of the circle is equal to twice the angle QPS.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "euclid", "central_angle", "circle_theorems"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "If two chords of a circle intersect, the rectangle contained by the segments of the one shall be equal to the rectangle contained by the segments of the other. AB is a diameter of a circle, and C is a point in AB produced. Through C, CD is drawn perpendicular to AB. If through any point P in CD a straight PBQ be drawn meeting the circle in Q, the rectangle PB, BQ is constant.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "euclid", "intersecting_chords", "power_of_point"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "What is meant by a locus? A and B are two fixed points, and the area of the triangle ABC is constant; find the locus of C.",
+                  "question_type": "essay",
+                  "tags": ["geometry", "locus", "triangle_area"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "17th June",
+          "time": "12 noon to 2 p.m.",
+          "duration_minutes": 120,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "If a straight line AB is bisected in C and produced to any point D, prove that the rectangle contained by AD and DB together with the square on AC is equal to the square on CD.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "euclid", "rectangles"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Prove that in every circle angles at the circumference which stand on the same arc are equal. Prove that if the angles ABC and ADC are equal and B and D are on the same side of AC a circle will pass through the four points ABCD. AB is bisected in O and P is any point in OB; OR is drawn perpendicular to AB and equal to OP; AR is joined. From R is drawn RS perpendicular to AR towards AB and equal to AR. Prove that SP is perpendicular to AB.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "euclid", "cyclic_quadrilaterals", "construction"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Describe a circle which shall touch one side of a triangle and the other two sides produced. What is meant by the locus of a point? If BC is fixed and A moves on the circumference of a fixed circle passing through B and C, find the locus of the centre of the circle ascribed to ABC and opposite to A.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "escribed_circles", "locus"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "When is A to B in the duplicate ratio of C to D? Two similar parallelograms OABC and Oabc are similarly placed so that the angles AOC and aOc coincide. cb and AB, produced if necessary, meet in D. Prove Oabc : OADc : OADc : OABC; and thence show that similar parallelograms are to one another in the duplicate ratio of their homologous sides.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "similar_figures", "duplicate_ratio", "parallelograms"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Prove that in equal circles angles at the centres are proportional to the arcs on which they stand.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "circles", "arcs", "angles"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "When is a straight line harmonically divided? Show that a straight line which is bisected may be looked on as harmonically divided. Prove that any diagonal of a quadrilateral is harmonically divided by the corners of the quadrilateral through which it passes, and the points where it meets the other two diagonals.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "harmonic_division", "quadrilaterals"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "From a given point outside a plane draw a perpendicular to the plane. O is a point outside a plane. OA is perpendicular to it. BC is a straight line in the plane and AD is perpendicular to it. Prove that OD is also perpendicular to BC.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "3d", "perpendiculars", "planes"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "If transversals through the angular points A, B, C of a triangle are concurrent, and intersect the opposite sides in D, E, F respectively, then BD·CE·AF = DC·EA·FB. ABC is a triangle and any straight line CF is drawn meeting AB in F. The angles BFC, AFC are bisected by FD, FE meeting the opposite sides in D, E. Show that AD, BE, CF are concurrent.",
+                  "question_type": "proof",
+                  "tags": ["geometry", "cevian", "menelaus", "ceva", "angle_bisectors"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Explain how the area of the curved surface of a right circular cone is deduced from the mensuration of plane areas. A tent is in the form of a cone. Its base is a circle 12 feet in radius. Its height is 8 feet. Calculate to the nearest penny the expense of the canvas at three shillings and sixpence a square yard.",
+                  "question_type": "calculation",
+                  "tags": ["geometry", "mensuration", "cone", "surface_area"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Trigonometry and Logarithms",
+      "subject_code": "TRI",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "24th June",
+          "time": "10 A.M. to 11.30 A.M.",
+          "duration_minutes": 90,
+          "instructions": "The use of a Table of Logarithms is permitted.",
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Assuming that the circumference of a circle is 3·1416 times its diameter, calculate the number of degrees, minutes, and seconds in the angle whose arc is equal to the radius. Find, to two decimal places, the radius of a circle in which an arc 1 foot long subtends an angle of 4° at the centre.",
+                  "question_type": "calculation",
+                  "tags": ["trigonometry", "radians", "arc_length"],
+                  "math_notation": {"format": "latex", "structured": "\\theta = \\frac{180^\\circ}{\\pi}"}
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Prove from the definitions that tan² a + 1 = sec² a. Prove that sec² a + cosec² a + tan² a + cot² a = 2(sec² a cosec² a - 1).",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "identities", "proof"],
+                  "math_notation": {"format": "latex", "structured": "\\tan^2 a + 1 = \\sec^2 a; \\sec^2 a + \\csc^2 a + \\tan^2 a + \\cot^2 a = 2(\\sec^2 a \\csc^2 a - 1)"}
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Find by Geometry the sine of 60°. Calculate sin 960° and sin (-600°).",
+                  "question_type": "calculation",
+                  "tags": ["trigonometry", "exact_values", "periodicity"],
+                  "math_notation": {"format": "latex", "structured": "\\sin 60^\\circ; \\sin 960^\\circ; \\sin (-600^\\circ)"}
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Prove that the tangent of an angle is unchanged, both in magnitude and sign, if the angle is increased by 180°. Find a general expression for all angles α which satisfy the equation tan 3α = cot α.",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "periodicity", "general_solution"],
+                  "math_notation": {"format": "latex", "structured": "\\tan 3\\alpha = \\cot \\alpha"}
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Prove geometrically that cos(α - β) = cos α cos β + sin α sin β when α and β are each less than a right angle. Find the maximum value of sin θ + cos θ when θ lies between 0° and 90°.",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "compound_angle", "max_min"],
+                  "math_notation": {"format": "latex", "structured": "\\cos(\\alpha - \\beta) = \\cos\\alpha \\cos\\beta + \\sin\\alpha \\sin\\beta; \\sin\\theta + \\cos\\theta"}
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Prove (i) sin 3a + cos a = (sin a + cos a)(sin 2a + cos 2a); (ii) tan 3θ + cot 2θ = 1/2 sec 3θ cos θ.",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "identities"],
+                  "math_notation": {"format": "latex", "structured": "\\sin 3a + \\cos a = (\\sin a + \\cos a)(\\sin 2a + \\cos 2a); \\tan 3\\theta + \\cot 2\\theta = \\frac{1}{2}\\sec 3\\theta \\cos\\theta"}
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Prove that in any triangle the sides are proportional to the sines of the opposite angles. ABC is a triangle. AD and BE are drawn perpendicular to BC and AC. DE is joined. Prove that DE is equal to AB cos C.",
+                  "question_type": "proof",
+                  "tags": ["trigonometry", "sine_rule", "triangles"],
+                  "math_notation": {"format": "latex", "structured": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}"}
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "What is the base of a system of logarithms? Prove that the logarithm of the mth power of a number is m times the logarithm of the number. Solve to two decimal places (26/25)^x = 3.",
+                  "question_type": "calculation",
+                  "tags": ["logarithms", "properties", "exponential_equations"],
+                  "math_notation": {"format": "latex", "structured": "\\log_a (b^m) = m \\log_a b; (\\frac{26}{25})^x = 3"}
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Calculate to as great a degree of accuracy as your tables will allow the seventh root of 0·3296.",
+                  "question_type": "calculation",
+                  "tags": ["logarithms", "roots"],
+                  "math_notation": {"format": "latex", "structured": "\\sqrt[7]{0.3296}"}
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "BC is 102 yards; ABC is 62°29′; BAC is 73°35′. Calculate AC to the one hundredth of a yard.",
+                  "question_type": "calculation",
+                  "tags": ["trigonometry", "triangle_solution", "sine_rule"],
+                  "math_notation": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Geometrical Conics",
+      "subject_code": "CON",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "24th June",
+          "time": "12.30 p.m. to 2 p.m.",
+          "duration_minutes": 90,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Define a conic section, and discriminate between the three species of conic sections. The focus and directrix of a parabola being given, show how to find any number of points in the curve.",
+                  "question_type": "essay",
+                  "tags": ["conics", "parabola", "definition", "construction"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Prove that in a parabola the subnormal is equal to the semi-latus-rectum. PTN is a triangle, right-angled at N. If a parabola be described through the point P, so that PT is the tangent at P, and PN is an ordinate, find its focus and directrix.",
+                  "question_type": "proof",
+                  "tags": ["conics", "parabola", "subnormal", "latus_rectum"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Show how to draw two tangents to a parabola from an external point, and prove that they subtend equal angles at the focus.",
+                  "question_type": "proof",
+                  "tags": ["conics", "parabola", "tangents", "focus"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Define the auxiliary circle; and prove that, if an ordinate cut the ellipse in P and the auxiliary circle in Q, the respective tangents at these points meet on the axis major produced.",
+                  "question_type": "proof",
+                  "tags": ["conics", "ellipse", "auxiliary_circle", "tangents"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "If PN be any ordinate of an ellipse, PN² : AN,NA' = CB² : CA². Prove that, if through any point P on an ellipse a line PQR be drawn meeting the axes in Q and R, so that PQ is equal to BC, then PR will be equal to CA.",
+                  "question_type": "proof",
+                  "tags": ["conics", "ellipse", "ordinates", "axes"],
+                  "math_notation": {"format": "latex", "structured": "PN^2 : AN \\cdot NA' = CB^2 : CA^2"}
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Show that the tangent to a hyperbola makes equal angles with the focal distances of the point of contact. Prove that an ellipse and a hyperbola which have the same foci intersect at right angles.",
+                  "question_type": "proof",
+                  "tags": ["conics", "hyperbola", "ellipse", "foci", "orthogonal"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Show that, if in any conic section a chord PQ meet the directrix in Z, and S denote the corresponding focus, SZ bisects the exterior angle of the triangle PSQ. Hence show that, if two tangents be drawn to any conic from a point in the directrix, the chord of contact will pass through the focus.",
+                  "question_type": "proof",
+                  "tags": ["conics", "general", "directrix", "focus", "tangents"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "If in a central conic S, S' be the foci, and CP, CD conjugate semi-diameters, SP, S'P = CD². If the tangent at P meet a pair of conjugate diameters in T, t, show that the triangles SPT, S'Pt are similar.",
+                  "question_type": "proof",
+                  "tags": ["conics", "central_conic", "foci", "conjugate_diameters"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Define an asymptote. If through any two points Q and Q' of a hyperbola a line RQQ'R' be drawn, meeting the asymptotes in R and R', then RQ will equal R'Q'. Deduce a method for finding any number of points on a hyperbola when the asymptotes and one point on the curve are given.",
+                  "question_type": "proof",
+                  "tags": ["conics", "hyperbola", "asymptotes", "construction"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Analytical Geometry",
+      "subject_code": "ANA",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "24th June",
+          "time": "3 p.m. to 4.30 p.m.",
+          "duration_minutes": 90,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Find the co-ordinates of the middle point of the straight line which joins two points whose co-ordinates are x₁y₁ and x₂y₂. Prove that the straight lines joining the middle points of the opposite sides of a quadrilateral bisect one another.",
+                  "question_type": "proof",
+                  "tags": ["analytical_geometry", "midpoint", "quadrilaterals"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Find the equation to the straight line passing through the points (-3,2) and (7,5). What intercepts does this cut from the axes?",
+                  "question_type": "calculation",
+                  "tags": ["analytical_geometry", "straight_line", "intercepts"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Find the tangent of the angle between two straight lines, whose equations in rectangular co-ordinates are y = m₁x + c₁, y = m₂x + c₂. What is the equation to the straight line which passes through (7,5) and is perpendicular to 3x + 4y + 5 = 0?",
+                  "question_type": "calculation",
+                  "tags": ["analytical_geometry", "angle_between_lines", "perpendicular"],
+                  "math_notation": {"format": "latex", "structured": "\\tan \\theta = \\frac{m_1 - m_2}{1 + m_1 m_2}; 3x + 4y + 5 = 0"}
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Exhibit the equation ax + by + c = 0 in the form x cos α + y sin α - p = 0. State the advantage of using this latter form. Find in this way the length of the perpendicular from the point (6,8) on the straight line 3x + 4y + 5 = 0.",
+                  "question_type": "calculation",
+                  "tags": ["analytical_geometry", "normal_form", "perpendicular_distance"],
+                  "math_notation": {"format": "latex", "structured": "ax + by + c = 0; x\\cos\\alpha + y\\sin\\alpha - p = 0"}
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "If (x₁y₁) (x₂y₂) are the rectangular co-ordinates of two points P and Q, show that x₁y₂ - x₂y₁ is double the area of the triangle P O Q. A straight line cuts the co-ordinate axes in A and B, making intercepts a, b. From A and O parallels are drawn to BO and BA, meeting in Q. P is any point on the given straight line. Express in terms of the co-ordinates of P and Q the fact that the area OPQ is constant, and deduce one of the forms of the equation to the straight line.",
+                  "question_type": "proof",
+                  "tags": ["analytical_geometry", "area", "triangle", "intercepts"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "P, Q are points on the axis of x, and R, S are points on the axis of y. OQ is three times OP, and OS is twice OR. P is always one inch farther from O than R. Find the locus of the intersection of RP and QS.",
+                  "question_type": "calculation",
+                  "tags": ["analytical_geometry", "locus", "straight_lines"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Find the equation to a circle whose centre and whose radius are known. A circle passes through the origin and makes intercepts on the axes of co-ordinates whose sum is constant. What is the locus of its centre?",
+                  "question_type": "calculation",
+                  "tags": ["analytical_geometry", "circle", "intercepts", "locus"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "If the pole is on the circumference of a circle, and the initial line is the diameter, find the polar equation to the circle. If a be the radius and α the vectorial angle of a point P on the circle, show that the equation to the tangent at P is r cos(θ - 2α) = 2a cos²α.",
+                  "question_type": "proof",
+                  "tags": ["analytical_geometry", "polar_coordinates", "circle", "tangents"],
+                  "math_notation": {"format": "latex", "structured": "r = 2a\\cos\\theta; r\\cos(\\theta - 2\\alpha) = 2a\\cos^2\\alpha"}
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "If a, b, c denote the lengths of the sides of the triangle of reference, and α, β, γ the trilinear co-ordinates of a point, explain why the equation aα + bβ + cγ = 0 denotes a straight line altogether at an infinite distance. Find the equation to the straight line through B parallel to the straight line β = γ.",
+                  "question_type": "proof",
+                  "tags": ["analytical_geometry", "trilinear_coordinates", "parallel_lines"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Dynamics",
+      "subject_code": "DYN",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "25th June",
+          "time": "10 a.m. to 11.30 a.m.",
+          "duration_minutes": 90,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Define Speed and Velocity. Give an instance of a body whose speed is uniform though its velocity constantly varies. A man walks along a road with velocity v. After a certain time the direction of the road is so altered as to make an angle of 60° with its original direction, but the man's speed remains unaltered. Find his change of velocity.",
+                  "question_type": "essay",
+                  "tags": ["dynamics", "speed", "velocity", "vectors"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "A point is in motion with velocity v and has a uniform acceleration g opposite to its direction of motion. Find its velocity after t seconds, and the distance travelled in that time. A bullet is fired from a rifle, and the vertical component of its velocity is 1610 feet per second. If g = 32·2 and the resistance of the atmosphere be neglected, find in what time the bullet will return to the horizontal plane.",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "kinematics", "projectile", "acceleration"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Give Newton's second Law of Motion, and show that it enables us to find the resulting motion when any number of forces act on a particle.",
+                  "question_type": "essay",
+                  "tags": ["dynamics", "newton", "laws_of_motion"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Show that, if three forces acting on a particle be parallel to the direction and proportional to the magnitude of the sides of a triangle taken in order, they will be in equilibrium. Two equal forces, P are so placed that their resultant is equal to each of them. One of the two forces is now doubled. Find the magnitude and direction of the new resultant.",
+                  "question_type": "proof",
+                  "tags": ["dynamics", "forces", "equilibrium", "resultant"],
+                  "math_notation": {"format": "latex", "structured": "R = \\sqrt{P^2 + (2P)^2 + 2P(2P)\\cos\\theta}"}
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Define Centre of Mass (centre of gravity). Show that the centre of mass of three equal masses placed at the angular points of a uniform triangular plate coincides with the centre of mass of the plate. Hence, show that the three lines drawn from the angular points of a triangle to bisect the opposite sides, meet in a point.",
+                  "question_type": "proof",
+                  "tags": ["dynamics", "centre_of_mass", "triangles", "medians"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "State the laws of Statical Friction. How does Kinetic Friction differ from Statical Friction? Find the work done in dragging a mass of 10 lbs. up an inclined plane 10 feet long, rising 6 feet, if the coefficient of friction be 1/10.",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "friction", "work", "inclined_plane"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Define Specific Gravity. Show how to determine the specific gravity of a body by weighing it in air and in water.",
+                  "question_type": "essay",
+                  "tags": ["dynamics", "specific_gravity", "archimedes"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Give a brief description of the mercurial barometer, and explain its action. Assuming the specific gravity of mercury to be 13·5, find the height of a barometer formed of a liquid whose specific gravity is 1·25 when the height of the mercurial barometer is 29 in.",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "barometer", "hydrostatics"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Two unequal masses, m and m', are connected by a string passing over a fixed pulley. Find their acceleration and the tension of the string.",
+                  "question_type": "calculation",
+                  "tags": ["dynamics", "atwood_machine", "pulley", "tension"],
+                  "math_notation": {"format": "latex", "structured": "a = \\frac{m - m'}{m + m'}g; T = \\frac{2mm'}{m + m'}g"}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Differential Calculus",
+      "subject_code": "CAL",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "Higher Grade",
+          "level_rank": 2,
+          "date": "25th June",
+          "time": "12.30 p.m. to 2 p.m.",
+          "duration_minutes": 90,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Define the differential coefficient of a function with respect to a variable. Find from your definition the differential coefficient of ax³ with respect to x. The diameter of a spherical soap bubble is being enlarged at the rate of ¼ inch per second. Calculate the rate in cubic inches per second at which its volume is enlarging at the moment when its diameter is 4 inches. (The volume of a sphere of radius r is 4/3 πr³.)",
+                  "question_type": "calculation",
+                  "tags": ["calculus", "differentiation", "rates_of_change", "volume"],
+                  "math_notation": {"format": "latex", "structured": "\\frac{d}{dx}(ax^3) = 3ax^2; V = \\frac{4}{3}\\pi r^3; \\frac{dV}{dt} = 4\\pi r^2 \\frac{dr}{dt}"}
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "If y is a function of an intermediate variable u, which is itself a function of x, enunciate and prove the connection between dy/dx and dy/du and du/dx. Differentiate (a) √(a²+x²), (b) √(a²-x²), (c) tan⁻¹(x/√(a²-x²)).",
+                  "question_type": "proof",
+                  "tags": ["calculus", "chain_rule", "differentiation"],
+                  "math_notation": {"format": "latex", "structured": "\\frac{dy}{dx} = \\frac{dy}{du}\\frac{du}{dx}; \\sqrt{a^2+x^2}; \\sqrt{a^2-x^2}; \\tan^{-1}\\left(\\frac{x}{\\sqrt{a^2-x^2}}\\right)"}
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Differentiate n times successively (x+a)^p, when p is a positive integer and is (1) greater than n, (2) equal to n, (3) less than n. Differentiate n times successively (x+7)/(x²-x-6).",
+                  "question_type": "calculation",
+                  "tags": ["calculus", "successive_differentiation", "partial_fractions"],
+                  "math_notation": {"format": "latex", "structured": "\\frac{d^n}{dx^n}(x+a)^p; \\frac{x+7}{x^2-x-6}"}
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "A circle (radius c) and a parabola (latus rectum l) touch at the vertex of the latter, and from a point N in the axis an ordinate is drawn, cutting the circle in P and the parabola in Q. Find the limiting value of the ratio PN/QN when N approaches indefinitely near the vertex.",
+                  "question_type": "calculation",
+                  "tags": ["calculus", "limits", "geometry"],
+                  "math_notation": {"format": "latex", "structured": "\\lim_{N \\to 0} \\frac{PN}{QN}"}
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "When is a function said to have a minimum value? Show why the values of the variable are given by the vanishing of the differential coefficient of the function. The amount of coals consumed in a steamboat is proportional to the cube of the speed, and their expense is ten shillings per hour when the speed is ten miles an hour; other expenses come to £3 a day. What is the most economical speed for a voyage of given distance?",
+                  "question_type": "calculation",
+                  "tags": ["calculus", "maxima_minima", "optimisation"],
+                  "math_notation": {"format": "latex", "structured": "\\frac{d}{dx} f(x) = 0"}
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Find the meaning of dy/dx when x and y are the rectangular co-ordinates of a point on a curve. If the equation to the curve be x³ + y³ = a³, prove that the tangent makes an intercept on the axis of x inversely proportional to the square of the abscissa of the point of contact.",
+                  "question_type": "proof",
+                  "tags": ["calculus", "tangents", "implicit_differentiation", "intercepts"],
+                  "math_notation": {"format": "latex", "structured": "x^3 + y^3 = a^3"}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Book-keeping",
+      "subject_code": "BKS",
+      "subject_category": "Vocational",
+      "levels": [
+        {
+          "level": "Certificate",
+          "level_rank": 1,
+          "date": "20th June",
+          "time": "10 A.M. to 12.30 P.M.",
+          "duration_minutes": 150,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Record the following transactions in the form of Journal provided; post from thence into the Ledger, inserting folio references; close the Ledger, and draw up a Balance Account. (Marks will be given principally for correctness in Ledger Entries, and for accuracy in the Balance Account.) On the 1st January, 1889, John Gray finds the state of his affairs to be as follows: ASSETS. Cash at Bank — £7,968 10s. Office — £332 9s. Due by J. Adams — £475 4s. Acceptance of J. Halse, due 4th January — £151 4s. 11d. Stock of Wool — £12,500 0s. LIABILITIES. T. Ellis (Loan at 5%) — £6,300 0s. Acceptance to W. Heath, due 10th January — £2,073 9s. F. Greenwood, balance of account — £1,582 6s. H. Knight, one quarter's rent — £500 0s. The following transactions belong to the month of January: 1889. Jan. 1. Paid cheque to T. Ellis for year's interest — £30 0s. 0d. Jan. 2. Sold wool to B. James — £128 10s. 7d. Jan. 3. Received cheque from him, and banked same — £125 6s. 0d. Jan. 3. Paid into Bank J. Halse's acceptance — £151 4s. 11d. Jan. 4. Bought wool of W. Heath — £321 7s. 6d. Jan. 5. J. Halse's acceptance is returned dishonoured by Bank — £151 4s. 11d. Jan. 10. Bank pays my acceptance — £207 3s. 9d. Jan. 11. Paid cheque to F. Greenwood — £142 6s. 0d. Jan. 12. And am allowed discount — £15 16s. 6d. Jan. 12. Accept W. Heath's draft, due 7th February — £309 7s. 6d. Jan. 13. And am allowed by him for short weight — £12 0s. 0d. Jan. 14. Drew cheque for private expenses — £100 0s. 0d. Jan. 15. Sold wool to J. Adams — £436 9s. 5d. Jan. 21. Received cheque from J. Adams on account, and banked the same — £200 0s. 0d. Jan. 23. Accepted composition of 15s. in the £ from J. Halse, now insolvent (banked) — £113 8s. 8d. Wrote off Loss — £37 16s. 3d. Jan. 31. Paid office expenses for month — £25 1s. 9d. On the 31st January the debts owing are £40 12s. 7d. for Salaries; one month's Rent to H. Knight; and one month's Interest to T. Ellis; and the estimated Stock of Wool on hand is £1,280.",
+                  "question_type": "bookkeeping",
+                  "tags": ["accounting", "ledger", "journal", "balance_sheet"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Commercial Arithmetic",
+      "subject_code": "COM",
+      "subject_category": "Vocational",
+      "levels": [
+        {
+          "level": "Certificate",
+          "level_rank": 1,
+          "date": "20th June",
+          "time": "2 pm. to 4 pm.",
+          "duration_minutes": 120,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "What is Government stock? A person invests £2,100 in the 2 per cents. at 94, what amount of interest will he receive (charge for brokerage being 1 per cent.)? Find at what price he must buy 4 per cent. stock in order to obtain the same rate of interest.",
+                  "question_type": "calculation",
+                  "tags": ["commercial_arithmetic", "stocks", "interest", "brokerage"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "What is meant by the present worth of a sum due at a future period? Show that a bill-broker, who deducts as discount 5 per cent. of the amount of a bill due 12 months hence, gets 5 per cent. for his money.",
+                  "question_type": "proof",
+                  "tags": ["commercial_arithmetic", "discount", "present_worth"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "What is meant by the par of exchange, and on what does it depend? When is the course of exchange said to be above par, and what causes lead to this result? Show why the course of exchange can never greatly differ from the par of exchange.",
+                  "question_type": "essay",
+                  "tags": ["exchange_rates", "par_of_exchange", "international_finance"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "If the course of exchange at Paris, upon London, be 25·83 francs for £1, and that at Naples, upon Paris, be 85 lire for 82 francs, how many Italian lire should be paid at Naples for £15?",
+                  "question_type": "calculation",
+                  "tags": ["exchange", "currency_conversion"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "A bankrupt's debts amount to £9,500. After paying legal expenses amounting to £138, his assets suffice to pay his creditors a dividend of 4s. 6d. in the pound. Find the amount of the assets.",
+                  "question_type": "calculation",
+                  "tags": ["bankruptcy", "dividend", "assets"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "I deposited £420 on May 5th in a bank paying interest at 3 per cent. per annum. On June 4th the interest fell to 2 per cent., and on Sept. 10th it rose to 2 per cent. Find (to the nearest penny) the interest due on Nov. 12th, in the same year.",
+                  "question_type": "calculation",
+                  "tags": ["bank_interest", "variable_rate", "simple_interest"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "The Roubaix terms for dress material are a bill at 60 days from date of invoice. I owe for these parcels of goods as follows: £50 invoice, dated June 1; £60 invoice, dated June 10; £150 invoice, dated June 12. Find on what day a single payment of £260 will equitably discharge my debt.",
+                  "question_type": "calculation",
+                  "tags": ["bills_of_exchange", "average_due_date"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "I wish to sell out £45,000 four per cent. preference shares at 105, and to purchase £45,000 five per cent. debentures at 131. It is calculated that the result of each sale of £5,000 will be to lower the price of the stock which I am selling by 1/10 per cent. (i.e., the first £5,000 will be sold at 105, the next at 104⅒, &c.), and that each purchase of £5,000 will raise the price of that which I am buying by 1/5 per cent. If my broker's charges for brokerage for the whole transaction amount to £50, what will be the total amount of his bill?",
+                  "question_type": "calculation",
+                  "tags": ["stocks", "selling", "brokerage", "price_impact"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": {
+    "candidate_count": 2066,
+    "school_count": 41,
+    "papers_taken": 9200,
+    "subject_results": [
+      {"subject_code": "ENG", "presented": 1610, "second_grade": 884, "higher_grade": 261, "honours_grade": 127, "total_passes": 1272},
+      {"subject_code": "LAT", "presented": 664, "second_grade": 382, "higher_grade": 143, "honours_grade": 19, "total_passes": 544},
+      {"subject_code": "GRE", "presented": 452, "second_grade": 232, "higher_grade": 72, "honours_grade": 16, "total_passes": 320},
+      {"subject_code": "FRE", "presented": 1138, "second_grade": 603, "higher_grade": 194, "honours_grade": 77, "total_passes": 874},
+      {"subject_code": "GER", "presented": 731, "second_grade": 499, "higher_grade": 148, "honours_grade": 52, "total_passes": 699},
+      {"subject_code": "MAT", "presented": 958, "second_grade": 557, "higher_grade": 117, "honours_grade": 21, "total_passes": 695},
+      {"subject_code": "CON", "presented": 67, "second_grade": 0, "higher_grade": 26, "honours_grade": 12, "total_passes": 38},
+      {"subject_code": "ANA", "presented": 40, "second_grade": 0, "higher_grade": 15, "honours_grade": 5, "total_passes": 20},
+      {"subject_code": "DYN", "presented": 173, "second_grade": 0, "higher_grade": 79, "honours_grade": 22, "total_passes": 101},
+      {"subject_code": "CAL", "presented": 6, "second_grade": 0, "higher_grade": 2, "honours_grade": 2, "total_passes": 4},
+      {"subject_code": "ARI", "presented": 551, "second_grade": 322, "higher_grade": 54, "honours_grade": 0, "total_passes": 376},
+      {"subject_code": "BKS", "presented": 144, "second_grade": 0, "higher_grade": 0, "honours_grade": 0, "total_passes": 75}
+    ],
+    "schools": [
+      "Aberdeen Grammar School",
+      "Aberdeen, Robert Gordon's College",
+      "Anstruther Waid Academy",
+      "Arbroath High School",
+      "Ayr Academy",
+      "Beith, Spier's School",
+      "Crieff, Morrison's Academy",
+      "Dollar Institution",
+      "Dumfries Academy",
+      "Dundee High School",
+      "Dunfermline High School",
+      "Edinburgh Academy",
+      "Edinburgh, Daniel Stewart's College",
+      "Edinburgh, George Heriot's Hospital School",
+      "Edinburgh, George Watson's Boys' College",
+      "Edinburgh, George Watson's Ladies' College",
+      "Edinburgh, Ladies' College",
+      "Edinburgh, Merchiston Castle School",
+      "Edinburgh, Royal High School",
+      "Elgin Academy",
+      "Galashiels Academy",
+      "Glasgow Academy",
+      "Glasgow High School",
+      "Glasgow, Hutcheson's Girls' School",
+      "Glasgow, Hutcheson's Grammar School (Boys')",
+      "Glasgow, Kelvinside Academy",
+      "Greenock Academy",
+      "Haddington Knox Institute",
+      "Hamilton Academy",
+      "Inverness Royal Academy",
+      "Irvine Royal Academy",
+      "Kirkcaldy Higher Class School",
+      "Kirkcudbright Academy",
+      "Montrose Academy",
+      "Nairn, Rose's Academic Institution",
+      "Paisley Grammar School and Academy",
+      "Peebles, Bonnington Park High School",
+      "Perth Academy",
+      "Perth, Sharp's Educational Institution",
+      "Stirling High School",
+      "Tain Royal Academy"
+    ]
+  },
+  "report": {
+    "author": "Professor J. Eggeling",
+    "date": "12th June 1889",
+    "title": "Report on the Inspection of French and German Classes",
+    "text": "On the INSPECTION of the FRENCH and GERMAN CLASSES in Edinburgh: George Heriot's Hospital School, Merchiston Castle School, Royal High School, Daniel Stewart's College, George Watson's Boys' College, George Watson's Ladies' College, Ladies' College. MY LORDS, In accordance with instructions received from the Department I visited the above-mentioned higher class schools, during the latter part of May, for the purpose of inspecting their French and German classes. The average time spent in each school was that of a day's lessons; care being taken to disturb as little as possible the regular order of the timetable. In most schools I saw all the classes, whilst in the two largest schools it seemed sufficient for my purpose to go over such of the classes as I thought would enable me to form a pretty accurate idea of the general working of the modern language department. The principal object of the inspection was to obtain a comparative view of the methods of instruction followed in the several schools, particularly in regard to points not brought out, or only partly brought out, by written tests, such as pronunciation, conversation, and extempore composition; and, wherever it might seem desirable, to offer suggestions, with a view to increasing the efficiency of the teaching of modern languages. The general impression produced by the inspection was a very favourable one. There can be no doubt, in my opinion, that the work of teaching is everywhere in these schools performed in a thoroughly honest and conscientious way. On the part of the headmasters also nothing evidently that judicious arrangement and watchful care can do is wanting to keep the schools up to a high point of efficiency. Among so numerous a body of teachers one must of course be prepared to find a considerable diversity of natural pedagogic ability and practical success; and, moreover, some of the methods employed by individual teachers may not perhaps commend themselves to one's own taste and educational notions. Nevertheless, I have no hesitation in stating that among the teachers, British or foreign, specially appointed to teach French or German in these schools, I did not meet with a single case of inefficiency. In the junior department of some schools, where the entire charge of a class is taken by a single master in all subjects, cases of young teachers, sometimes quite fresh from college, and, it may be, still attending some university classes, are, it is true, to be met with, whose knowledge of French (the only foreign modern language usually taught in classes of this kind) is rather slender, and the effects of whose pronunciation on their pupils it may require no little pains to remove in a subsequent stage. But here, too, the generality of teachers seem quite equal to their task, and excellent teaching, admirably adapted to the capacities of young minds, is not unfrequently found among these junior masters. Room for improvement there certainly is, in the upper no less than in the lower department of schools; and a material progress in the study of modern languages may not unreasonably be expected within a very few years. In girls' schools the university local examinations have undoubtedly done much to raise the general standard of the study of French and German; and a similar advance, in boys' schools, should ere long result from the operation of the leaving certificate scheme. Much also, in this respect, will no doubt depend on the attitude assumed by the universities towards modern languages. Hitherto their attitude has been all but forbidding, and in consequence every hour that, in classical schools, has to be spent on either French or German (which, however, is mostly excluded altogether from the course of study) seems to be yielded reluctantly and grudgingly, as calculated to lessen the pupils' chances of gaining distinction in the 'university subjects,' a consideration of paramount importance in the regulation of the school programme. There can be little doubt that were some kind of recognition extended to modern languages on the part of the universities such a step would be heartily welcomed by many headmasters of higher class schools. A change in this direction would also go far to supply a serious gap in the Scotch educational system, viz., the want of a university training in modern languages. At present no such training of any kind is afforded in the universities, and intending schoolmasters are left to pick up their knowledge of these languages as best they can, and often have to do so under great difficulties. Surely this is not a creditable state of matters. I venture to think that the proper training of the higher class teacher is a matter of no less concern to the Scotch Education Department than that of the primary teacher, and no effort, I trust, will be spared to ensure adequate provision for modern languages in the new university arrangements contemplated by Government and the legislature. In instituting the leaving certificate the Department has taken a step which must have commended itself to everyone who has educational progress at heart. Without the interposition of the Government no such scheme could probably have been carried out, although many people had long seen that such a measure was urgently required. Is it too sanguine to hope that before long it will be followed by some further step calculated to ensure a sufficient supply of properly trained teachers for higher class schools? To those acquainted with the German system of training teachers for the 'Gymnasium' and 'Realschule' it must often have occurred that some such scheme as the German Government examination 'pro facultate docendi,' on the completion of the university course of study, would meet all the requirements of the Scottish system. In Germany an examination may be passed in any subject, or rather group of subjects, for which teachers are required in such schools, and the education departments grant teachers' certificates ('facultas docendi') of three different grades, according to whether the candidate is considered fit to teach the upper, middle, or lower departments of higher class schools. The examination is carried on both orally and in writing, and it also usually includes a test lesson (Probe-Lection) held by the candidate in some school in presence of the examiner. The examination takes place in any university, and is conducted by university professors or lecturers, but under the control of the Education Department which appoints or confirms the examiners in each university from year to year. This control seems to me essential, in order to ensure uniformity of standard and to prevent universities from bidding against each other, with the inevitable result of a general lowering of the standard of efficiency. It requires no remark that a higher class teachers' certificate of this kind, issued by the Scotch Education Department, would afford to headmasters and bodies that have to appoint teachers an excellent standard for judging of the qualifications of candidates. In most of the schools inspected similar arrangements have been adopted as regards the teaching staff. Where it is impossible for one and the same master to take charge of the entire teaching of his subject, the lower classes are usually taught by Scotch or English masters or governesses, while the highest classes (or, in some cases, the higher divisions of the upper classes) get the full benefit of a foreign master. Upon the whole this arrangement seems to work very well. As a rule, the Scotch and English teacher will naturally know better how to manage Scotch children than a foreign master who is often seriously hampered in this respect by his imperfect command of just those simple turns of speech that are most suitable to the intellect of this class of pupils. On the other hand, there may, of course, be some difficulty as regards pronunciation; though a notion seems to prevail here and there that this is a point of no great importance at the early stages of school training; that it matters little whether your 'du,' 'deux,' and 'doux' are sounded pretty much alike; and that the correct pronunciation will come later on. But, surely, this is by no means so unimportant a point, and the rule 'Principiis obsta' holds good here quite as much as in other matters. It is in the junior classes, if anywhere, that the proper foundation should be laid, and that the organs of speech must be trained to reproduce the foreign sounds as correctly as possible. Indeed, an hour or two devoted exclusively, at the very outset, to these troublesome sounds, could hardly be better employed. In one of the schools I was most agreeably surprised to find a young Scotch teacher in charge of the junior department whose pronunciation was not only all that could be desired, but who had so well trained his little pupils in this respect, that I did not notice a single boy who did not pronounce his French sounds quite distinctly and correctly. In one of the girls' schools I was also similarly impressed by the admirable sympathetic teaching of one of the lady teachers. In some instances, on the other hand, I had a distinct impression that it might be of considerable advantage if the principal French master were somewhat more in touch with the junior teachers so as to be able, occasionally, to give them the benefit of his advice. Such guidance could, however, only be profitable where the foreign master is himself as painstaking in such matters as should be. For not unfrequently a certain habit of 'laisser aller' may also be noticed in this respect to prevail in the upper classes; the teacher having apparently become tired of constantly correcting mistakes of pronunciation and 'liaison,' and given it up as a hopeless task. It need scarcely be said that such tendencies should be strenuously resisted; and, indeed, a conscientious teacher, who at all values his reputation, will never allow himself to fall into such slovenly habits. German pronunciation offers comparatively less difficulty to Scotch boys and girls. For, though in German there are much the same modified vowels as in French, they occur less frequently, and for the most part constitute a prominent feature of the grammatical and formative system of the language, which makes a considerable difference from the students' point of view. Nor is there any difficulty in German as regards 'liaison' or mute syllables; and the pronunciation of the 'ch,' which is a source of so much trouble to Englishmen, comes, on the whole, naturally enough to Scotch children. Still, however, there is constant occasion also in teaching German to guard against indistinct utterance, especially in final inflectional syllables (as, e.g., in the declension of nouns with adjectives) where a certain laxity, suggestive of unsoundness of grammatical drill, may often be noticed. As regards French and German conversation, this is practised to some extent in most schools. It seems to me desirable that teachers should be encouraged to do so as much as they reasonably can without detriment to the more important part of their duties. A thorough grammatical and syntactic training, and the acquirement of a fair facility in reading French and German sufficient for self-instruction, and for the appreciation of literary merit in foreign works, must, doubtless, always remain the chief aim of school teaching, if the study of these languages is to be, what it ought to be, a means of culture and discipline of the mind, and if it is not to degenerate into a mere superficial 'accomplishment.' And certainly, this is a sufficiently high aim; and with the limited amount of time which schools find it possible to give to modern languages, limited certainly, even in the most favourable circumstances, when compared with the time bestowed on Latin and Greek in classical schools, it can scarcely be wondered at if the final results of the school training often fall considerably short of that aim. Teachers might therefore seem justified in concentrating their attention on grammar and translation without aiming at anything like conversational facility as sheer waste of time. Nevertheless, it cannot be denied that with many of those who look upon modern languages as not less effective instruments of education than Greek and Latin, and their number is increasing every day, the practical uses to which those languages may be put form a most important consideration in their favour; and such advocates of the study of modern languages, we may be sure, will find it difficult to believe that it is impossible for our schools to impart to their pupils some modest facility of expressing themselves in French and German, and following a conversation in these languages. Teachers will therefore do well not entirely to neglect this branch of instruction, and whenever an opportunity presents itself, in the highest classes, to address their pupils in the respective language. To do so, in explaining grammatical rules, would probably not be advisable, on account of the technical terms constantly occurring therein, and the danger of the explications being misunderstood. On the other hand, conversational turns of speech may, of course, frequently be made use of for illustrating the grammatical rules under consideration. Indeed, in skilful hands, conversational exercise may be made a most valuable means of applying grammatical rules and testing syntactic knowledge; whilst it also undoubtedly serves to enliven the class, and to make the lesson interesting to the pupils. Many teachers make the reading of French and German books their favourite opportunity for conversation; and often no doubt the passages read form very good subjects for conversational practice. Besides, by being made to put the same ideas in different words, and different turns of speech, pupils have their range of expression widened, and thus frequently get an excellent lesson of composition. Reading, indeed, forms in every respect a most valuable, and even an indispensable adjunct to grammatical drill, and to separate it completely from the latter, as is sometimes done, by the two branches of instruction being placed in different hands, would seem a somewhat anomalous arrangement which deprives the principal teacher of the most natural and the most fruitful means of constantly testing and refreshing the results of the grammar work of his classes. In the highest classes it seems to me especially desirable that the different branches of instruction should be made closely to work into one another, so as constantly to illustrate and supplement each other. On the subject of reading, in connexion with the leaving certificates, a suggestion from one who has had some little experience in written examinations may not be deemed out of place here. As no definite amount of work is prescribed for reading, even for the lower grade certificate, schools that intend to send up pupils for the leaving examination, will do well, in my opinion, not to reduce the amount of time formerly devoted to the getting up of books prescribed for other examinations, but rather, if possible, to allow more time for reading. In last year's examination for the junior grade certificate, the translations from French and German—startling as it may appear—were by far the weakest portion of the papers. Most candidates had evidently had too little practice in reading, and their range of vocabulary was painfully deficient, especially in German. A certain amount of extempore reading conducted by the most competent teachers, who are able to bring all the resources of vocabulary and conversational practice to bear on the reading lesson, would probably go far to remedy this defect, and save many a young scholar from disappointment. In conclusion I have to express my admiration of the exemplary way in which the classes, one and all, behaved during the inspection; as also my sincerest thanks to the headmasters and teachers for the uniform kindness and courtesy shown me during my visits at their schools. I have the honour to be, &c. J. EGGELING. To the Right Honourable the Lords of the Committee of Council on Education in Scotland."
+  }
+}

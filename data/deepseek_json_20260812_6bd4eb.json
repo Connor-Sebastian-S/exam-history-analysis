@@ -1,0 +1,676 @@
+{
+  "document_metadata": {
+    "document_id": "SQA_N5_2023",
+    "year": 2023,
+    "title": "National 5 Examinations",
+    "publisher": "Scottish Qualifications Authority",
+    "publication_date": "2023",
+    "price": null,
+    "total_pages": 134,
+    "total_candidates": null,
+    "total_schools": null,
+    "total_papers_taken": null,
+    "state_aided": null
+  },
+  "subjects": [
+    {
+      "subject_name": "Administration and IT",
+      "subject_code": "ADM",
+      "subject_category": "Vocational",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "26 April 2023",
+          "time": "1:00 PM – 2:30 PM",
+          "duration_minutes": 90,
+          "instructions": "Electronic file security: The electronic files (e-files) are confidential and must be subject to the same level of security as the question paper. They must now be downloaded and saved in a secure location that cannot be accessed by candidates or unauthorised staff. The e-files must remain secure and confidential until the exam takes place on 26 April 2023. On the day of the exam: Prior to candidates starting the question paper, an authorised member of staff should save the following e-files in a designated folder and ensure that the e-files open correctly. This must be done in the presence of an invigilator and no earlier than 60 minutes before the start time of the exam. Up to 10 minutes before the start of the exam, candidates should check they can see the required e-files. Candidates are permitted to open the question paper to page 02 for this purpose. E-files for National 5 Administration and IT question paper 2023: Competitors — a database file containing 2 tables (Competitor Details and Groups); Triathlon June 2023 — a spreadsheet file with 2 worksheets (Entries with 7 comments/notes and Cash Statement with 8 comments/notes); Triathlon Logo — a jpg file; Triathlon Theory — a word-processing file.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Information and Instructions for electronic files. This is an instruction sheet for the practical exam component rather than a question paper.",
+                  "question_type": "essay",
+                  "tags": ["administration", "IT", "electronic_files", "instructions"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Cantonese Reading",
+      "subject_code": "CAN-R",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "24 April 2023",
+          "time": "9:00 AM - 11:00 AM",
+          "duration_minutes": 120,
+          "instructions": "Total marks - 30. Attempt ALL questions. Write your answers clearly, in English, in the spaces provided in this booklet. You may use a Chinese dictionary. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. There is a separate question and answer booklet for Writing. You must complete your answer for Writing in the question and answer booklet for Writing. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Text 1",
+                  "question_text": "Wei Da talks about his job in the cinema. [Text in Cantonese about working in a cinema]. (a) What does Wei Da like most about the cinema? Tick (✓) the three correct boxes. (b) He works in the cinema. What are his duties? Tick (✓) the two correct statements. (c) What does he say is the main advantage of his job? Complete the sentence. (d) His job is tiring. What disadvantages does it have? State any two things. (e) He talks about his future plans. Tick (✓) True or False beside each statement.",
+                  "question_type": "translation",
+                  "tags": ["cantonese", "reading", "comprehension", "employment"],
+                  "source_text": {
+                    "canonical": "从小我就爱去電影院。我最喜歡電影院大廳裡爆米花的味道，舒服的椅子和非常特别的環境。所以我現在電影院工作。我在電影院工作五年了。通常，我的工作是在票房賣票，有時候，我也做熱狗，偶爾也帮同事掃地和清理垃圾。我覺得這份工作最大的好處是可以免費看到最新的電影。同時，我也學到很多有關電影的知識。但是，工作的時候，我不可以坐下來，很累。另外一個處是我常常需要在周末和晚上工作，所以不能和我的朋友出去玩。上個月，電影節的時候，我還看到了很多有名的電影明星。因為這份工作我決定今年秋天去大學學習劇表演，我計劃將來當一名演員。",
+                    "language": "Cantonese",
+                    "script": "Chinese Traditional"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 2",
+                  "question_text": "You read a poster about a 'Chinese day' in your school. [Text in Cantonese about a Chinese Day at school]. (a) How many students can take part in the Chinese Day? (b) What are some of the activities you can do on the Chinese Day? Tick (✓) the three correct statements. (c) When can students start learning Chinese? (d) According to the poster, many Scottish students are interested in learning Chinese. Are the following statements True or False? Tick (✓) the correct boxes. (e) What do most students think about the different skills involved in learning Chinese? Complete the grid below. (f) In what way is learning Chinese the same as learning other languages?",
+                  "question_type": "translation",
+                  "tags": ["cantonese", "reading", "comprehension", "education"],
+                  "source_text": {
+                    "canonical": "為了吸引學生學習中文，我們學校將在暑假前安排一個《中文日》。這個活動只有一百五十個學生可以參加，所以如果你想參與，請提快報名吧！在《中文日》，学生可以做很多不同的活動，比如：中國流行歌曲，學習中國地理，玩中國傳統游。如果學生對中文感興趣，明年三月可以開始學習中文。很多蘇格蘭學生想學中文，因為他們想更了解中國文化。也有一些學生將來打算去中國。大部分學生為，學習中文力是最容易的，但是讀需要花很多時間，因為中文没有字母。學習中文和學習其他外語一樣，你必须每天都學習新词语。",
+                    "language": "Cantonese",
+                    "script": "Chinese Traditional"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 3",
+                  "question_text": "Lin An writes about his daily routine. [Text in Cantonese about Lin An's school day]. (a) How does Lin An get to school? (b) What does he have for breakfast? State two things. (c) Lin An talks about his school day. What happens in the morning? State any three things. (d) What does Lin An say about the food in the school canteen? State any one thing. (e) Students have to stay after school. (i) What do they have to do? (ii) Why does Lin An think this is important? State two things.",
+                  "question_type": "translation",
+                  "tags": ["cantonese", "reading", "comprehension", "school"],
+                  "source_text": {
+                    "canonical": "林安每天早上六點起床，坐公共汽車去學校，因為我家離學校比較遠。家到學校需要大約三十五分鐘。進學校以前，我先在早餐店吃一碗麵條，喝一杯豆。我八點開始上課，上午有四節課。我們有二十分鐘的課間休息。休息時，我和同學們喜歡去打乒乓球、打篮球。午餐時間是十二點到下午雨點。然學校餐廳的午飯很便宜，但是不太健康。然而，很多學生都在學校吃。放學以後，學生們必須打掃教室，因為學校没有清潔工人。我覺得清理學校很重要，學生們不但學習獨立，而且懂得關心環境。",
+                    "language": "Cantonese",
+                    "script": "Chinese Traditional"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Cantonese Writing",
+      "subject_code": "CAN-W",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "24 April 2023",
+          "time": "9:00 AM - 11:00 AM",
+          "duration_minutes": 120,
+          "instructions": "Total marks - 20. Write your answer clearly, in Chinese (Traditional), in the space provided in this booklet. You may use a Chinese dictionary. Additional space for answers is provided at the end of this booklet. Use blue or black ink. There is a separate question and answer booklet for Reading. You must complete your answers for Reading in the question and answer booklet for Reading. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "You are preparing an application for the job advertised below and you write an e-mail in Chinese (Traditional) to the company. [Job advertisement for a waitress at a Chinese tea house]. To help you to write your e-mail, you have been given the following checklist. You must include all of these points: personal details (name, age, where you live), school/college/education experience until now, skills/interests you have which make you right for the job, related work experience, hours you are available to work, ask about what you have to wear for work. Use all of the above to help you write the e-mail in Chinese (Traditional). The e-mail should be approximately 150-200 characters. You may use a Chinese dictionary.",
+                  "question_type": "essay",
+                  "tags": ["cantonese", "writing", "application"],
+                  "target_language": "Chinese Traditional"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Cruinn-eòlas (Geography) Gaelic Medium",
+      "subject_code": "GEO-G",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "25 April 2023",
+          "time": "1:00 PM – 3:05 PM",
+          "duration_minutes": 125,
+          "instructions": "Map Item A - Ordnance Survey Map. The colours used in the printing of these map extracts are indicated in the four little boxes at the top of the map extract. Each box should contain a colour; if any does not, the map is incomplete and should be returned to the Invigilator.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Ordnance Survey Map Item A - 1:50 000 Scale Landranger Series map extract for use with the Geography exam.",
+                  "question_type": "geographical",
+                  "tags": ["geography", "ordnance_survey", "map", "gaelic"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "ESOL Reading",
+      "subject_code": "ESOL-R",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "23 May 2023",
+          "time": "10:30 AM - 11:40 AM",
+          "duration_minutes": 70,
+          "instructions": "Total marks - 35. Read the THREE texts and attempt ALL questions. You must NOT use a dictionary. Write your answers clearly in the spaces provided in this booklet. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give this booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Text 1",
+                  "question_text": "Article about Sainsbury's 'talking tables' initiative to tackle loneliness. [Full article about Sainsbury's cafes and loneliness]. Questions 1-2: Tick (✓) the correct answer. Questions 3-7: Complete each gap with NO MORE THAN THREE WORDS from the text. Question 8: Match each person with an opinion. Question 9: Tick (✓) the correct answer about the main focus of the article.",
+                  "question_type": "translation",
+                  "tags": ["esol", "reading", "loneliness", "community"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 2",
+                  "question_text": "Article about bringing dogs to work at Nestle. [Full article about dogs in the workplace]. Questions 10-13: Complete each gap with NO MORE THAN FOUR WORDS from the text. Questions 14-18: Choose the correct answer and tick (✓) one box. Questions 19-20: Identify words in the text. Question 21: Choose the correct answer about the overall message of the text.",
+                  "question_type": "translation",
+                  "tags": ["esol", "reading", "workplace", "dogs"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 3",
+                  "question_text": "Article about school climate strikes led by Greta Thunberg. [Full article about student climate strikes]. Questions 22-26: Choose the correct answer and tick (✓) one box. Questions 27-29: Complete each gap with ONE WORD ONLY from the text. Questions 30-31: Identify words in the text. Questions 32-33: Choose the correct answer.",
+                  "question_type": "translation",
+                  "tags": ["esol", "reading", "climate_change", "protests"],
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Geography",
+      "subject_code": "GEO",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "25 April 2023",
+          "time": "1:00 PM - 3:05 PM",
+          "duration_minutes": 125,
+          "instructions": "Ordnance Survey Map Item B. The colours used in the printing of these map extracts are indicated in the four little boxes at the top of the map extract. Each box should contain a colour; if any does not, the map is incomplete and should be returned to the Invigilator.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Ordnance Survey Map Item B - 1:50 000 Scale Landranger Series map extract for use with the Geography exam.",
+                  "question_type": "geographical",
+                  "tags": ["geography", "ordnance_survey", "map"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Graphic Communication",
+      "subject_code": "GRA",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "11 May 2023",
+          "time": "1:00 PM - 2:30 PM",
+          "duration_minutes": 90,
+          "instructions": "Supplementary sheets for use with questions 3 (d) and 5 (a). These are supplementary sheets for the Graphic Communication exam, containing diagrams and dimensions for technical drawing questions.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Supplementary sheets for use with questions 3 (d) and 5 (a). These sheets contain technical drawings, dimensions, and diagrams for Graphic Communication exam questions.",
+                  "question_type": "short_answer",
+                  "tags": ["graphic_communication", "CAD", "technical_drawing", "supplementary"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Italian Reading",
+      "subject_code": "ITA-R",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "22 May 2023",
+          "time": "1:00 PM - 2:30 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 30. Attempt ALL questions. Write your answers clearly, in English, in the spaces provided in this booklet. You may use an Italian dictionary. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. There is a separate question and answer booklet for Writing. You must complete your answer for Writing in the question and answer booklet for Writing. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Text 1",
+                  "question_text": "You read an article about becoming more environmentally friendly at home. [Text in Italian about being green at home]. (a) There are some suggestions. What are they? Complete the sentence. (b) What can we do to reduce the problem of plastic in the environment? State any two things. (c) What does the article suggest we can do to save energy in the evening? State any two things. (d) What should all the family do to save water? State any two things. (e) This routine has many benefits. What examples are there of this? State two things.",
+                  "question_type": "translation",
+                  "tags": ["italian", "reading", "environment", "sustainability"],
+                  "source_text": {
+                    "canonical": "Sacrifice un po' di tempo e fare delle piccole cose può dimostrare il nostro amore per l'ambiente. Ecco qualche consiglio per essere più verde a casa. Per ridurre il problema della plastica nell'ambiente, possiamo usare borse in tela o riutilizzare sacchetti che sono al cento per cento biodegradabili. Per di più, bicchieri o piatti di plastica possono essere sostituiti con prodotti fatti con carta. La sera è il momento ideale per rendere la nostra casa efficiente dal punto di vista del risparmio energetico. Prima di andare a letto, una buona abitudine è spegnere completamente tutti gli elettrodomestici, mettere una coperta in più sul letto e abbassare il riscaldamento. Tutta la famiglia dovrebbe avere l'abitudine di conservare l'acqua: per esempio, chiudere il rubinetto quando ci si lava i denti. Poi, quando si fa la doccia bisogna stare il meno tempo possibile sotto l'acqua — dieci minuti al massimo. Con tutta questa routine ci sono molti benefici, per esempio possiamo risparmiare un sacco di soldi e cominciare a salvare il pianeta per le generazioni future.",
+                    "language": "Italian",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 2",
+                  "question_text": "Giancarlo discusses the importance of travel in this online article. [Text in Italian about the benefits of travel]. (a) Why do people love to travel? State any two things. (b) Giancarlo goes on to give his opinions. (i) What does he say? Complete the following sentence. (ii) What does travel offer us? State any two things. (iii) What are the benefits of discovering new cultures? State two things. (c) Travel has allowed Giancarlo to develop his personality. What does he say? State any two things. (d) According to him, what is one of the best reasons to learn a language?",
+                  "question_type": "translation",
+                  "tags": ["italian", "reading", "travel", "culture"],
+                  "source_text": {
+                    "canonical": "Per quali ragioni la gente ama viaggiare? Staccarsi dallo stress del lavoro di ogni giorno, andare a cercare il bel tempo e scoprire culture diverse. Secondo me viaggiare ci aiuta anche a diventare più comprensivi. Viaggiare ci offre anche la possibilità di vedere il mondo da tutta un'altra prospettiva, di avere una mente più aperta e di cominciare a capire la vita. È la varietà del mondo che rende la vita così interessante. È vero che viaggiando scopriamo nuove culture e questo porta altri benefici, per esempio accettiamo più facilmente altra gente e abbiamo più rispetto per le idee e le abitudini di altri paesi. Secondo me viaggiare mi ha aiutato molto a sviluppare la mia personalità — ho cominciato a capire come conoscere me stesso e a capire qual'è il mio scopo nella vita. Finalmente, ho anche una migliore conoscenza di altre lingue europee. A mio avviso, una delle migliori ragioni per imparare un'altra lingua è di scoprire la cultura del paese attraverso gli occhi dei suoi abitanti.",
+                    "language": "Italian",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 3",
+                  "question_text": "Marek, a student at a secondary school in Italy, has some ideas on improving Italian school life. [Text in Italian about school improvements]. (a) Marek talks about the school day. Is the following statement True or False? Tick the correct box. (b) Students do not get eight hours of sleep at night. Why is this? State any three things. (c) Why does Marek think schools should teach Computing in the English language? (d) Marek goes on to talk about Physical Education. (i) Why does he think PE lessons are not needed? (ii) Why would it be useful to organise optional PE lessons in the afternoons? State two things. (e) Why does Marek think it would be a good idea to organise trips in the local area? State any two things.",
+                  "question_type": "translation",
+                  "tags": ["italian", "reading", "school", "education"],
+                  "source_text": {
+                    "canonical": "In Italia la scuola comincia alle otto di mattina e secondo me e troppo presto. La mia prima idea e di iniziare le lezioni dopo le otto e mezza. Ci sono molte ragioni per le quali gli studenti non riescono a raggiungere otto ore di sonno per notte. Per prima cosa, gli adolescenti tendono ad andare a dormire dopo le undici. Poi, la mattina si deve considerare il tempo per prepararsi ad andare a scuola, per fare una buona colazione, e il tragitto con i mezzi pubblici. Per quanto riguarda le lingue, si potrebbe insegnare l'informatica in lingua inglese. Così gli studenti potrebbero imparare entrambe le materie allo stesso tempo. Secondo me, non abbiamo bisogno di lezioni di educazione fisica perché molti studenti frequentano già le attività sportive preferite fuori da scuola. È meglio organizzare dei corsi facoltativi di educazione fisica nel pomeriggio perché gli studenti sono liberi e possono accedere alle palestre della scuola. Sarebbe anche una buon'idea fare delle uscite per scoprire nostra regione. Non sarebbe necessario andare troppo lontano. Inoltre, si potrebbe conoscere meglio il posto in cui viviamo, e avere l'occasione di fare nuove conoscenze con altri alunni.",
+                    "language": "Italian",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Matamataig (Mathematics) Gaelic Medium",
+      "subject_code": "MAT-G",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "3 May 2023",
+          "time": "10:30 AM – 12:00 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 50. Attempt ALL questions. You may use a calculator. To gain full marks, you must show your working. Put units in your answers where appropriate. Write your answers clearly in the spaces in this booklet. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give this booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Chaidh carabhan a cheannach airson £20,000. Thachair isealachadh ann an luach de 11% a' chiad bhliadhna. An uair sin thachair isealachadh eile ann an luach de 6% gach bhliadhna anns an dà bhliadhna a lean. Obraich a-mach luach a' charabhan trì bhliadhna às dèidh dha a bhith air a cheannach. [A caravan was bought for £20,000. A depreciation of 11% happened in the first year. Then there was another depreciation of 6% each year for the next two years. Calculate the value of the caravan three years after it was bought.]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "depreciation", "gaelic"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Is e tomad atam helium 6.64 × 10⁻²⁴ gram. Tha 300 gram de helium ann am flasg. Obraich a-mach àireamh nan ataman helium anns an fhlasg seo. Sgrìobh do fhreagairt ann an riochd saidheansail ceart gu 3 figearan brìgheil. [The mass of a helium atom is 6.64 × 10⁻²⁴ grams. There are 300 grams of helium in a flask. Calculate the number of helium atoms in this flask. Write your answer in scientific notation correct to 3 significant figures.]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "scientific_notation", "gaelic"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Tha an diagram a' sealltainn pàirt de raon ball-aoise. Tha an spot peanais aig puing C. Is e AB arc cearcaill, meadhan C, radius 9.15 meatairean. Obraich a-mach faid an arc AB. [The diagram shows part of a football pitch. The penalty spot is at point C. AB is the arc of a circle, centre C, radius 9.15 metres. Calculate the length of the arc AB.]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "arc_length", "geometry", "gaelic"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Tha an diagram a' sealltainn triantan JKL. Ceàrn KJL = 25°, JL = 10 meatairean, KL = 7 meatairean. Obraich a-mach meud a' cheàirn JKL. [The diagram shows triangle JKL. Angle KJL = 25°, JL = 10 metres, KL = 7 metres. Calculate the size of angle JKL.]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "sine_rule", "trigonometry", "gaelic"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Tha logo air a dhèanamh an-àirde de chumadh H agus deich-cheàrnach riaghailteach. Tha an diagram a' riochdachadh an logo. Obraich a-mach meud a' cheàirn dhathte. [A logo is made up of an H-shape and a regular decagon. The diagram represents the logo. Calculate the size of the shaded angle.]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "angles", "polygon", "gaelic"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Cheannaich Nadim flat an-uiridh. Chaidh luach a' flat an-àirde 8% agus tha e a-nis £94,500. Obraich a-mach dè phàigh Nadim airson a' flat. [Nadim bought a flat last year. The value of the flat increased by 8% and it is now £94,500. Calculate what Nadim paid for the flat.]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "percentage_increase", "gaelic"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Atharraich cuspair an fhoirmle P = 1/3 mn − r gu m. [Change the subject of the formula P = 1/3 mn − r to m.]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "changing_subject", "formula", "gaelic"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Tha crann fiodha a' toirt taic do bhalla a chaidh a thogail air talamh còmhnard. Tha oir a' chrainn, AB, 8 meatairean a dh'fhaid. Tha C aig bonn a' bhalla. Tha A 7 meatairean bho C. Tha B 4 meatairean bho C. Obraich a-mach a bheil am balla ceart-cheàrnach don talamh. Dearbh do fhreagairt. [A wooden support pole holds up a wall built on flat ground. The edge of the pole, AB, is 8 metres long. C is at the base of the wall. A is 7 metres from C. B is 4 metres from C. Calculate whether the wall is perpendicular to the ground. Justify your answer.]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "pythagoras", "right_angle", "gaelic"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Tha cnap concrait ann an cruth pioramaid mhòr le pioramaid bheag air a thoirt às. Tha bonn ceàrnagach aig a' phiarmaid mhòr de dh'fhaid 90 ceudameatairean. Tha bonn ceàrnagach aig a' phiarmaid bheag de dh'fhaid 40 ceudameatairean agus àirde de 48 ceudameatair. Tha an cnap concrait 60 ceudameatairean a dh'àirde. Obraich a-mach tomhas-lìonaidh a' chnap concrait. [A concrete block is in the shape of a large pyramid with a small pyramid cut out of it. The large pyramid has a square base of side 90 cm. The small pyramid has a square base of side 40 cm and height 48 cm. The concrete block is 60 cm high. Calculate the volume of the concrete block.]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "volume", "pyramid", "gaelic"]
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "[Expression simplification question involving algebra]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "algebra", "simplification", "gaelic"]
+                },
+                {
+                  "question_number": "11",
+                  "question_text": "Tha cloc àrd aig Anna anns an taigh aice. Tha àirde bhon làr aig spòg bheag a' chloc, ann an ceudameatairean, air innse le h = 20 cos x° + 147 far as e x° an ceàrn a tha an spòg bheag air dol mun cuairt bho 12 uairean. Obraich a-mach a' chiad dà luach de x dha bheil gob na spòig bhig 150 ceudameatair os cionn an làir. [Anna has a tall clock in her house. The height from the floor of the small hand of the clock, in centimetres, is given by h = 20 cos x° + 147 where x° is the angle the small hand has turned from 12 o'clock. Calculate the first two values of x for which the tip of the small hand is 150 cm above the floor.]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "trigonometry", "cosine", "gaelic"]
+                },
+                {
+                  "question_number": "12",
+                  "question_text": "Simplic x²-16/x²+x-20. [Simplify (x²-16)/(x²+x-20).]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "simplification", "rational_expression", "gaelic"]
+                },
+                {
+                  "question_number": "13",
+                  "question_text": "Simplic 2sin²x°+2cos²x°. Seall an obair agad. [Simplify 2sin²x°+2cos²x°. Show your working.]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "trigonometry", "identity", "gaelic"]
+                },
+                {
+                  "question_number": "14",
+                  "question_text": "Tha aonad stòraidh, a tha ann an cruth ciùbaid, air a shealltainn. Tha e (x + 7) meatairean a dh'fhaid, x meatairean de leud agus 2 mheatair a dh'àirde. Is e tomhas-lìonaidh an aonaid seo 45 meatairean ciùbach. (a) Seall gu bheil 2x²+14x-45=0. (b) Obraich a-mach x, leud an aonaid stòraidh. Sgrìobh do fhreagairt ceart gu 1 fhìgear brìgheil. [A storage unit, which is in the shape of a cuboid, is shown. It is (x+7) metres long, x metres wide and 2 metres high. The volume of this unit is 45 cubic metres. (a) Show that 2x²+14x-45=0. (b) Calculate x, the width of the storage unit. Write your answer correct to 1 significant figure.]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "volume", "quadratic", "gaelic"]
+                },
+                {
+                  "question_number": "15",
+                  "question_text": "Anns an diagram: Tha AC ceart-cheàrnach do BC, AB = 18 ceudameatairean, BD = 6 ceudameatairean, BC = 8 ceudameatairean. Is e farsaingeachd triantain ADE 160 ceudameatair ceàrnagach. Obraich a-mach faid AE. [In the diagram: AC is perpendicular to BC, AB = 18 cm, BD = 6 cm, BC = 8 cm. The area of triangle ADE is 160 cm². Calculate the length AE.]",
+                  "question_type": "calculation",
+                  "tags": ["mathematics", "area", "triangle", "gaelic"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Philosophy",
+      "subject_code": "PHI",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "23 May 2023",
+          "time": "9:00 AM - 11:20 AM",
+          "duration_minutes": 140,
+          "instructions": "Total marks - 80. SECTION 1 - ARGUMENTS IN ACTION - 20 marks Attempt ALL questions. SECTION 2 - KNOWLEDGE AND DOUBT - 30 marks Attempt questions 2(a) and 2(b) then answer EITHER questions 3(a) - 3(d) OR questions 4(a) - 4(d). SECTION 3 - MORAL PHILOSOPHY - 30 marks Attempt ALL questions. Write your answers clearly in the spaces provided in this booklet. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give this booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "section_title": "Arguments in Action",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "(a) Which one of the following has a truth value? Tick (✓) the correct box: A question, A command, A statement, An exclamation. (b) Read the following passage: 'Do you really want to go to that concert? What a rubbish band! They don't play real music. Anyone can manufacture music on a computer. Think about it, for goodness' sake! Use your brain! You should only go to see bands who have genuine musical talent.' Tick (✓) the statements from the above passage. (c) Read the following conversation: [Dialogue]. Does the above conversation contain an argument in the philosophical sense? Explain your answer. (d) What is the conclusion of each of the arguments below? (i) I want to pass my driving test, therefore I have to work hard and practise every day. Practice will help me to pass. (ii) You'll have to go to college. Either you go to college or you find a job, and you can't find a job. (iii) Everyone who lives in Scotland speaks Gaelic. George lives in Scotland and so obviously George speaks Gaelic. (e) State three things you would do to put an argument into standard form. (f) Put the argument below into standard form. Surely it's obvious that good health depends on eating well, which requires enough money to buy fruit and vegetables. So good health requires enough money to buy fruit and vegetables. (g) (i) What is a valid argument? (ii) Read the following argument: If the harvest is good then the price of apples falls. Since the price of apples has fallen, the harvest must have been good. Explain why the above argument is invalid. You must refer to the argument in your answer. (h) Explain the fallacy of an illegitimate appeal to authority. (i) Give an example of an argument that contains an illegitimate appeal to authority.",
+                  "question_type": "short_answer",
+                  "tags": ["philosophy", "logic", "arguments", "validity", "fallacies"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "section_title": "Knowledge and Doubt",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "2",
+                  "question_text": "(a) (i) State the three conditions of the tripartite theory of knowledge. (ii) Explain how these conditions allow us to establish whether we do or do not have knowledge. (b) Explain what is meant by the term 'innate idea'.",
+                  "question_type": "short_answer",
+                  "tags": ["philosophy", "knowledge", "tripartite_theory", "innate_ideas"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "DESCARTES - (a) Explain Descartes' Method of Doubt. In your answer you must include: a brief description of Descartes' aims; a detailed explanation of each of the arguments Descartes uses in his method of doubt: the senses argument, the dreaming argument, and the deceiving God argument; a brief description of the role of the malicious demon. (b) Explain at least two criticisms of Descartes' method of doubt. You may choose to criticise Descartes' arguments and/or make general comments about the strengths and/or weaknesses of his method of doubt. (c) Describe Descartes' Cogito. (d) Does Descartes succeed in establishing his Cogito as certain knowledge? Give reasons for your answer.",
+                  "question_type": "essay",
+                  "tags": ["philosophy", "descartes", "method_of_doubt", "cogito"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "HUME - (a) Explain Hume's theory of knowledge. In your answer you must include: a brief description of impressions and ideas; a brief description of how we acquire complex ideas; a detailed explanation of the arguments Hume uses to support his copy principle: that all ideas can be traced back to impressions; and that if there is no impression then there cannot be a corresponding idea. (b) Hume uses the missing shade of blue as a counter-example to his theory of knowledge. Explain the missing shade of blue. (c) Do you think the missing shade of blue is a problem for Hume's theory of knowledge? Give reasons for your answer. (d) Explain at least two criticisms of Hume's theory of knowledge. You may choose to criticise Hume's arguments and/or make general comments about the strengths and/or weaknesses of his theory of knowledge.",
+                  "question_type": "essay",
+                  "tags": ["philosophy", "hume", "empiricism", "copy_principle"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "3",
+              "section_title": "Moral Philosophy",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "5",
+                  "question_text": "(a) Describe the three key components of the greatest happiness principle. (b) Explain three common criticisms of Utilitarianism. (c) You have studied a moral theory other than Utilitarianism. Describe the key features of your other moral theory. (d) Explain two common criticisms of your other moral theory. (e) Read the following scenario. In a shop you are accidentally given an extra £10 note in your change. You are considering whether you ought to return the extra £10. (i) A Utilitarian would advise you to return the extra £10. Explain why they would give you this advice. (ii) A follower of your other moral theory would advise you to return the extra £10. Explain why they would give you this advice. (iii) Which moral theory offers the most convincing reasons for returning the extra £10? Explain your answer.",
+                  "question_type": "essay",
+                  "tags": ["philosophy", "morality", "utilitarianism", "ethics"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Sociology",
+      "subject_code": "SOC",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "22 May 2023",
+          "time": "1:00 PM - 2:30 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 50. Attempt ALL questions. Write your answers clearly in the answer booklet provided. In the answer booklet you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give your answer booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Human society: (a) Describe two features of the sociological approach to understanding human society. (b) Explain one advantage and one disadvantage of official statistics. (c) Describe two features of a questionnaire. (d) Explain one advantage and one disadvantage of non-participant observation. (e) Describe two differences between structural and action perspectives. (f) Use the action perspective to explain relationships among individuals, groups and institutions in society.",
+                  "question_type": "essay",
+                  "tags": ["sociology", "human_society", "research_methods", "perspectives"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Culture and identity: (a) Explain two ways that agents of secondary socialisation can influence human behaviour. (b) For a subculture you have studied: (i) explain two main features of this subculture (ii) describe one way in which this subculture differs from mainstream society. (c) Explain what sociologists mean by the term identity.",
+                  "question_type": "essay",
+                  "tags": ["sociology", "culture", "identity", "socialisation", "subculture"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Spanish Writing",
+      "subject_code": "SPA-W",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "28 April 2023",
+          "time": "1:00 PM - 2:30 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 20. Write your answer clearly, in Spanish, in the space provided in this booklet. You may use a Spanish dictionary. Additional space for answers is provided at the end of this booklet. Use blue or black ink. There is a separate question and answer booklet for Reading. You must complete your answers for Reading in the question and answer booklet for Reading. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "You are preparing an application for the job advertised below and you write an e-mail in Spanish to the company. [Job advertisement for a pool assistant at Hotel Reyesol in Fuengirola]. To help you to write your e-mail, you have been given the following checklist. You must include all of these points: personal details (name, age, where you live), school/college/education experience until now, skills/interests you have which make you right for the job, related work experience, why you want to work in Spain, questions you want to ask about the job. Use all of the above to help you write the e-mail in Spanish. The e-mail should be approximately 120-150 words. You may use a Spanish dictionary.",
+                  "question_type": "essay",
+                  "tags": ["spanish", "writing", "application"],
+                  "target_language": "Spanish"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Urdu Reading",
+      "subject_code": "URD-R",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "4 May 2023",
+          "time": "1:15 PM - 2:45 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 30. Attempt ALL questions. Write your answers clearly, in English, in the spaces provided in this booklet. You may use an Urdu dictionary. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. There is a separate question and answer booklet for Writing. You must complete your answer for Writing in the question and answer booklet for Writing. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Text 1",
+                  "question_text": "This article discusses the power of people in society. [Text in Urdu about citizen responsibilities]. (a) What does the first paragraph say? Complete the following sentence. (b) The article gives some advice. (i) What is the advice? State two things. (ii) What is the benefit of this advice? (c) What responsibilities do citizens have? State any three things. (d) What steps has the government taken? State any two things.",
+                  "question_type": "translation",
+                  "tags": ["urdu", "reading", "society", "citizenship"],
+                  "source_text": {
+                    "canonical": "عوام اپنے کلم یک قسمت خود بدلے ہیں رہنا نہیں۔ کسی بھی ملک کار ہنما اپنے ملک میں ترقی اور اچھی تبدیلی ایکالہیں اسکتا جب تک ملک میں رہنے والے لوگ خود کو نہیں بدلے۔ ہم یہ مشورہ دیتے ہیں کہ پہلے اپنے آپ کو بہتر بنائیں اور پھر دوسرے لوگوں کو ایکارک نے کے لئے کہیں۔ جب ہم ایکارکںی گے تو ہم اپنی آنے والی اسلوں کو بہتر مستقبل دے سکھیں گے۔ ملک کے شہری ہونے کی حیثیت سے ہماری پکھے خاص ذہم دار یاں ہیں: لوگوں کو تعلیم کی اہمیت بتائیں، لوگوں کو صحت مندر رہنے کے اصولوں کے بارے میں بتائیں، احول کو بہتر بنانے کے لئے سزکوں اور گلیوں کو صاف رکھیں، آلو دگی کم کرنے کے لئے زیادہ تر پہل یا سائیکل پر سفر کریں، پانی اور بجلی کو احتیاط سے استعمال کریں۔ حکومت نے آب لوگوں کو معلومات دینے کے لئے اخبار میں اشتبار دینے ہیں اور جولگ اچھی طرح پڑھ نہیں سکتے اُن کے لیے پیغام ریکارڈ کیے ہیں اور کچھ وڈیو فامیں بھی بنائی ہیں۔",
+                    "language": "Urdu",
+                    "script": "Arabic"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 2",
+                  "question_text": "Read this extract from Adam's blog about his holiday. [Text in Urdu about a trip to Pakistan]. (a) Why did Adam want to visit the northern areas of Pakistan? State two things. (b) Adam discusses his parents. (i) Why was his mother worried? (ii) What was his father's opinion? State two things. (c) What arrangements did Adam's uncle make? (d) What did they particularly enjoy about the trip? State two things. (e) Adam's friends made a comment. What did they say? Complete the following sentence.",
+                  "question_type": "translation",
+                  "tags": ["urdu", "reading", "travel", "pakistan"],
+                  "source_text": {
+                    "canonical": "ہم پانچ دوست مل کر پاکستان کے شہانی عالقوں کی سیر کرنا چاہتے تھے۔ کیونکہ ایک تو ہم نے شہانی عالقوں کی تارخی کے بارے میں دستاویزی مفل دیکھی تھی جو ہمیں بہت پسند آئی تھی۔ اور دوسرا ہیہ کہ ہم نے ان عالقوں کی قدرتی خوبصورتی کی بہت تعریف نئیں تھی۔ میری والدہ میرے اس فیصلے سے کچھ فکر مند ھتھیں ان کا خیال ھتا کہ میں ابھی کچھ الپرواہ اور غیر زہمدہ دار ہوں۔ لیکن میرے والدے میرے اہمروپور ساتھ دیا اور کہا پڑیوں کوزندگی میں اپنے لئے فیصلے کرنے کی اجازت دینی چاہیئے تا کہ ان میں خود اختہادی آئے۔ اور دوسرا ہیہ کہ کئی طرح کے تجربات کرنے سے آپ بہت کچھ سکھتے ہیں۔ ہم سب سے پہلے میرے اموسں کے گھر اسالم آ باد گئے۔ وہاں سے اموسں جان نے مختلف جگہوں کی سیر کے لئے ڈرائیور کے ساتھ گاڑی کا انتظام کر دیا اور دوسرا ہمارے لئے مختلف شہروں میں رہائش کا انتظام بھی کیا۔ مری میں ہم نے خاص طور پر ہاتھ سے بئی ہوئی چیزوں کی مناشئ دیکھی اور ایسٹ آ باد کے پہاروں پر چڑھے جس سے ہم نے بہت لطف آٹھایا۔ میرے دوستوں نے کہا ہمیں مہمان نوازی کا ایسا تجربہ حاصل ہوا ہے جو کبھی نہیں بھول سکتے۔",
+                    "language": "Urdu",
+                    "script": "Arabic"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 3",
+                  "question_text": "Hira writes about an event that takes place every year at her school. [Text in Urdu about an international cultures day]. (a) What is different about Hira's school? State two things. (b) Why does the school celebrate an international cultures day? (c) In what ways does Hira think she will benefit from this event? State any two things. (d) What new competition has been launched in the school this year. (i) What does it involve? (ii) What are the themes of the competition? State two things. (iii) What are the prizes for winners? State two things.",
+                  "question_type": "translation",
+                  "tags": ["urdu", "reading", "school", "culture"],
+                  "source_text": {
+                    "canonical": "ھجے اپنا سکول، بہت پسند ہے کیونکہ یہاں ذینا کے مختلف مماک کے پڑھتے ہیں۔ ہمارے سکول میں کئی ز با میں پڑھائی جاتی ہیں۔ ہم ہر سال اپنے سکول میں یہن اال قوامی اظفوقں کا دن مناتے ہیں تا کہ چوں کی مختلف ز با میں سکھتے ہیں دےچیسی ہڑھے۔ میرے خیال میں ایک سے زیادہ ز با میں سکھتے کے بہت فائدے ہیں۔ میں زیادہ لوگوں کے ساتھ بات کر سکتی ہوں، دو ستی کار شئہ مضبوط ہو گا اور مجھے اچھی ملازمت حاصل کرنے میں مدد بھی مل سکتی ہے۔ اس سال پہلی بار ہم نے اس پر و گرام میں مختلف زباون میں ویڈیو فلم تیار کرنے کا مقابلہ رکھا ہے۔ اور شہر کے مختلف سکولوں کے طالب عملوں کو شاں ہونے کو دعوت دی ہے۔ فلم کے عنوان یہ رکھے گئے ہیں۔ 'مختلف ملکوں میں نو جوا نوں کی سکول کی زندگی' اور یا 'نوجوان اپنا فارغ وقت کس طرح گزارتے ہیں؟' مقاہلے ہیں ہائی سکول کے طالب علم حصہ لے سکتے ہیں۔ مقابلہ پیچنے والے پڑھن کو اُن کی پسند کے ریشورینٹ میں کھانا کھلا یا جائے گا اور اُن کی فلم ویب سائٹ پر لگائی جائے گی۔",
+                    "language": "Urdu",
+                    "script": "Arabic"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Urdu Writing",
+      "subject_code": "URD-W",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "4 May 2023",
+          "time": "1:15 PM - 2:45 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 20. Write your answer clearly, in Urdu, in the space provided in this booklet. You may use an Urdu dictionary. Additional space for answers is provided at the end of this booklet. Use blue or black ink. There is a separate question and answer booklet for Reading. You must complete your answers for Reading in the question and answer booklet for Reading. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "You are preparing an application for the job advertised below and you write an e-mail in Urdu to the company. [Job advertisement for a hostel assistant]. To help you to write your e-mail, you have been given the following checklist of information to give about yourself and to ask about the job. You must include all these points: personal details (name, age, where you live), school/college/education experience until now, skills/interests you have which make you right for the job, related work experience, what role you can play in running the hostel, your experience of organising activities for young people. Use all of the above to help you write the e-mail in Urdu. The e-mail should be approximately 120-150 words. You may use an Urdu dictionary.",
+                  "question_type": "essay",
+                  "tags": ["urdu", "writing", "application"],
+                  "target_language": "Urdu"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": null,
+  "report": null
+}

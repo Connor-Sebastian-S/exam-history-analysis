@@ -1,0 +1,1209 @@
+{
+  "document_metadata": {
+    "document_id": "SQA_N5_2024",
+    "year": 2024,
+    "title": "National 5 Examinations",
+    "publisher": "Scottish Qualifications Authority",
+    "publication_date": "2024",
+    "price": null,
+    "total_pages": 307,
+    "total_candidates": null,
+    "total_schools": null,
+    "total_papers_taken": null,
+    "state_aided": null
+  },
+  "subjects": [
+    {
+      "subject_name": "Art and Design",
+      "subject_code": "ART",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "28 May 2024",
+          "time": "12:30 PM - 2:00 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 50. SECTION 1 - EXPRESSIVE ART STUDIES - 25 marks Attempt Question 1 and ONE other question. SECTION 2 - DESIGN STUDIES - 25 marks Attempt Question 7 and ONE other question. Write your answers clearly in the answer booklet provided. In the answer booklet you must clearly identify the question number you are attempting. You may use sketches to illustrate your answers. Use blue or black ink. Before leaving the examination room you must give your answer booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "section_title": "EXPRESSIVE ART STUDIES",
+              "min_questions_to_attempt": 2,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Identify two artworks by different artists that you have studied. These should be based on similar subject matter and/or the same theme. (a) With reference to these two selected artworks, comment on: composition/arrangement, colour, mood and atmosphere. Which of the two artworks do you find most appealing? Give two justified reasons. (b) Select one artist from part (a). Identify two influences on this artist and describe how these influences can be seen in any of their work.",
+                  "question_type": "essay",
+                  "tags": ["art", "analysis", "comparison"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Comment on composition/arrangement, colour, mood and atmosphere. Which is most appealing? Give two reasons." },
+                    { "subpart_id": "b", "text": "Select one artist, identify two influences and describe how they appear in their work." }
+                  ]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Comment on this painting [A Sunny Day in Winter (1889) by Fritz Müller-Landeck], referring to: line, colour, media handling and/or techniques. What is your opinion on the mood and atmosphere of this painting? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["art", "painting", "analysis"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Comment on this photograph [An Eye on the Street, Glasgow (1968) by David Peat], referring to: subject matter, composition, tone. What does this photograph communicate to you? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["art", "photography", "analysis"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Comment on this painting [Red Table (2021) by Morag Stevenson], referring to: composition, pattern, colour. What is your opinion on the choice of subject matter used in this painting? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["art", "painting", "analysis"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Comment on this painting [Geraniums (2018) by Ruth Murray], referring to: subject matter, colour, line. What is your opinion on the visual impact of this painting? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["art", "painting", "analysis"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Comment on this sculpture [Gay Liberation (1980) by George Segal], referring to: subject matter, materials and/or techniques, pose and facial expression. What is your opinion on the success of this sculpture? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["art", "sculpture", "analysis"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "section_title": "DESIGN STUDIES",
+              "min_questions_to_attempt": 2,
+              "questions": [
+                {
+                  "question_number": "7",
+                  "question_text": "Identify two designs by different designers that you have studied who have worked in the same design area. (a) With reference to these two selected designs, comment on: function, materials and/or techniques, visual impact. Which of the two designs is most successful? Give two justified reasons. (b) Select one designer from part (a). Identify two influences on this designer and describe how these influences can be seen in any of their work.",
+                  "question_type": "essay",
+                  "tags": ["design", "analysis", "comparison"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Comment on this book cover design [Cogheart book cover (2016) by Becca Stadtlander], referring to: imagery, lettering, layout. What is your opinion on who might be the target audience for this book cover? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["design", "book_cover", "graphic_design"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Comment on this scooter design [Electric Scooter (2021) by Vespa], referring to: fitness for purpose, style, materials. What is your opinion on who might be the target market for this scooter? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["design", "product_design", "transport"]
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "Comment on this hotel design [Morpheus Hotel, Macau (2018) by Zaha Hadid Architects], referring to: sources of inspiration, materials and/or techniques, form. What is your opinion on the visual impact of this hotel? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["design", "architecture", "hotel"]
+                },
+                {
+                  "question_number": "11",
+                  "question_text": "Comment on this necklace design, referring to: sources of inspiration, materials and/or techniques, colour. What is your opinion on the wearability of this necklace? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["design", "jewellery", "fashion"]
+                },
+                {
+                  "question_number": "12",
+                  "question_text": "Comment on this one-piece suit [Himalayan Suit (2011) by The North Face], referring to: wearability, materials, target market. What is your opinion on the effectiveness of this one-piece suit? Give two justified reasons.",
+                  "question_type": "essay",
+                  "tags": ["design", "fashion", "outdoor"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Care",
+      "subject_code": "CAR",
+      "subject_category": "Vocational",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "2 May 2024",
+          "time": "9:00 AM - 10:10 AM",
+          "duration_minutes": 70,
+          "instructions": "Total marks - 40. SECTION 1 - HUMAN DEVELOPMENT AND BEHAVIOUR - 10 marks Attempt ALL questions. SECTION 2 - SOCIAL INFLUENCES - 10 marks Attempt ALL questions. SECTION 3 - VALUES AND PRINCIPLES - 20 marks Attempt ALL questions. Write your answers clearly in the answer booklet provided. In the answer booklet you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give your answer booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "section_title": "HUMAN DEVELOPMENT AND BEHAVIOUR",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Describe one social need of a 3-year-old child.",
+                  "question_type": "short_answer",
+                  "tags": ["care", "child_development", "social_needs"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Describe one feature of human development of a 14-year-old adolescent.",
+                  "question_type": "short_answer",
+                  "tags": ["care", "adolescent_development"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Describe one key concept from the psychodynamic approach.",
+                  "question_type": "short_answer",
+                  "tags": ["care", "psychodynamic"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Explain why it is important for care workers to have an understanding of nature/nurture.",
+                  "question_type": "short_answer",
+                  "tags": ["care", "nature_nurture"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "section_title": "SOCIAL INFLUENCES",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "5",
+                  "question_text": "Describe the process of socialisation.",
+                  "question_type": "short_answer",
+                  "tags": ["care", "socialisation"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Describe the social influences of mass media and peer groups.",
+                  "question_type": "short_answer",
+                  "tags": ["care", "social_influences", "mass_media", "peer_groups"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Read the following case study and answer the question below. Peter is a 55-year-old married man with 3 teenage children. He is a delivery driver. He has recently been diagnosed with early onset dementia after concerns from his wife and family that he was becoming very forgetful and getting lost while on his usual delivery route. Explain the possible effects of discrimination on Peter's life chances following his dementia diagnosis.",
+                  "question_type": "short_answer",
+                  "tags": ["care", "discrimination", "dementia", "case_study"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "3",
+              "section_title": "VALUES AND PRINCIPLES",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "8",
+                  "question_text": "(a) Describe the 'monitor and evaluate' stage of the care planning process. (b) Explain the importance of the 'monitor and evaluate' stage to a service user's care.",
+                  "question_type": "short_answer",
+                  "tags": ["care", "care_planning", "monitor_evaluate"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Describe the 'monitor and evaluate' stage." },
+                    { "subpart_id": "b", "text": "Explain its importance to a service user's care." }
+                  ]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Describe the principle 'dignity and respect' from the health and social care standards.",
+                  "question_type": "short_answer",
+                  "tags": ["care", "dignity_and_respect", "standards"]
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "Read the following case study and answer the question below. Yusuf is 32-years-old and has Down's Syndrome. He lives in his own flat and currently requires help with personal care at home, following a hospital operation. Explain how the principle of 'dignity and respect' could be applied by a homecare support worker for Yusuf.",
+                  "question_type": "short_answer",
+                  "tags": ["care", "dignity_and_respect", "case_study"]
+                },
+                {
+                  "question_number": "11",
+                  "question_text": "Describe the 'organisational' feature of a positive care environment.",
+                  "question_type": "short_answer",
+                  "tags": ["care", "positive_care_environment", "organisational"]
+                },
+                {
+                  "question_number": "12",
+                  "question_text": "Describe the term 'voluntary care sector'.",
+                  "question_type": "short_answer",
+                  "tags": ["care", "voluntary_sector"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Computing Science",
+      "subject_code": "CPS",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "2023-24 session",
+          "time": "6 hours total",
+          "duration_minutes": 360,
+          "instructions": "This assignment has 40 marks out of a total of 120 marks available for the course assessment. This is one of two course assessment components. The other component is a question paper. Candidates have 6 hours to carry out the assignment, starting at an appropriate point in the course, after all content has been delivered. It is not anticipated that this is a continuous 6-hour session, although it can be, but conducted over several shorter sessions. This is at your discretion. Candidates must complete task 1 (software design and development) and either task 2 (database design and development) or task 3 (web design and development).",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Task 1",
+                  "question_text": "Software design and development (25 marks). Part A: Complete the analysis by identifying the input(s) and process(es). Design the code that will use a running total to add up the duration of all songs and tell the DJ when they have selected enough songs to complete the training session. Part B: Using the program design provided, complete the test table. Implement the program in a language of your choice. Evaluate your program by commenting on efficient use of programming constructs and robustness.",
+                  "question_type": "essay",
+                  "tags": ["computing", "programming", "software_design", "testing"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Complete analysis: identify inputs and processes." },
+                    { "subpart_id": "b", "text": "Design the code using a flowchart, structure diagram or pseudocode." },
+                    { "subpart_id": "c", "text": "Complete the test table with expected output." },
+                    { "subpart_id": "d", "text": "Implement the program in a language of your choice. Print evidence of program code." },
+                    { "subpart_id": "e", "text": "Evaluate your program on efficient use of programming constructs and robustness." }
+                  ]
+                },
+                {
+                  "question_number": "Task 2",
+                  "question_text": "Database design and development (15 marks). Part A: Complete the analysis of the inputs and the data dictionary for the attributes: length, diet, period. Part B: Implement SQL statements to add a new fossil discovery, display names of dinosaurs whose fossils were discovered after 1980 in the USA, update the length and diet of Aardonyx. Test an SQL statement and state two reasons why it does not produce the expected output.",
+                  "question_type": "essay",
+                  "tags": ["computing", "database", "SQL", "data_dictionary"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Complete the analysis of inputs and data dictionary." },
+                    { "subpart_id": "b", "text": "Implement SQL statements for insert, select, and update." },
+                    { "subpart_id": "c", "text": "Test a given SQL statement and state two reasons why it does not produce expected output." }
+                  ]
+                },
+                {
+                  "question_number": "Task 3",
+                  "question_text": "Web design and development (15 marks). Part A: Create two functional requirements for the janPromotion page. Part B: Implement the web page design using HTML and CSS, add a video, update styles. Describe two tests that could be performed on the website. Evaluate the fitness for purpose of the completed janPromotion web page.",
+                  "question_type": "essay",
+                  "tags": ["computing", "web_design", "HTML", "CSS", "testing"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Create two functional requirements." },
+                    { "subpart_id": "b", "text": "Implement the web page design." },
+                    { "subpart_id": "c", "text": "Add a video clip." },
+                    { "subpart_id": "d", "text": "Edit the code to update appearance." },
+                    { "subpart_id": "e", "text": "Describe two tests that could be performed." },
+                    { "subpart_id": "f", "text": "Evaluate the fitness for purpose of the completed web page." }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Eachdraidh (History) - Gaelic Medium",
+      "subject_code": "HIS-G",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "21 May 2024",
+          "time": "1:00 PM – 3:20 PM",
+          "duration_minutes": 140,
+          "instructions": "Total marks - 80. ROINN 1 — CO-THEACSAICHEAN: ALBA — 26 comharran Feuch AON phàirt. ROINN 2 — CO-THEACSAICHEAN: BREATAINN — 29 comharran Feuch AON phàirt. ROINN 3 — CO-THEACSAICHEAN: AN ROINN EÒRPA AGUS AN SAOGHAL — 25 comharran Feuch AON phàirt. Sgrìobh do fhreagairtean gu soilleir ann an leabhran nam freagairtean. Ann an leabhran nam freagairtean, feumaidh tu àireamh na ceiste a tha thu a' freagairt a chomharrachadh gu soilleir. Cleachd inc gorm no dubh. Mus fàg thu seòmar na deuchainne feumaidh tu leabhran nam freagairtean a thoirt don Fhreiceadan; mura dèan thu sin, dh'fhaodadh tu na comharran gu lèir airson a' phàipeir seo a chall.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "section_title": "CO-THEACSAICHEAN: ALBA",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1-4",
+                  "question_text": "Pàirt A — Cogaidhean na Saorsa, 1286–1328. Feuch na ceithir ceistean a leanas a' cleachdadh d' fhiosrachadh fhèin agus fiosrachadh às na stòran far a bheil sin iomchaidh. 1. Dè cho slàn 's a tha Stòr A a' mìneachadh duilgheadas a' cho-arbais às dèidh bàs Rìgh Alasdair III? 2. Dèan measadh air dè cho feumail 's a tha Stòr B mar fhianais air an smachd a chuir Eideard I air Alba ann an 1296. 3. Mìnich na h-adhbharan airson gun do bhuannaich na h-Albannaich Blàr Drochaid Shruighlea ann an 1297. 4. Dè an ìre chun am b' e buaidh Bhrus aig Allt a' Bhonnaich am prìomh adhbhar airson a shoirbheachas ann a bhith a' faighinn neo-eisimeileachd ro 1328?",
+                  "question_type": "essay",
+                  "tags": ["history", "scottish_independence", "sources"]
+                },
+                {
+                  "question_number": "5-8",
+                  "question_text": "Pàirt B — Màiri Banrigh na h-Alba agus an t-Ath-leasachadh, 1542–1587. 5. Dè cho slàn 's a tha Stòr A a' toirt cunntas air fàilligeadh nan oidhirpean gus an Eaglais Chaitligeach ath-leasachadh? 6. Dèan measadh air dè cho feumail 's a tha Stòr B mar fhianais air fàs Pròstanachd ann an Alba. 7. Mìnich na h-adhbharan gum b' e pòsaidhean Màiri a dh'adhbhraich na duilgheadasan aice ann a bhith a' riaghladh na h-Alba. 8. Dè cho cudromach 's a bha e gun robh Màiri an sàs ann an cuilbheartan Caitligeach mar adhbhar gun deach a cur fo chasaid agus a cur gu bàs ann an 1587?",
+                  "question_type": "essay",
+                  "tags": ["history", "mary_queen_of_scots", "reformation"]
+                },
+                {
+                  "question_number": "9-12",
+                  "question_text": "Pàirt C — Cùmhnant an Aonaidh, 1689–1715. 9. Dè cho slàn 's a tha Stòr A a' toirt cunntas air Sgeama Darien? 10. Dèan measadh air dè cho feumail 's a tha Stòr B mar fhianais air an adhbhar a thug cuid de dh'Albannaich taic don Aonadh. 11. Mìnich na h-adhbharan airson gun do ghabh na h-Albannaich ri Cùmhnant an Aonaidh. 12. Dè an ìre chun am b' e creideamh an t-adhbhar bu chudromaiche airson ar-a-mach nan Seumasach ann an 1715?",
+                  "question_type": "essay",
+                  "tags": ["history", "union_1707", "jacobites"]
+                },
+                {
+                  "question_number": "13-16",
+                  "question_text": "Pàirt D — Imrich agus Ìmpireachd, 1830–1939. 13. Dè cho slàn 's a tha Stòr A a' toirt cunntas air pàtranan tuineachaidh airson in-imrichean ann an Alba, suas gu 1939? 14. Dèan measadh air dè cho feumail 's a tha Stòr B mar fhianais air cho cudromach 's a bha creideamh don choimhearsnachd Èireannaich ann an Alba. 15. Mìnich na h-adhbharan airson gun robh Albannaich airson eilthireachd a dhèanamh gu dùthchannan ùra eadar 1830 agus 1939. 16. Dè an ìre chun am b' e an t-àite aca ann am poilitigs a' bhuaidh a bu chudromaiche a bh' aig Albannaich thall thairis?",
+                  "question_type": "essay",
+                  "tags": ["history", "emigration", "empire", "irish_immigration"]
+                },
+                {
+                  "question_number": "17-20",
+                  "question_text": "Pàirt E — Linn a' Chiad Chogaidh Mhòir, 1900–1928. 17. Dè cho slàn 's a tha Stòr A a' mìneachadh cleachdadh teicneòlais air an Aghaidh an Iar, 1914–1918? 18. Dèan measadh air dè cho feumail 's a tha Stòr B mar fhianais air cuingealachdan Achd Dìon na Rìoghachd. 19. Mìnich na h-adhbharan a thug a' Chiad Chogadh Mòr buaidh air iasgach agus àiteachas, 1914–1928. 20. Dè an ìre chun am b' e iomairt nan suffragists am prìomh adhbhar a bhuannaich cuid de bhoireannaich a' bhòt ann an 1918?",
+                  "question_type": "essay",
+                  "tags": ["history", "ww1", "technology", "suffrage"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "section_title": "CO-THEACSAICHEAN: BREATAINN",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "21-25",
+                  "question_text": "Pàirt A — Cruthachadh nan Rìoghachdan Meadhan-aoise, 1066–1406. 21. Thoir cunntas air daingneachadh cumhachd Uilleim às dèidh 1066. 22. Dè cho cudromach 's a bha an dòigh a làimhsich Eanraig II a mhic mar adhbhar airson an Ar-a-mach Mhòir, 1173–1174? 23. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu thrioblaidean Eanraig II nuair a chaidh e na rìgh. 24. Mìnich na h-adhbharan a bha creideamh cudromach do daoine anns na meadhan aoisean. 25. Dè cho slàn 's a tha Stòr C a' toirt cunntas air fàs bhailtean agus malairt anns na meadhan-aoisean?",
+                  "question_type": "essay",
+                  "tags": ["history", "medieval", "norman_conquest", "henry_ii"]
+                },
+                {
+                  "question_number": "26-30",
+                  "question_text": "Pàirt B — Cogadh nan Trì Rìoghachdan, 1603–1651. 26. Thoir cunntas air Còir Naomh Rìghrean. 27. Dè cho cudromach 's a bha poileasaidh cèin mar adhbhar airson nan duilgheadasan anns na bliadhnaichean tràtha de riaghladh Theàrlaich I, 1625–1629? 28. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu chrùnadh Theàrlaich I. 29. Mìnich na h-adhbharan a bha daoine an aghaidh dòighean togail-airgid Theàrlaich I às dèidh 1629. 30. Dè cho slàn 's a tha Stòr C a' toirt cunntas air Blàr Naseby agus an t-Arm Modail Ùr?",
+                  "question_type": "essay",
+                  "tags": ["history", "british_civil_wars", "charles_i", "divine_right"]
+                },
+                {
+                  "question_number": "31-35",
+                  "question_text": "Pàirt C — Malairt Atlantaigeach nan Tràillean, 1770–1807. 31. Thoir cunntas air ìrean na malairt thriantanach. 32. Dè an ìre chun am b' e fàs ann an togail-bhàtaichean a' phrìomh bhuaidh a bha aig malairt nan tràillean air eaconamaidh Bhreatainn? 33. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu bhuaidh malairt nan tràillean air eileanan a' Charibbean. 34. Mìnich na h-adhbharan airson gun robh suidheachadh beatha agus obrach air na planntachasan duilich do mhuinntir Afraganach a bha nan tràillean. 35. Dè cho slàn 's a tha Stòr C a' toirt cunntas air na dòighean a chleachd an fheadhainn a chuir às do thràilleachd?",
+                  "question_type": "essay",
+                  "tags": ["history", "atlantic_slave_trade", "abolition"]
+                },
+                {
+                  "question_number": "36-40",
+                  "question_text": "Pàirt D — Breatainn ag atharrachadh, 1760–1914. 36. Thoir cunntas air na leasachaidhean air slàinte ann am Breatainn ro 1914. 37. Dè an ìre chun am b' e laghan ùra am prìomh adhbhar gun tàinig piseach air suidheachadh obrach nam mèinnean guail ro 1914? 38. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu na leasachaidhean a rinneadh air suidheachaidhean obrach ann am factaraidhean aodaich. 39. Mìnich na h-adhbharan a thug leasachadh rathaidean-iarainn buaidh air a' chomann-shòisealta agus an eaconamaidh. 40. Dè cho slàn 's a tha Stòr C a' toirt cunntas air na thachair aig Peterloo?",
+                  "question_type": "essay",
+                  "tags": ["history", "industrial_revolution", "public_health", "railways"]
+                },
+                {
+                  "question_number": "41-45",
+                  "question_text": "Pàirt E — A' Dèanamh Breatainn Nuadh, 1880–1951. 41. Thoir cunntas air an t-siostam shaor-thoileach ann am Breatainn ro 1906. 42. Dè cho soirbheachail 's a bha na h-ath-leasachaidhean Libearalach, 1906–1914, ann a bhith a' leasachadh beatha sluagh Bhreatainn? 43. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu na buidhnean ann am Breatainn anns a' chunnart bu mhotha tuiteam ann am bochdainn. 44. Mìnich na h-adhbharan airson gun do dh'atharraich eòlas dhaoine san Dàrna Cogadh Mòr beachdan mu bhochdainn ann am Breatainn. 45. Dè cho slàn 's a tha Stòr C a' toirt cunntas air na na h-ath-leasachaidhean taigheadais a thug an Riaghaltas Làbarach a-steach ro 1951?",
+                  "question_type": "essay",
+                  "tags": ["history", "liberal_reforms", "poverty", "labour_government"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "3",
+              "section_title": "CO-THEACSAICHEAN: AN ROINN EÒRPA AGUS AN SAOGHAL",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "46-50",
+                  "question_text": "Pàirt A — A' Chrois agus an Corran: Cogaidhean na Croise, 1071–1192. 46. Thoir cunntas air cho cudromach 's a bha caistealan sna meadhan aoisean. 47. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu armachd agus dòighean-cogaidh. 48. Mìnich na h-adhbharan airson gun do shoirbhich leis a' Chiad Chogadh-croise. 49. Dè cho slàn 's a tha Stòr C a' mìneachadh nan adhbharan a chaill Luchd na Croise Blàr Hattin? 50. Dèan measadh air dè cho feumail 's a tha Stòr D mar fhianais air soirbheachas armailteach Ridseird I.",
+                  "question_type": "essay",
+                  "tags": ["history", "crusades", "saladin", "richard_i"]
+                },
+                {
+                  "question_number": "51-55",
+                  "question_text": "Pàirt B — 'Tì agus Saorsa': Ar-a-mach Ameireaga, 1774–1783. 51. Thoir cunntas air na thachair aig Pàrtaidh Teatha Bhoston. 52. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu Chìsean Townshend. 53. Mìnich na h-adhbharan airson gun robh co-fhaireachdainn aig cuid de mhuinntir Bhreatainn ri colonaich Ameireaga aig àm Cogadh na Saorsa. 54. Dè cho slàn 's a tha Stòr C a' mìneachadh nan adhbharan a bha duilgheadasan aig feachdan Ameireaga aig àm Cogadh na Saorsa? 55. Dèan measadh air dè cho feumail 's a tha Stòr D mar fhianais air buaidh gnìomhan na Frainge air Cogadh na Saorsa.",
+                  "question_type": "essay",
+                  "tags": ["history", "american_revolution", "boston_tea_party", "french_aid"]
+                },
+                {
+                  "question_number": "56-60",
+                  "question_text": "Pàirt C — SAA, 1850–1880. 56. Thoir cunntas air na duilgheadasan aig luchd-tuineachaidh a' siubhal dhan Iar. 57. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu bheatha luchd-tuineachaidh. 58. Mìnich na h-adhbharan a thòisich an Cogadh Catharra ann an Ameireaga. 59. Dè cho slàn 's a tha Stòr C a' mìneachadh nan adhbharan a thug na Còdan Dubha droch bhuaidh air beatha Ameireaganach Afraganach? 60. Dèan measadh air dè cho feumail 's a tha Stòr D mar fhianais air na h-adhbharan airson còmhstri eadar luchd-tuineachaidh agus Tùsanaich Ameireagaidh.",
+                  "question_type": "essay",
+                  "tags": ["history", "american_west", "civil_war", "black_codes", "native_americans"]
+                },
+                {
+                  "question_number": "61-65",
+                  "question_text": "Pàirt D — Hitler agus a' Ghearmailt Nadsaidheach, 1919–1939. 61. Thoir cunntas air na duilgheadasan eaconamach a bha mu choinneamh Poblachd Weimar eadar 1919 agus 1933. 62. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu chruthachadh agus feartan Poblachd Weimar. 63. Mìnich na h-adhbharan a bha Hitler agus na Nadsaidhean a' còrdadh ri mòran Ghearmailteach suas gu 1933. 64. Dè cho slàn 's a tha Stòr C a' mìneachadh nan adhbharan a b' urrainn dha na Nadsaidhean eagal a chur air mòran Ghearmailteach eadar 1933 agus 1939? 65. Dèan measadh air dè cho feumail 's a tha Stòr D mar fhianais air gluasadan òigridh agus foghlam anns a' Ghearmailt Nadsaidheach.",
+                  "question_type": "essay",
+                  "tags": ["history", "weimar_republic", "hitler", "nazi_germany"]
+                },
+                {
+                  "question_number": "66-70",
+                  "question_text": "Pàirt E — A' Bhratach Dhearg: Lenin agus Ar-a-mach na Ruis, 1894–1921. 66. Thoir cunntas air Ruiseanachadh nam mion-chinnidhean nàiseanta. 67. Dèan coimeas eadar na beachdan ann an Stòran A agus B mun riaghaltas Tsarist. 68. Mìnich na h-adhbharan airson gun robh dùbhlain ann do chumhachd an Tsar ro 1905. 69. Dè cho slàn 's a tha Stòr C a' mìneachadh nan adhbharan airson Ar-a-mach a' Ghearrain ann an 1917? 70. Dèan measadh air dè cho feumail 's a tha Stòr D mar fhianais air tilleadh Lenin agus Tràchdasan a' Ghiblein.",
+                  "question_type": "essay",
+                  "tags": ["history", "russian_revolution", "lenin", "tsar"]
+                },
+                {
+                  "question_number": "71-75",
+                  "question_text": "Pàirt F — Mussolini agus Eadailt nam Faisisteach, 1919–1939. 71. Thoir cunntas air mar a bha na Faisistich tarraingeach do mhuinntir na h-Eadailt, suas gu 1925. 72. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu luchd-dùbhlain Faisisteachd. 73. Mìnich na h-adhbharan nach robh poileasaidhean eaconamach Mhussolini a' còrdadh ri mòran Eadailteach. 74. Dè cho slàn 's a tha Stòr C a' mìneachadh nan adhbharan a thug an Eadailt ionnsaigh a-steach a dh'Abvssinia? 75. Dèan measadh air dè cho feumail 's a tha Stòr D mar fhianais air cur às do luchd-dùbhlain Mussolini.",
+                  "question_type": "essay",
+                  "tags": ["history", "mussolini", "fascism", "italy"]
+                },
+                {
+                  "question_number": "76-80",
+                  "question_text": "Pàirt G — Saor Mu Dheireadh Thall? Còraichean Catharra ann an SAA, 1918–1968. 76. Thoir cunntas air poileasaidh an riaghaltais a thaobh in-imrich suas gu 1928. 77. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu bheachdan ag atharrachadh a thaobh in-imrichean. 78. Mìnich na h-adhbharan a rinn Ameireaganach dhubha imrich gu Tuath, suas gu 1945. 79. Dè cho slàn 's a tha Stòr C a' mìneachadh nan adhbharan a bha Martin Luther King soirbheachail na dhreuchd mar cheannard chòraichean catharra? 80. Dèan measadh air dè cho feumail 's a tha Stòr D mar fhianais air aimhreitean gheitto nan 1960an.",
+                  "question_type": "essay",
+                  "tags": ["history", "civil_rights", "martin_luther_king", "immigration", "riots"]
+                },
+                {
+                  "question_number": "81-85",
+                  "question_text": "Pàirt H — Sitheachadh agus an t-Slighe gu Cogadh, 1918–1939. 81. Thoir cunntas air laigsean Lìog nan Nàisean suas gu 1933. 82. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu bhuaidh Còrdadh Versailles air a' Ghearmailt. 83. Mìnich na h-adhbharan a bha Hitler airson a' Ghearmailt ath-armachadh anns na 1930an. 84. Dè cho slàn 's a tha Stòr C a' mìneachadh nan adhbharan a lean Breatainn ri poileasaidh sìtheachaidh suas gu 1938? 85. Dèan measadh air dè cho feumail 's a tha Stòr D mar fhianais air na h-adhbharan a ghairm a' Ghearmailt cogadh air a' Phòlainn ann an 1939.",
+                  "question_type": "essay",
+                  "tags": ["history", "league_of_nations", "appeasement", "ww2_causes"]
+                },
+                {
+                  "question_number": "86-90",
+                  "question_text": "Pàirt I — An Dàrna Cogadh Mòr, 1939–1945. 86. Thoir cunntas air na thachair aig Dunkirk ann an 1940. 87. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu Operation Barbarossa. 88. Mìnich na h-adhbharan a bha duilgheadasan aig prìosanaich cogaidh nan lapanach. 89. Dè cho slàn 's a tha Stòr C a' mìneachadh nan adhbharan a sheas cuid de dhaoine an aghaidh nan Nadsaidhean a bha air an dùthaich aca a ghabhail thairis? 90. Dèan measadh air dè cho feumail 's a tha Stòr D mar fhianais air na thachair aig àm tighinn air tìr ann an Normandaidh ann an 1944.",
+                  "question_type": "essay",
+                  "tags": ["history", "ww2", "dunkirk", "barbarossa", "d-day"]
+                },
+                {
+                  "question_number": "91-95",
+                  "question_text": "Pàirt J — An Cogadh Fuar, 1945–1989. 91. Thoir cunntas air creideasan poilitigeach an Aonaidh Shobhietaich, suas gu 1955. 92. Dèan coimeas eadar na beachdan ann an Stòran A agus B mu stèidheachadh NATO. 93. Mìnich na h-adhbharan a thachair Ar-a-mach na h-Ungaire ann an 1956. 94. Dè cho slàn 's a tha Stòr C a' mìneachadh nan adhbharan a chaidh SAA an sàs ann an Cogadh Bhietnam? 95. Dèan measadh air dè cho feumail 's a tha Stòr D mar fhianais air na h-adhbharan a rinneadh oidhirpean air détente eadar SAA agus an USSR.",
+                  "question_type": "essay",
+                  "tags": ["history", "cold_war", "nato", "vietnam", "detente"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "English",
+      "subject_code": "ENG",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "10 May 2024?",
+          "time": "10:30 AM - 12:00 Noon",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 40. SECTION 1 - Scottish text - 20 marks. Read an extract from a Scottish text you have previously studied. Choose ONE text from either Part A - Drama, Part B - Prose, or Part C - Poetry. Attempt ALL the questions for your chosen text. SECTION 2 - Critical Essay - 20 marks. Attempt ONE question from the following genres - Drama, Prose, Poetry, Film and Television Drama, or Language. Your answer must be on a different genre from that chosen in Section 1. You should spend approximately 45 minutes on each Section. Write your answers clearly in the answer booklet provided. In the answer booklet you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give your answer booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "section_title": "Scottish Text",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1-4 (Drama - Bold Girls)",
+                  "question_text": "Text 1 Drama: Bold Girls by Rona Munro. Read the extract and attempt the following questions. 1. Look at lines 1-13. By referring to two examples of language, explain how the writer makes it clear that it is unusual for anyone to leave the area. 2. Look at lines 14-24. By referring to two examples of language, explain how conflict between characters is made clear. 3. Look at lines 25-39. By referring to two examples of language, explain how the writer creates tension. 4. By referring to this extract and to elsewhere in the play, show how the theme of truth and/or lies is explored.",
+                  "question_type": "essay",
+                  "tags": ["english", "drama", "bold_girls", "theme"]
+                },
+                {
+                  "question_number": "5-8 (Drama - Sailmaker)",
+                  "question_text": "Text 2 Drama: Sailmaker by Alan Spence. 5. Look at lines 1-17. By referring to one example of language, explain how the writer creates tension. 6. Look at lines 18-33. By referring to two examples of language, explain how Alec and Davie's relationship is presented at this point in the play. 7. (a) By referring to two examples of language, explain how Alec's view of the incident is revealed. (b) By referring to one example of language, explain how Davie's view of the incident is revealed. 8. By referring to this extract and to elsewhere in the play, show how the issue of poverty is an important feature of the play.",
+                  "question_type": "essay",
+                  "tags": ["english", "drama", "sailmaker", "poverty"]
+                },
+                {
+                  "question_number": "9-13 (Drama - Tally's Blood)",
+                  "question_text": "Text 3 Drama: Tally's Blood by Ann Marie Di Mambro. 9. Look at lines 1-8. By referring to two examples of language, explain how the writer makes it clear that Rosinella has a negative view of Bridget. 10. Look at lines 9-18. By referring to one example of language, explain how the writer reveals Bridget's thoughts and/or feelings. 11. Look at lines 19-30. Using your own words as far as possible, summarise what Rosinella thinks about Franco and Bridget's relationship. You should make two key points. 12. Look at lines 32-46. By referring to two examples of language, explain what we learn about the character of Rosinella. 13. By referring to this extract and to elsewhere in the play, show how the theme of national identity is explored.",
+                  "question_type": "essay",
+                  "tags": ["english", "drama", "tallys_blood", "national_identity"]
+                },
+                {
+                  "question_number": "14-18 (Prose - The Cone-Gatherers)",
+                  "question_text": "Text 1 Prose: The Cone-Gatherers by Robin Jenkins. 14. Look at lines 1-8. By referring to two examples of language, explain how the writer creates a frightening atmosphere. 15. Look at lines 11-18. Using your own words as far as possible, summarise the reasons Neil gives for going to the beach hut. You should make two key points. 16. Look at lines 19-35. By referring to two examples, explain what we learn about the character of Calum. 17. Look at lines 36-41. By referring to one example, explain how Neil's thoughts and/or feelings about Calum are revealed. 18. By referring to this extract and to elsewhere in the novel, show how setting in time and/or place is an important feature.",
+                  "question_type": "essay",
+                  "tags": ["english", "prose", "cone-gatherers", "setting"]
+                },
+                {
+                  "question_number": "19-23 (Prose - The Testament of Gideon Mack)",
+                  "question_text": "Text 2 Prose: The Testament of Gideon Mack by James Robertson. 19. Look at lines 1-9. By referring to two examples of language, explain how the writer makes it clear that Gideon does not feel physically fit. 20. Look at lines 10-15. By referring to two examples of language, explain how the writer makes clear Gideon's feelings about the Stone. 21. Look at lines 15-19. By referring to one example of language, explain how the writer makes it clear that Gideon feels connected to the Stone. 22. Look at lines 20-24. Using your own words as far as possible, explain why Gideon didn't show John the Stone. You should make two key points. 23. By referring to this extract and to elsewhere in the novel, show how Robertson presents the character of Gideon Mack.",
+                  "question_type": "essay",
+                  "tags": ["english", "prose", "gideon_mack", "character"]
+                },
+                {
+                  "question_number": "24-28 (Prose - Dr Jekyll and Mr Hyde)",
+                  "question_text": "Text 3 Prose: The Strange Case of Dr Jekyll and Mr Hyde by Robert Louis Stevenson. 24. Look at lines 1-8. By referring to two examples of language, explain what we learn about the character of Dr Jekyll. 25. Look at lines 11-17. By referring to two examples of language, explain how the writer makes it clear that Dr Jekyll is trying to reassure Mr Utterson. 26. Look at lines 20-25. By referring to one example of language, explain how the writer makes it clear that Dr Jekyll is trying to create a positive impression of Mr Hyde. 27. Look at lines 26-29. By referring to one example of language, explain how the writer makes it clear that Mr Utterson is not convinced by Dr Jekyll. 28. By referring to this extract and to elsewhere in the novel, show how Stevenson presents the character of Mr Hyde.",
+                  "question_type": "essay",
+                  "tags": ["english", "prose", "jekyll_and_hyde", "character"]
+                },
+                {
+                  "question_number": "29-33 (Prose - The Red Door)",
+                  "question_text": "Text 4 Prose: The Red Door by Iain Crichton Smith. 29. Look at lines 1-6. By referring to two examples of language, explain how the writer makes it clear that something unexpected has happened. 30. Look at lines 7-14. By referring to two examples of language, explain what is revealed about the character of Murdo. 31. Look at lines 15-23. By referring to one example of language, explain how the writer makes it clear that Murdo tries to fit in with village life. 32. Look at lines 24-27. By referring to one example of language, explain how the writer makes it clear that sometimes Murdo considers the possibility of life beyond the village. 33. By referring to this extract and to at least one other story by Crichton Smith, show how the writer explores conflict.",
+                  "question_type": "essay",
+                  "tags": ["english", "prose", "red_door", "conflict"]
+                },
+                {
+                  "question_number": "34-37 (Prose - Away in a Manger)",
+                  "question_text": "Text 5 Prose: Away in a Manger by Anne Donovan. 34. Look at lines 1-5. By referring to two examples of language, explain how the writer creates a clear impression of the man. 35. (a) By referring to one example of language, explain the reaction of the mother to seeing the man. (b) By referring to one example of language, explain the reaction of the daughter to seeing the man. 36. Look at lines 21-32. By referring to two examples of language, explain how conflict between the mother and her daughter is made clear. 37. By referring to this extract and to at least one other story by Donovan, show how the writer presents characters who have strong feelings and/or opinions.",
+                  "question_type": "essay",
+                  "tags": ["english", "prose", "away_in_a_manger", "character"]
+                },
+                {
+                  "question_number": "38-41 (Poetry - Originally)",
+                  "question_text": "Text 1 Poetry: Originally by Carol Ann Duffy. 38. Look at lines 1-8. By referring to two examples of language, explain how the poet creates a clear impression of the journey. 39. Look at lines 9-16. By referring to two examples of language, explain how the poet creates a sense of the speaker's isolation. 40. Look at lines 17-24. By referring to two examples of language, explain how the poet makes it clear that the speaker is experiencing change. 41. By referring to this extract and to at least one other poem by Duffy, discuss how the poet explores the theme of loss.",
+                  "question_type": "essay",
+                  "tags": ["english", "poetry", "duffy", "loss"]
+                },
+                {
+                  "question_number": "42-46 (Poetry - In the Snack-bar)",
+                  "question_text": "Text 2 Poetry: In the Snack-bar by Edwin Morgan. 42. Look at lines 1-3. By referring to one example of language, explain how the poet makes it clear that something unexpected has happened. 43. Look at lines 4-8. By referring to one example of language, explain how the poet makes it clear that the old man has difficulties with movement. 44. Look at lines 9-22. By referring to two examples of language, explain how the poet creates sympathy for the old man. 45. Look at lines 23-34. By referring to two examples of language, explain how the poet makes clear the difficulty of the journey. 46. By referring to this extract and to at least one other poem by Morgan, show how important human issues are explored.",
+                  "question_type": "essay",
+                  "tags": ["english", "poetry", "morgan", "human_issues"]
+                },
+                {
+                  "question_number": "47-50 (Poetry - Hotel room, 12th floor)",
+                  "question_text": "Text 3 Poetry: Hotel room, 12th floor by Norman MacCaig. 47. Look at lines 1-5. By referring to two examples of language, explain how the poet creates a clear impression of the city. 48. Look at lines 6-9. By referring to two examples of language, explain how the poet creates a sense of threat. 49. Look at lines 10-18. By referring to two examples of language, explain how the poet creates a clear sense of conflict. 50. By referring to this poem and to at least one other poem by MacCaig, show how setting is an important feature.",
+                  "question_type": "essay",
+                  "tags": ["english", "poetry", "maccaig", "setting"]
+                },
+                {
+                  "question_number": "51-54 (Poetry - Old Tongue)",
+                  "question_text": "Text 4 Poetry: Old Tongue by Jackie Kay. 51. Look at lines 1-9. By referring to two examples of language, explain how the poet makes it clear that moving to England has had a big impact on the speaker. 52. Look at lines 10-23. By referring to two examples of language, explain how the poet creates a sense of loss. 53. Look at lines 24-29. By referring to two examples of language, explain how the poet suggests powerful emotions. 54. By referring to this poem and to at least one other poem by Kay, show how the poet explores the theme of change.",
+                  "question_type": "essay",
+                  "tags": ["english", "poetry", "kay", "change"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "section_title": "Critical Essay",
+              "min_questions_to_attempt": 1,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Choose a play which deals with an important theme or issue. By referring to appropriate techniques, explain how this important theme or issue is explored.",
+                  "question_type": "essay",
+                  "tags": ["english", "drama", "theme"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Choose a play in which there is conflict between characters. By referring to appropriate techniques, explain how this conflict is explored.",
+                  "question_type": "essay",
+                  "tags": ["english", "drama", "conflict"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Choose a novel or short story or work of non-fiction which contains an interesting theme or issue. By referring to appropriate techniques, explain how the writer makes the theme or issue interesting.",
+                  "question_type": "essay",
+                  "tags": ["english", "prose", "theme"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Choose a novel or short story or work of non-fiction which contains a character for whom you have strong feelings. By referring to appropriate techniques, explain how the writer makes you feel this way.",
+                  "question_type": "essay",
+                  "tags": ["english", "prose", "character"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Choose a poem which has a powerful message. By referring to appropriate techniques, explain how this powerful message is explored.",
+                  "question_type": "essay",
+                  "tags": ["english", "poetry", "message"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Choose a poem which explores an important experience. By referring to appropriate techniques, explain how this important experience is explored.",
+                  "question_type": "essay",
+                  "tags": ["english", "poetry", "experience"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Choose a scene or sequence from a film or TV drama which is tense or funny or emotional. By referring to appropriate techniques, explain how this effect is created.",
+                  "question_type": "essay",
+                  "tags": ["english", "film_tv", "scene_analysis"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Choose a film or TV drama which explores an interesting character. By referring to appropriate techniques, explain how the interesting character is explored.",
+                  "question_type": "essay",
+                  "tags": ["english", "film_tv", "character"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Choose an example of language which aims to persuade you to agree with a point of view or to buy something. By referring to specific examples, explain how persuasive language is used effectively.",
+                  "question_type": "essay",
+                  "tags": ["english", "language", "persuasion"]
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "Choose an example of language used by people from the same place or the same job or who have similar experiences. By referring to specific examples, explain the features of this language.",
+                  "question_type": "essay",
+                  "tags": ["english", "language", "dialect"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "French Reading",
+      "subject_code": "FRE-R",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "26 April 2024",
+          "time": "1:15 PM - 2:45 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 30. Attempt ALL questions. Write your answers clearly, in English, in the spaces provided in this booklet. You may use a French dictionary. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. There is a separate question and answer booklet for Writing. You must complete your answer for Writing in the question and answer booklet for Writing. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Text 1",
+                  "question_text": "You see this article about running in a fitness magazine. [Text in French]. (a) Running helps maintain your physical fitness. What else can it help to do? (b) Why is running very popular? State two things. (c) The article gives advice for people who would like to start running. (i) What is the first piece of advice? (ii) Why should you build in periods of rest? Complete the following sentence. (iii) What could happen if you don't drink enough water? State any two things. (d) There are lots of advantages in doing sport. What two examples does the article give?",
+                  "question_type": "translation",
+                  "tags": ["french", "reading", "sport"],
+                  "source_text": {
+                    "canonical": "Si vous voulez bouger plus au quotidien, la course a pied est un bon choix. Ce n'est pas un secret que l'exercice maintient la forme physique mais ça aide aussi à améliorer la santé mentale. La course a pied est très populaire car il vous faut seulement une paire de baskets et on peut en faire quand on veut. Voici quelques conseils a suivre si vous decidez de faire de la course a pied. D'abord il faut s'échauffer pendant au moins cinq minutes avant de courir. Puis, il faut penser aux phases de repos. Le corps a besoin de suffisamment de pauses pour bien recuperer. Finalement il faut toujours rester bien hydraté ; un manque d'eau peut provoquer une perte de performance, des maux de têtes ou tout simplement la fatigue. Il y a aussi beaucoup d'avantages à faire du sport. Par exemple ça augmente la confiance en soi et la pratique régulière de l'exercice peut prolonger l'espérance de vie. Si la course a pied vous tente, lancez- vous dès maintenant. Bon courage !",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 2",
+                  "question_text": "You read about students working in fast food restaurants. [Text in French]. (a) How long did Magali work at the fast food restaurant? (b) Why did Magali move to another town? Complete the sentence. (c) Magali's job was very difficult. (i) What does she say about this? State any three things. (ii) Why did a customer complain about her? (d) Paul also worked in a fast food restaurant, and he talks about some positive aspects. What does he say? State two things. (e) Paul says other employers valued his experience of working in a fast food restaurant. Why? State two things.",
+                  "question_type": "translation",
+                  "tags": ["french", "reading", "work"],
+                  "source_text": {
+                    "canonical": "Beaucoup d'étudiants travaillent dans un fast-food. Mais est-ce une bonne option ? Magali a travaillé pendant treize mois avec une des chaînes fast-food les plus connues : « J'ai déménagé dans une autre ville pour poursuivre des études en droit. La première semaine j'ai postulé et j'étais hyper contente d'avoir été embauchée tout de suite. Le bonheur n'a pas duré longtemps, c'était un travail très difficile. Je travaillais souvent cinq heures sans pause et mon patron criait tout le temps. Il faisait trop chaud dans la cuisine et mes cheveux sentaient toujours mauvais à cause de l'huile de friture ! Et en plus les clients étaient souvent impolis. Il y a même eu un client qui s'est plaint de moi car il n'y avait plus de pailles sur le comptoir ! » Paul a aussi travaillé dans un fast-food : « C'est certainement un boulot exigeant, mais il y a quand même des côtés positifs. Par exemple c'est bien payé et les repas sont gratuits pour le personnel. Quand j'ai postulé chez d'autres employeurs quelques mois plus tard, ils ont apprécié mon expérience au fast-food. Ils savaient que je suis travailleur et que je sais rester calme sous la pression. »",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 3",
+                  "question_text": "You read an article about going on holiday with friends. [Text in French]. (a) When do young people start thinking of going on holiday with friends? (b) The article gives you some advice. What are the benefits of following this advice? State any two things. (c) The first piece of advice is to start by going away for a long weekend. Why is this better if you have an argument? (d) Why should you go on holiday with people with the same interests as you? Complete the sentence. (e) You also need to think about doing household chores. (i) What is important to do at the start of the holiday? State any one thing. (ii) What two examples of household chores does the article highlight? (f) What is the final piece of advice? State any one thing.",
+                  "question_type": "translation",
+                  "tags": ["french", "reading", "holidays"],
+                  "source_text": {
+                    "canonical": "PARTIR EN VACANCES AVEC LES COPAINS : COMMENT RESTER AMIS ? On pense déjà à partir en vacances avec des amis dès l'âge de seize ans. Mais attention ! Vivre avec des amis vingt-quatre heures sur vingt-quatre n'est pas comme passer toute une soirée ensemble. Voici quelques conseils pour partir entre amis. Si vous les suivez, vous passerez des vacances en paix, vous vous amuserez bien et vous partagerez des moments inoubliables avec vos amis. Commencez par des vacances à courte durée. Il vaut mieux commencer avec un long week-end, comme ça, s'il y a des disputes vous n'aurez que deux jours à supporter vos amis. Partez avec des personnes qui ont les mêmes intérêts que vous ! Il pourrait y avoir des disputes si vos amis aiment faire la fête et vous préférez vous coucher de bonne heure. Pensez aux tâches ménagères. Au début des vacances, il est très important de tous se mettre d'accord sur qui fait quoi et aussi d'attribuer des rôles selon les préférences individuelles. Par exemple quelqu'un est responsable de faire les courses et quelqu'un d'autre fait la vaisselle. Finalement, Ce sont les vacances alors détendez- vous et pensez à faire des compromis.",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Gaelic (Learners) Reading",
+      "subject_code": "GLE-R",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "29 May 2024",
+          "time": "1:00 PM - 2:30 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 30. Attempt ALL questions. Write your answers clearly, in English, in the spaces provided in this booklet. You may use a Gaelic dictionary. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. There is a separate question and answer booklet for Writing. You must complete your answer for Writing in the question and answer booklet for Writing. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Text 1",
+                  "question_text": "You read an information leaflet about the importance of a healthy lifestyle. [Text in Gaelic]. (a) The leaflet compares healthy food with unhealthy food in restaurants. What does it say? Tick (✓) the correct statement. (b) The leaflet advises you to eat a variety of food. Give any two examples. (c) The leaflet discusses exercise. Complete the following sentence. (d) If you like being outside, the leaflet recommends hillwalking. (i) Why is this a good hobby? Give two reasons. (ii) What else does it say about hillwalking? (e) What three other things does the leaflet recommend to maintain a healthy lifestyle?",
+                  "question_type": "translation",
+                  "tags": ["gaelic", "reading", "health"],
+                  "source_text": {
+                    "canonical": "Tha e cudromach gum bi dòigh-beatha fhallain agad. An-diugh, gheibh thu taghadh mòr de bhiadh fallain anns na taighean-bìdh ach chan eil e nas saoire na biadh mì-fhallain. Feumaidh tu measgachadh de bhiadh ithe, mar eisimpleir glasraich uaine, iasg geal agus measan blasta. Cha bu chòir dhut tòrr feòla deirge a ghabhail ann an seachdain oir chan eil sin math dhut. Bu chòir dhut uisge òl tron latha oir tha e cuideachail airson eanchainn làidir. Ma nì thu eacarsaich gu tric, bidh thu a' faireachdainn nas fheàrr. Tha e feumail airson do bhodhaig agus airson slàinte-inntinn. Ma tha e a' còrdadh riut a bhith a-muigh, 's urrainn dhut coiseachd-monaidh a dhèanamh. Tha coiseachd-monaidh math oir chan fheum thu pàigheadh airson seo agus tha e math airson do shlàinte. Ach, bidh do chasan glè ghoirt! Dè eile a tha math airson dòigh-beatha fhallain? Cadal airson seachd gu naoi uairean a thìde gach oidhche, coisich deich mìle ceum a h-uile latha agus na òl cus cofaidh no tì.",
+                    "language": "Gaelic",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 2",
+                  "question_text": "You read an article about gaining work experience. [Text in Gaelic]. (a) What can you do when you become fourteen? (b) Where do teenagers work? Name any two places. (c) The article states that it is important to do work experience. Why is this? (d) According to the article, there are lots of advantages to working. Give three examples. (e) What should you make sure that you have each week? (f) What can teenagers do to relax? State any two things.",
+                  "question_type": "translation",
+                  "tags": ["gaelic", "reading", "work_experience"],
+                  "source_text": {
+                    "canonical": "Nuair a tha thu ceithir bliadhna deug, 's urrainn dhut obair pairt-ùine fhaighinn. Bidh deugairean ag obair ann an taighean-bìdh anns a' bhaile, buthan anns a' choimhearsnachd agus taighean-dhealbh ionadail. Mar as trice, bidh deugairean ag obair aig an deireadh-seachdain. Bidh iad cuideachd ag obair as deidh na sgoile. Tha e gu math cudromach obair fhaighinn oir tha e a' coimhead math air do chunntas-beatha. Cuideachd, gheibh thu mòran bhuannachdan bhon obair mar eisimpleir: a' coinneachadh ri daoine, a' sabhaladh airgid agus bidh thu nas misneachaile. Nuair a dh'fhagas tu an sgoil, tha e nas fhasa obair fhaighinn ma tha thu air obair pairt-ùine a dheanamh oir bidh thu ag ionnsachadh sgilean feumail. 'S e am cudromach a tha seo anns an sgoil agus bidh thu a' deanamh obair-sgoile tron t-seachdain. Gach seachdain, dean cinnteach gu bheil uine shaor agad. As deidh seachdain fhada anns an sgoil tha feum agad air beagan fois a ghabhail. Faodaidh tu a dhol a-mach airson cuairt, cuir dealbhan air-loidhne no geamannan coimpiutair a chluich.",
+                    "language": "Gaelic",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 3",
+                  "question_text": "You read an article about Highland Games. [Text in Gaelic]. (a) How long have Highland Games taken place in Scotland? (b) When does the article say Highland Games happen? (c) There is a new leader of the Games every year. State any two things they must do. (d) Why do people take part in Highland Games? (e) What are the most common events throughout Scotland? State any three. (f) What does the article say about the Cowal Games? (g) Why are there Highland Games in other countries?",
+                  "question_type": "translation",
+                  "tags": ["gaelic", "reading", "highland_games"],
+                  "source_text": {
+                    "canonical": "Tha Geamannan Gàidhealach air a bhith a' gabhail àite ann an Alba airson ceudan de bhliadhnaichean. Anns an dùthaich seo, bidh iad ann eadar an Cèitean agus an t-Sultain. Gach bliadhna, bidh a' chomataidh a' taghadh ceannard ùr airson dleastanasan sònraichte. Feumaidh an ceannard: na geamannan fhosgladh, fàilte a chur air farpaisich agus duaisean a thoirt a-mach. Anns an latha an-diugh, bidh daoine a' gabhail pàirt airson toileachais agus spòrs. Air feadh na h-Alba, chi thu na tachartasan as cumanta mar eisimpleir: dannsa Gàidhealach, farpais piobaireachd, òrd a thilgeil agus cabar a thionndaidh. Chan fheum thu fèileadh a chur ort ach mar as trice, bidh na co-fharpaisich a' cur breacan orra. 'S e Geamannan Comhghall na geamannan as motha air an t-saoghal. Cuideachd, bidh mòran ann an dùthchannan eile mar Canada, Astràilia agus Na Stàitean Aonaichte oir tha ceangal mòr aca ri Alba.",
+                    "language": "Gaelic",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "German Reading",
+      "subject_code": "GER-R",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "16 May 2024",
+          "time": "1:00 PM - 2:30 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 30. Attempt ALL questions. Write your answers clearly, in English, in the spaces provided in this booklet. You may use a German dictionary. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. There is a separate question and answer booklet for Writing. You must complete your answer for Writing in the question and answer booklet for Writing. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Text 1",
+                  "question_text": "Georg writes about his life on a very old farm. [Text in German]. (a) Where exactly is Georg's farm? (b) Life on the farm is different. Why is this? State any three things. (c) What do Georg and his parents do to respect nature? State any two things. (d) Life is sometimes hard for Georg. Why is this? State two things. (e) What are Georg's plans for the future? State two things.",
+                  "question_type": "translation",
+                  "tags": ["german", "reading", "farm_life"],
+                  "source_text": {
+                    "canonical": "Seit dreieinhalb Jahren leben meine Familie und ich auf einem uralten Bauernhof im Süden der Schweiz. Für uns spielen die Umwelt und das Leben in der Natur eine wichtige Rolle. Auf unserem Bauernhof ist das Leben anders. Wir leben hier ein bisschen so, wie die Menschen vor hundert Jahren gelebt haben, denn wir haben gar keine Elektrizität und unser Wasser kommt aus einem Brunnen. Wir müssen auch Holz aus dem Wald holen, um zu heizen und zu kochen. Meine Eltern denken, dass Großstädte zu hektisch und schmutzig sind. Wir brauchen jetzt fast nie, in die Stadt zum Einkaufen zu fahren. Um die Natur zu respektieren, leben wir vom Land: Wir bauen Gemüse und Obst selbst an. Unsere Enten geben uns Eier und jeden Tag bekommen wir Milch von den Ziegen. Für mich ist das Leben hier manchmal hart. Erstens haben wir keine Handys oder Internet. Zweitens sehe ich meine Freunde nicht so oft, weil sie weit weg wohnen. Im Moment lebe ich gern hier, aber in der Zukunft möchte ich in eine Kleinstadt ziehen und Ingenieurwesen an einer Universität studieren.",
+                    "language": "German",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 2",
+                  "question_text": "You read Hannah's blog about her school experience in Germany. [Text in German]. (a) Hannah and her family moved to Bremen four years ago. Why was this? (b) The move to Bremen was a real challenge for Hannah. What does she say about it? State any three things. (c) In what ways is school in Germany different to school in Scotland? Complete the following sentence. (d) What does Hannah like about going to school in Germany? State any two things. (e) The class teacher organises a trip to the sports centre on a Wednesday. What activities can they do there? Tick (✓) the two correct activities. (f) For Hannah, life in Germany is not always so rosy. Why is this? State any one thing.",
+                  "question_type": "translation",
+                  "tags": ["german", "reading", "school"],
+                  "source_text": {
+                    "canonical": "Vor vier Jahren mussten meine Familie und ich nach Bremen ziehen, weil meine Mutter eine neue Stelle in einer internationalen Firma bekommen hat. Bremen ist eine Großstadt im Nordwesten von Deutschland. Für mich war das eine richtige Herausforderung, weil ich mein ganzes Leben lang in Inverness gewohnt habe und ich nur Französisch als Fremdsprache in der Schule gelernt habe. Der Anfang war schwierig, weil es eine Sprachbarriere gab und deshalb musste ich einen intensiven Sprachkurs machen. Die Schule in Deutschland ist ganz anders als die Schule in Schottland: Man muss früher aufstehen und es ist normal, mit öffentlichen Verkehrsmitteln in die Schule zu kommen. Was mir am besten an der Schule in Deutschland gefällt, ist der kürzere Schultag, weil ich mehr Freizeit am Nachmittag habe. Ich mag es auch, dass ich meine eigenen Klamotten tragen kann, denn es gibt hier keine Schuluniform. Und jeden Mittwoch organisiert mein Klassenlehrer einen Besuch im Sportzentrum, wo wir eislaufen oder klettern können. Natürlich ist das Leben nicht immer so rosig. Ich habe ab und zu Heimweh und ich denke sehr oft an Schottland. Ich vermisse mein altes Leben, aber ich habe mittlerweile einen neuen Freundeskreis in Bremen gefunden.",
+                    "language": "German",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 3",
+                  "question_text": "You read an article about young people going on holiday. [Text in German]. (a) Why do many people go on holiday? State any two things. (b) Why is it practical to go on holiday with your family? State any two things. (c) Peter and his friends are going on holiday together next year. (i) Where exactly are they going? (ii) Why are they looking forward to it? State any two things. (d) Claudia Werner is a travel blogger. What advice does she give to young people when planning to go on holiday with friends? State two things. (e) What is the most important thing for young people to do when on holiday with friends?",
+                  "question_type": "translation",
+                  "tags": ["german", "reading", "holidays"],
+                  "source_text": {
+                    "canonical": "Viele Leute machen Urlaub, um Zeit mit der Familie und den Freunden zu verbringen. Sie wollen eine neue Kultur erleben oder die Welt bereisen. Normalerweise fahren die meisten Jugendlichen mit ihren Familien in den Urlaub, was sehr praktisch ist. Die Eltern übernehmen die Verantwortung für alles: Sie kaufen die Reiseversicherung, sie verwalten die Reisepässe und sie organisieren alle Ferienaktivitäten. Manche Teenager möchten lieber alleine mit Freunden in den Urlaub fahren, um mehr Freiheit zu haben und das Verhältnis mit ihren Freunden zu stärken. Außerdem können sie neue Erfahrungen machen und müssen lernen, alleine klarzukommen. Peter aus Berlin sagt: «Nächstes Jahr fahre ich zum ersten Mal mit meinen Freunden in den Urlaub auf eine Insel im Mittelmeer. Wir freuen uns, weil wir machen können, was wir wollen. Wir können den ganzen Tag am Strand liegen und selbst entscheiden, wo und was wir essen.» Reisebloggerin Claudia Werner gibt Jugendlichen einige Tipps: «Junge Leute sollten vor der Reise ihr Reiseziel und Hotel recherchieren. Außerdem sollten sie ihre Eltern über ihre Pläne informieren.» Wenn junge Leute mit Freunden Urlaub machen, ist das Wichtigste, dass sie in Verbindung mit der Familie bleiben, so dass die Eltern sich keine Sorgen machen.",
+                    "language": "German",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Mandarin (Simplified) Reading",
+      "subject_code": "MAN-R",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "29 April 2024",
+          "time": "9:00 AM - 11:00 AM",
+          "duration_minutes": 120,
+          "instructions": "Total marks - 30. Attempt ALL questions. Write your answers clearly, in English, in the spaces provided in this booklet. You may use a Chinese dictionary. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. There is a separate question and answer booklet for Writing. You must complete your answer for Writing in the question and answer booklet for Writing. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Text 1",
+                  "question_text": "You read an article about studying in Hangzhou. [Text in Chinese]. (a) What does the article say about Hangzhou? Are the following statements True or False? Tick (✓) the correct boxes. (b) Which countries can you fly to from Hangzhou? State any two things. (c) Why is Hangzhou a good city for tourists? Complete the following sentence. (d) According to the article, where could you find lots of restaurants? Tick (✓) the correct statement. (e) What do students say about Hangzhou? Complete the following sentence. (f) According to the article, why is Hangzhou a good place for international students? Tick (✓) the correct statement.",
+                  "question_type": "translation",
+                  "tags": ["mandarin", "reading", "city"],
+                  "source_text": {
+                    "canonical": "[Text about Hangzhou]",
+                    "language": "Chinese Simplified",
+                    "script": "Simplified Chinese"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 2",
+                  "question_text": "You read an article about working from home. [Text in Chinese]. (a) Working from home is becoming more popular. What reason does the article give for this? State any one thing. (b) The article describes the benefits of working from home. (i) What is the first advantage? (ii) What is the main benefit for workers with families? (iii) In what way can working from home benefit the environment? (c) The article goes on to suggest ways of working from home successfully. What does the writer say? (d) What should you do before you start work? Tick (✓) the correct statement. (e) What should you avoid doing whilst working? (f) In what way can working from home reduce stress? State any one thing. (g) The writer says it feels good to be working from home. What do they say? State two things.",
+                  "question_type": "translation",
+                  "tags": ["mandarin", "reading", "work_from_home"],
+                  "source_text": {
+                    "canonical": "现在，大多数的人选择在家工作，因为很多人都可以上网，而且互联网速度越来越快。在家工作有很多好处：第一，你可以在你想工作的时候工作，很方便。第二，你可以安排最适合你和家人的时间表。不去办公室上班就会减少交通，又省钱又省时间。不开车，少开车可以保护环境。想要成功地在家工作，你要好好照顾自己。开始工作以前，你一定要吃早餐。在工作时，不要在电脑前面吃饭。在家工作不但让你有更多自己的时间，而且让你有比较多的时间和家人在一起，所以工作压力也少了。对我来说，天天穿舒服的衣服工作，不吃在超市买的三明治，感觉特别好。",
+                    "language": "Chinese Simplified",
+                    "script": "Simplified Chinese"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 3",
+                  "question_text": "You read an article about Zhang Lun who talks about learning languages. [Text in Chinese]. (a) What do we learn about Zhang Lun? Complete the following sentence. (b) The article goes on to talk about his early life at primary school. (i) How long did he study there? (ii) What does he tell you about the school? (iii) What did he do every morning? (c) Zhang Lun talks about using his language skills. Are the following statements True or False? Tick (✓) the correct boxes. (d) Zhang Lun talks about language learning. (i) What does he think about language learning? (ii) What advice does he give for learning another language successfully? State any two things.",
+                  "question_type": "translation",
+                  "tags": ["mandarin", "reading", "language_learning"],
+                  "source_text": {
+                    "canonical": "我叫张伦，今年十六岁，我出生在中国的山区。五岁的时候，我和爸爸妈妈搬到了英国的一个小城市。我在当地的一所小学学习了三年，学校里没有人会说中文。所以我必须学会用英文跟同学和老师交流。我每天早上花一个半小时学习英文。我妈妈对法语和法国的文化有兴趣，所以我们常常去那里度假。我会用简单的法语点菜和饮料。我妈妈会说三种外语：日语，德语和法语。她法语说得又快又好。我认为学习语言十分重要。只要多听，多说，多写，多练习，每个人都可以学好外语。",
+                    "language": "Chinese Simplified",
+                    "script": "Simplified Chinese"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Philosophy",
+      "subject_code": "PHI",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "24 May 2024",
+          "time": "9:00 AM – 11:20 AM",
+          "duration_minutes": 140,
+          "instructions": "Total marks - 80. SECTION 1 — ARGUMENTS IN ACTION — 20 marks Attempt ALL questions. SECTION 2 — KNOWLEDGE AND DOUBT — 30 marks Attempt ALL questions. SECTION 3 — MORAL PHILOSOPHY — 30 marks Attempt ALL questions. Write your answers clearly in the spaces provided in this booklet. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give this booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "section_title": "ARGUMENTS IN ACTION",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "(a) For each of the following, identify whether it is a statement, an argument, a command or an exclamation. Tick (✓) the appropriate box. (b) What is a premise? (c) (i) Put the argument below into standard form. (ii) What is a valid argument? (iii) Explain why the argument in question 1(c)(i) is not valid. You must refer to the argument in your answer. (d) There are three fallacies in the conversation that follows. (i) Name the fallacy in Sasha's argument. (ii) Describe the fallacy. (iii) Explain, with reference to Sasha's argument, why this is a fallacy. (iv) Name the fallacy in Finlay's argument. (v) Describe the fallacy. (vi) Explain, with reference to Finlay's argument, why this is a fallacy. (vii) Name the fallacy in Derek's argument. (viii) Describe the fallacy. (ix) Explain, with reference to Derek's argument, why this is a fallacy.",
+                  "question_type": "short_answer",
+                  "tags": ["philosophy", "logic", "fallacies", "arguments"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "section_title": "KNOWLEDGE AND DOUBT",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "2",
+                  "question_text": "(a) Kenzie knows how to play the violin. Nadiya knows that you must move your fingers quickly to play the violin. The word 'knows' is used in different ways in the above statements. Explain the types of knowledge in each statement. (b) State the three conditions of the tripartite theory of knowledge. (c) What is scepticism? (d) Explain what is meant by the term 'innate idea'. (e) According to empiricists, what is the foundation of knowledge? (f) According to rationalists, what is the foundation of knowledge? (g) (i) Describe Descartes' dreaming argument. (ii) Describe at least one criticism of Descartes' dreaming argument. Criticisms may be strengths and/or weaknesses. (h) (i) Describe Descartes' Cogito. (ii) Describe at least one criticism of Descartes' Cogito. Criticisms may be strengths and/or weaknesses. (i) Describe Hume's distinction between impressions and ideas. (j) The role of the imagination is important in understanding Hume's distinction between simple and complex ideas. (i) Describe how Hume thinks we use the imagination to create complex ideas. You must refer to the idea of God in your answer. (ii) Why does Hume choose the idea of God to support his claim that all ideas come from experience?",
+                  "question_type": "short_answer",
+                  "tags": ["philosophy", "epistemology", "descartes", "hume"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "3",
+              "section_title": "MORAL PHILOSOPHY",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "3",
+                  "question_text": "(a) What is the purpose of the hedonic calculus? (b) Explain two problems with using the hedonic calculus. (c) According to Mill, what is the difference between higher and lower pleasures? You may give examples to support your answer. (d) Read the scenario below and answer the questions that follow. David gets a lot of pleasure from playing games on his phone, even though he knows they are totally pointless. His parents are unhappy that he is wasting so much time and want him to focus on his other hobbies, such as running and playing the drums. (i) Use two factors of the hedonic calculus to show why Bentham would agree with David's parents. (ii) Explain why Mill would agree with David's parents. (e) Read the scenario below and answer the question that follows. David tells his mum he is going for a run. When he gets back, he tells his mum he ran 5 kilometres. In fact, he was sitting in the park playing games on his phone. You have studied another moral theory. What would followers of your other moral theory think about David's actions in the above scenario? You must refer to the scenario in your answer. In your answer you should: describe the key features of your other moral theory, explain why followers of your other moral theory would not approve of David's decision to act in this way. (f) Explain two criticisms of your other moral theory.",
+                  "question_type": "essay",
+                  "tags": ["philosophy", "utilitarianism", "mill", "bentham"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Physics",
+      "subject_code": "PHY",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "15 May 2024",
+          "time": "1:00 PM – 3:30 PM",
+          "duration_minutes": 150,
+          "instructions": "Total marks — 135. SECTION 1 — 25 marks Attempt ALL questions. Instructions for completion of Section 1 are given on page 02. SECTION 2 — 110 marks Attempt ALL questions. Reference may be made to the data sheet on page 02 of the question paper X857/75/02 and to the relationships sheet X857/75/11. Write your answers clearly in the spaces provided in this booklet. Additional space for answers and rough work is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Any rough work must be written in this booklet. Score through your rough work when you have written your final copy. Use blue or black ink. Before leaving the examination room you must give this booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "section_title": "Section 1 (Answer grid)",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1-25",
+                  "question_text": "Multiple choice questions (25 marks) on various physics topics. Answers to be recorded on the answer grid.",
+                  "question_type": "short_answer",
+                  "tags": ["physics", "multiple_choice"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "A gardener is mowing grass with a lawnmower. (a) (i) By scale diagram or otherwise, determine the magnitude of the resultant displacement of the gardener from point X to point Y. (ii) By scale diagram or otherwise, determine the direction of the resultant displacement. (b) The gardener takes 55 s to walk from point X to point Y. Determine the average velocity. (c) The gardener pushes the lawnmower with an average force of 68 N while walking between point X and point Y. Calculate the work done.",
+                  "question_type": "calculation",
+                  "tags": ["physics", "mechanics", "vectors", "work"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "The Falcon Heavy rocket is used to carry a satellite from Earth into space. (a) (i) The total mass of the rocket and satellite at launch is 1.43 × 10^6 kg. Calculate the weight. (ii) At launch, the initial upward thrust acting on the rocket is 2.28 × 10^7 N. Determine the initial acceleration. (b) (i) On the diagram, show all the forces acting on one of the payload fairing sections as it falls vertically through the Earth's atmosphere. (ii) Explain, in terms of forces, how the parachute reduces the speed of the payload fairing section. (iii) State the magnitude of the total upward force acting on the payload fairing section at point P from the graph. Justify your answer.",
+                  "question_type": "calculation",
+                  "tags": ["physics", "mechanics", "forces", "acceleration"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Ski jumping is a winter sport. Using your knowledge of physics, comment on factors that affect the length of a jump made by a ski jumper.",
+                  "question_type": "essay",
+                  "tags": ["physics", "projectile", "forces"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "In 2023, a spacecraft was launched from Earth to investigate the asteroid Psyche. (a) Explain how passing close to Mars will reduce the journey time to Psyche. (b) (i) Explain how this small unbalanced force can still result in a large increase in speed, even though the spacecraft has a large mass. (ii) Explain why the solar cells produce less power as the spacecraft approaches Psyche. (c) (i) Determine the orbital period of the spacecraft. (ii) State the effect this change will have on the orbital period.",
+                  "question_type": "calculation",
+                  "tags": ["physics", "space", "orbits", "power"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "A Van de Graaff generator is a device that is used to generate an electric charge on a hollow metal dome. (a) Explain why the foil dishes are repelled from the metal dome. (b) (i) Calculate the average current during the discharge. (ii) Determine the number of electrons transferred during the discharge process.",
+                  "question_type": "calculation",
+                  "tags": ["physics", "electricity", "charge"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "A student carries out an investigation to determine the resistance of a resistor R. (a) Complete the circuit diagram. (b) Using the gradient of the graph, determine the resistance of resistor R. (c) State a conclusion that can be made about the resistance of the filament lamp from the sketch graph.",
+                  "question_type": "calculation",
+                  "tags": ["physics", "electricity", "resistance"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "At night a path is illuminated by a set of four LED spotlights. (a) Describe one advantage of connecting the spotlights as shown in the circuit diagram. (b) Determine the total current drawn from the power supply when all four spotlights are operating correctly. (c) (i) State the name of component X. (ii) Explain how the circuit operates to activate the relay when it gets dark.",
+                  "question_type": "calculation",
+                  "tags": ["physics", "electricity", "relays"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "A student is describing how the following circuit works. The student states: 'When I connect the battery to the lamp, electrons are fired out from the battery and whizz round the circuit. The electrons are changed into light by the lamp. If I add another lamp to the circuit the lamps will be dimmer.' Using your knowledge of physics, comment on the statement made by the student.",
+                  "question_type": "essay",
+                  "tags": ["physics", "electricity", "circuits"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "An ice making machine is an appliance used for making ice cubes. (a) (i) Calculate the amount of energy removed from the water to reduce the temperature of the water to 0 °C. (ii) Calculate the minimum amount of time it takes to reduce the temperature of the water to 0 °C. (iii) Suggest one way the manufacturer could improve the ice making machine to overcome the problem of heat gained from surroundings. (b) Calculate the maximum mass of ice cubes produced.",
+                  "question_type": "calculation",
+                  "tags": ["physics", "thermal", "specific_heat", "latent_heat"]
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "A student sets up the apparatus shown to investigate how the volume of a fixed mass of air is related to its pressure, when temperature is kept constant. (a) Describe how the kinetic model accounts for the pressure of the air in the syringe. (b) (i) Using the graph paper, draw a graph of these results. (ii) Using information from your graph, state a conclusion that can be made about the relationship between the volume of a fixed mass of air at constant temperature and its pressure. (iii) Using your graph, determine the volume of trapped air in the syringe at a pressure of 148 kPa. (c) Suggest one way in which the experimental procedure could be improved to give more reliable results.",
+                  "question_type": "calculation",
+                  "tags": ["physics", "gas_laws", "boyles_law"]
+                },
+                {
+                  "question_number": "11",
+                  "question_text": "Scotland's first wave park for watersports opened in Edinburgh in 2024. (a) State what is meant by the term transverse wave. (b) (i) Show that the frequency of the waves is 0.28 Hz. (ii) Calculate the average speed of the waves. (iii) Calculate the average wavelength of the waves.",
+                  "question_type": "calculation",
+                  "tags": ["physics", "waves", "speed", "frequency"]
+                },
+                {
+                  "question_number": "12",
+                  "question_text": "Many golfers now use either a GPS device or an infrared laser rangefinder to measure the distance required for their next shot. (a) (i) Show that the time taken for a microwave signal to travel from the satellite to the GPS device is 0.067 s. (ii) State whether the GPS satellites are geostationary satellites. Justify your answer. (b) (i) State a suitable detector for infrared radiation in the rangefinder. (ii) Calculate the frequency of the infrared radiation emitted by the rangefinder. (iii) Determine the distance of the target from the golfer.",
+                  "question_type": "calculation",
+                  "tags": ["physics", "waves", "satellites", "infrared"]
+                },
+                {
+                  "question_number": "13",
+                  "question_text": "A student carries out an experiment to investigate the path of red light through a circular glass block. (a) State the names given to angles X and Y. (b) Explain why the ray of red light changes direction as it enters the circular glass block. (c) Complete the diagram to show the path of the ray of red light after it exits the block.",
+                  "question_type": "short_answer",
+                  "tags": ["physics", "optics", "refraction"]
+                },
+                {
+                  "question_number": "14",
+                  "question_text": "Leaks in underground wastewater pipes can be investigated using a radioactive material known as a tracer. (a) Explain why a tracer that emits gamma radiation is used for this investigation, rather than one that only emits alpha or beta radiation. (b) (i) State what is meant by the term half-life. (ii) State which of these radioactive sources should be used for this investigation. Justify your answer. (c) (i) Using information from the graph, determine the half-life of this radioactive source. (ii) Predict the activity of the source at 700 s.",
+                  "question_type": "calculation",
+                  "tags": ["physics", "radioactivity", "half_life"]
+                },
+                {
+                  "question_number": "15",
+                  "question_text": "A full-body scanner at an airport uses X-rays to check passengers for concealed items. (a) (i) Calculate the absorbed dose received by the passenger. (ii) Calculate the energy absorbed by the passenger. (b) State what is meant by the term ionisation. (c) Suggest one safety precaution the member of staff operating the scanner could take to minimise their exposure to the X-rays.",
+                  "question_type": "calculation",
+                  "tags": ["physics", "radiation", "dose", "safety"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Practical Cookery",
+      "subject_code": "COK",
+      "subject_category": "Vocational",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "Session 2023-24",
+          "time": "2 hours 30 minutes practical activity",
+          "duration_minutes": 150,
+          "instructions": "The assignment and practical activity are inter-related and are assessed using one task — planning and producing a meal — which provides evidence for both components. The assignment and practical activity are together worth 100 marks. The marks contribute 75% of the overall marks for the course assessment. Stage 1: planning (assignment) has 18 marks. Stage 2: implementing (practical activity) has 82 marks. You must plan, prepare and serve the following three-course meal: Vegetable fritters with savoury couscous, Beef moussaka, Pear and ginger crumble tart. You must use the recipes in this document to produce the meal.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "In Stage 1: planning (assignment), you have up to 1 hour and 45 minutes to create: a time plan for these three recipes, a requisition for the equipment required to complete all three recipes, service details for the dishes. In Stage 2, implementing (practical activity), you must prepare, cook and present the three dishes within the 2 hour and 30 minutes time allocation, using your time plan. Each dish is for four portions. You must follow the recipes and service instructions given. Recipes and method are provided in detail.",
+                  "question_type": "essay",
+                  "tags": ["cookery", "practical", "assessment"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Psychology",
+      "subject_code": "PSY",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "22 May 2024",
+          "time": "9:00 AM – 11:00 AM",
+          "duration_minutes": 120,
+          "instructions": "Total marks — 70. SECTION 1 — INDIVIDUAL BEHAVIOUR — 35 marks Attempt Question 1 and EITHER Question 2 OR Question 3. SECTION 2 — SOCIAL BEHAVIOUR — 35 marks Attempt Question 4 and EITHER Question 5 OR Question 6. Write your answers clearly in the answer booklet provided. In the answer booklet you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give your answer booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "section_title": "INDIVIDUAL BEHAVIOUR",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Individual behaviour — sleep and dreams. (a) Describe non-REM sleep and REM sleep. (b) Explain one strength and one weakness of the Restoration Theory of Sleep (Oswald, 1966). (c) Describe the Dement and Kleitman (1957) study of sleep. In your answer you must include: aim(s), method/procedure, results. (d) Explain how Freud's (1909) study of Little Hans supports the psychoanalytic (Freudian) theory of dreams. (e) Explain one strength of the Little Hans (1909) study.",
+                  "question_type": "essay",
+                  "tags": ["psychology", "sleep", "dreams", "freud"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Personality (optional). (a) Describe introversion and extraversion according to Eysenck's type theory of personality. (b) Explain one strength or one weakness of Eysenck's type theory of personality. (c) Explain situational causes of Anti-social Personality Disorder (APD). You may refer to research evidence to support your answer. (d) Describe the method/procedure of a research study into the biological causes of APD. You must include the name of the researcher(s)/name of study.",
+                  "question_type": "essay",
+                  "tags": ["psychology", "personality", "eysenck", "APD"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Phobias (optional). (a) Describe the characteristics of specific phobia and social anxiety disorder. (b) Explain systematic desensitisation as a therapy for phobias. (c) (i) Describe the method/procedure of one study into the genetic inheritance of phobias. You must include the name of the researcher(s)/name of study. (ii) Explain one strength or one weakness of this study into the genetic inheritance of phobias.",
+                  "question_type": "essay",
+                  "tags": ["psychology", "phobias", "systematic_desensitisation", "genetics"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "section_title": "SOCIAL BEHAVIOUR",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "4",
+                  "question_text": "Social behaviour — conformity. (a) Describe what is meant by conformity. (b) Describe minority influence. (c) Read the scenario below and answer the question that follows: Alex is from Scotland and Hana is from Japan. They go to the same school and their class have decided to go out on Friday night. The majority want to go bowling but both Alex and Hana would rather go to the cinema. Using your knowledge of cultural factors, explain why Hana would be more likely than Alex to conform. (d) Explain what is meant by normative social influence. You must include an example of everyday normative social influence in your answer. (e) Explain how situational factors may affect conformity levels. You must refer to Asch's research in your answer. (f) Explain one weakness of the Mori and Arai (2010) study.",
+                  "question_type": "essay",
+                  "tags": ["psychology", "conformity", "asch", "cultural_factors"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Altruism (optional). (a) Describe pluralistic ignorance. (b) (i) Describe the aim(s) and method/procedure of a research study into the kin-selection theory of altruism. You must include the name of the researcher(s)/name of study. (ii) Explain how the results of this study support the kin-selection theory of altruism. (c) Sam is short of money. However, while shopping, Sam buys an extra item to donate to the local food bank. Using your knowledge of the empathy-altruism theory, explain Sam's behaviour.",
+                  "question_type": "essay",
+                  "tags": ["psychology", "altruism", "kin_selection", "empathy"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Non-verbal communication (NVC) (optional). (a) Describe the function of eye contact. (b) (i) Describe the aim(s) and method/procedure of a research study relating to nurture (learned behaviour) in NVC. You must include the name of the researcher(s)/name of study. (ii) Explain how the results of this study support the contribution of nurture (learned behaviour) in NVC. (c) Nazia is sitting on a bus. A woman sits on the seat next to her. Nazia feels uncomfortable for the rest of her journey. Using your knowledge of personal space in NVC, explain Nazia's discomfort.",
+                  "question_type": "essay",
+                  "tags": ["psychology", "nonverbal_communication", "personal_space"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Spanish Reading",
+      "subject_code": "SPA-R",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "8 May 2024",
+          "time": "1:00 PM - 2:30 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 30. Attempt ALL questions. Write your answers clearly, in English, in the spaces provided in this booklet. You may use a Spanish dictionary. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. There is a separate question and answer booklet for Writing. You must complete your answer for Writing in the question and answer booklet for Writing. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Text 1",
+                  "question_text": "You read an article about the positive aspects of school summer holidays. [Text in Spanish]. (a) Pupils have demanding routines during the school year. (i) What do they have to do every day? State any two things. (ii) What do children need after a year of studying? Give details. (b) According to the article, what happens as a result of spending so much time with your family? State three things. (c) In the holidays, children are usually outdoors more often. What are the benefits of this? Complete the following sentence. (d) All good things come to an end! What will the next school year offer? State any two things.",
+                  "question_type": "translation",
+                  "tags": ["spanish", "reading", "holidays"],
+                  "source_text": {
+                    "canonical": "Los aspectos positivos de las vacaciones escolares de verano. Todo el mundo reconoce que los alumnos tienen unas rutinas con altos niveles de exigencia durante el año escolar. Cada día, deben levantarse temprano, realizar actividades extraescolares y hacer los deberes. Así que, después de un año de estudio, los niños necesitan el descanso físico y emocional. El verano trae el regalo de jornadas largas que tienen un ritmo más relajado y de tiempo de calidad. Además, pasar tanto tiempo con tu familia resulta en una mejor relación entre padres e hijos, un aumento en la confianza de los niños y el desarrollo de nuevas destrezas. Durante las vacaciones de verano, los niños suelen estar más a menudo al aire libre. Esto tiene beneficios tales como estar en contacto con la naturaleza y aprender a respetar el medio ambiente. Mientras que las vacaciones son necesarias, ¡todo lo bueno se acaba! El final de las vacaciones significa la bienvenida de otro ciclo académico. El próximo año escolar ofrecerá otros retos, asignaturas distintas, conocimientos más profundos. ¡Y por supuesto una nueva mochila!",
+                    "language": "Spanish",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 2",
+                  "question_text": "You read about digital nomads, people who work online in various locations. [Text in Spanish]. (a) What are the advantages of being a digital nomad? State any two. (b) The Canary Islands are a magnet for digital nomads. Why is this? Give any two reasons. (c) Carolina Velázquez attended the Nomad City event. (i) Why did Carolina choose to attend the event? Give two reasons. (ii) Why did she become a digital nomad? Complete the following sentence. (d) According to Fernando Gallardo, digital nomads support the regional economy. (i) In what way do they do this? (ii) What does Fernando predict for the next few years in the Canary Islands?",
+                  "question_type": "translation",
+                  "tags": ["spanish", "reading", "digital_nomads"],
+                  "source_text": {
+                    "canonical": "Trabajar como nómada digital. Recientemente se habla mucho de un fenómeno nuevo, los nómadas digitales, que utilizan las nuevas tecnologías para trabajar. Hay muchas ventajas de ser nómada digital. Se puede vivir en diferentes lugares del mundo, disfrutar de una buena calidad de vida y además, conocer una gran variedad de culturas. Las Islas Canarias son un imán que cada año atrae a más nómadas digitales, gracias a su paisaje increíble, su estilo de vida relajado, y hace sol todo el año. En Gran Canaria, tiene lugar la Nomad City, un evento europeo centrado en el trabajo remoto. Carolina Velázquez, una de los participantes, explica: 'Elegí asistir al evento para establecer contactos profesionales y descubrir los últimos avances tecnológicos. Decidí hacerme nómada digital porque quería escaparme del ruido de la ciudad y evitar el estrés del viaje diario'. Según Fernando Gallardo, especialista en turismo en las Islas Canarias, lo bueno es que los nómadas digitales apoyan la economía regional porque gastan dinero en productos locales. Predice Fernando para los próximos años: más de un millón de trabajadores internacionales en las Islas Canarias.",
+                    "language": "Spanish",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 3",
+                  "question_text": "You read an article about Pan American Day (el Día de las Américas) that people celebrate in the USA and Latin America. [Text in Spanish]. (a) What are the aims of Pan American Day? State two things. (b) Museums organise cultural activities on Pan American Day. (i) What exhibition can you see at the Museum of American Art in Washington DC? Tick (✓) the correct statement. (ii) In Bogota in Colombia, there are statues representing issues affecting the country. What are these issues? State any three. (c) In Santa Ana school in Bolivia, Pan American Day has become a significant event. (i) What did the pupils do last year? State any two things. (ii) Why, according to the Head Teacher, Juana Guillén, do they sing the Anthem of the Americas? Give two reasons.",
+                  "question_type": "translation",
+                  "tags": ["spanish", "reading", "culture"],
+                  "source_text": {
+                    "canonical": "Día de las Américas. Todos los 14 de abril se celebra el Día de las Américas con el objetivo de celebrar la unión entre los países y promover el intercambio cultural. Las exhibiciones más representativas del Día de las Américas. En el Día de las Américas se realizan varias actividades culturales. En el Museo de Arte Americano en Washington DC se exhiben muchas obras de arte latinoamericano tales como joyería de plata y ropa tradicional. Un museo en Bogotá, Colombia, tiene estatuas que representan algunos de los temas que afronta el país como la justicia, los derechos humanos, la pobreza y el cambio climático. Celebraciones en una escuela en Bolivia. En los últimos diez años, en la escuela Santa Ana en Bolivia, la conmemoración del Día de las Américas ha llegado a ser un evento significativo. El año pasado, los alumnos investigaron la historia de los países, miraron videos de fiestas típicas y pintaron unas banderas enormes. La directora de la escuela, Juana Guillén, nos habló de las celebraciones: 'En la escuela cantamos el Himno de las Américas porque es un símbolo de libertad y nos dice que todos estamos en el mismo barco. ¡Qué bonito es celebrar el Día de las Américas!'",
+                    "language": "Spanish",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": null,
+  "report": null
+}

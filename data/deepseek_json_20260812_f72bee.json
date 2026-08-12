@@ -1,0 +1,966 @@
+{
+  "document_metadata": {
+    "document_id": "SQA_N5_2025",
+    "year": 2025,
+    "title": "National 5 Examinations",
+    "publisher": "Scottish Qualifications Authority",
+    "publication_date": "2025",
+    "price": null,
+    "total_pages": 209,
+    "total_candidates": null,
+    "total_schools": null,
+    "total_papers_taken": null,
+    "state_aided": null
+  },
+  "subjects": [
+    {
+      "subject_name": "Accounting",
+      "subject_code": "ACC",
+      "subject_category": "Vocational",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "13 May 2025",
+          "time": "9:00 AM - 11:00 AM",
+          "duration_minutes": 120,
+          "instructions": "Total marks - 130. SECTION 1 - 70 marks Attempt BOTH questions. SECTION 2 - 60 marks Attempt ALL questions. Write your answers clearly in the workbook provided. You may use a calculator. All working should be shown fully, and clearly labelled. Use blue or black ink. Before leaving the examination room you must give your workbook to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "min_questions_to_attempt": 2,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "PART A: Use pages 02-05 of your workbook to answer this question. The following transactions relate to the accounts of Molly Chambers who started her business in May: VAT is to be applied at 20% where appropriate. 2 May Molly started her business by depositing £50,000 in the Bank. 3 May Purchased goods worth £35,000 plus VAT on credit from KCM Supplies. 4 May Took £1,500 out of the Bank to use as Cash in the business. 5 May Received a Bank Loan worth £20,000. 7 May Purchased Equipment for £10,000 plus VAT on credit from Tech 2U. 8 May Recorded Sales in the first week of £15,000 plus VAT: 30% of this amount was received by bank transfer; the remainder was a sale to Dodson and Sons on credit. 13 May Paid Cash for Office Expenses worth £90 (including VAT). 15 May Received a Credit Note from KCM Supplies for returned goods worth £350 plus VAT. (a) Using the information given above, make the necessary entries in Molly Chambers' ledger accounts. NOTE — Use the Bank (Cash Equivalents) Account and VAT Account that have been pre-named in the workbook. Answer the following questions at the top of page 06 of your workbook. (b) State 2 benefits to Molly of buying goods on credit. (c) Name the document Molly would have received from KCM Supplies for the transaction on 3 May. (d) State in which section of the Financial Statements the Bank Loan would be shown.",
+                  "question_type": "bookkeeping",
+                  "tags": ["accounting", "ledger", "VAT", "credit"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Make entries in Molly Chambers' ledger accounts." },
+                    { "subpart_id": "b", "text": "State 2 benefits of buying goods on credit." },
+                    { "subpart_id": "c", "text": "Name the document received from KCM Supplies." },
+                    { "subpart_id": "d", "text": "State in which section the Bank Loan would be shown." }
+                  ]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Use pages 08-09 of your workbook to answer this question. Sheila Blackwood is the owner of Rustic Comfort, a manufacturer of garden benches. She has provided the following information: 1. The opening cash balance on 1 April Year 2 is expected to be £18,000. 2. Sales (in units) are expected to be as follows: March 500, April 600, May 650, June 800, July 900. The selling price per bench for credit sales will be £150 on one month's credit. Cash sales will receive a discount of 20% on this selling price. 60% of monthly sales will be on credit and 40% will be cash sales. 3. Monthly production of garden benches will be: March 620, April 700, May 750, June 800, July 950. Material costs of £40 per bench will be paid in the month following production. Labour costs of £12 per hour will be paid in the same month as production. Each bench takes 3 labour hours to manufacture. During May and June only, 2 employees will each be offered 25 hours overtime per month. They will be paid at £18 per hour. Variable overheads of £10 per bench will be paid for in the month before production. 4. Fixed costs are £4,000 per month for April and May but will increase by 10% in June. 5. Two old delivery vans will be sold in April for £4,500 each. 6. Rustic Comfort will purchase a new delivery van costing £26,000. A 10% deposit will be paid in April, with the remaining balance being paid over the next 4 months in equal instalments. 7. Rent payable is £2,250 per month but will rise by 20% in May. (a) Prepare a Cash Budget for the 3 months, April to June, clearly showing the opening and closing balances for each month. (b) Describe the following accounting terms: (i) Break Even Point (ii) Margin of Safety (iii) Indirect Cost.",
+                  "question_type": "calculation",
+                  "tags": ["accounting", "cash_budget", "break_even"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Prepare a Cash Budget for April to June." },
+                    { "subpart_id": "b", "text": "Describe Break Even Point, Margin of Safety, and Indirect Cost." }
+                  ]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "3",
+                  "question_text": "The following balances are taken from the ledger accounts of Grant's Fashion Boutique on 31 December Year 4. [List of balances provided]. NOTES AT 31 DECEMBER YEAR 4: (1) Inventory is £4,100. (2) A Provision for Doubtful Debts of 5% of Trade Receivables is to be created. (3) Rent still to be paid was £2,000. (4) Insurance paid in advance was £250. (5) Depreciation of Equipment for the year is 10% on cost. Select the necessary information and prepare the Income Statement for the year ended 31 December Year 4 on pages 10-11 of your workbook.",
+                  "question_type": "bookkeeping",
+                  "tags": ["accounting", "income_statement"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Use pages 12-14 of your workbook to answer this question. The following Profit for the Year summary is for Jose Nadal's business for Year 2. Sales Revenue 200,000 Cost of Sales 132,000 Gross Profit 68,000 Expenses 22,000 Profit for the Year 46,000. (a) Using the formulae sheet provided on the previous page, calculate the following ratios for Year 2: Gross Profit Ratio, Profit for the Year Ratio, Expenses Ratio. Information for Year 3 is as follows: Sales Revenue £240,000, Gross Profit Ratio 28%, Profit for the Year Ratio 17%, Return on Equity Employed 30%, Trade Receivables Collection Period 54.75 days. (b) Calculate the following figures for Year 3, showing all working. (i) Gross Profit (ii) Cost of Sales (iii) Profit for the Year (iv) Expenses (v) Opening Equity. (c) Calculate the Average Trade Receivables for Year 3 if Sales are 80% on credit. (d) Suggest one way in which the following ratios can be improved. You should give a different suggestion for each ratio. (i) Gross Profit Ratio (ii) Trade Receivables Collection Period (iii) Return on Equity Employed.",
+                  "question_type": "calculation",
+                  "tags": ["accounting", "ratios", "financial_analysis"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Calculate Gross Profit Ratio, Profit for the Year Ratio, Expenses Ratio for Year 2." },
+                    { "subpart_id": "b", "text": "Calculate Gross Profit, Cost of Sales, Profit for the Year, Expenses, and Opening Equity for Year 3." },
+                    { "subpart_id": "c", "text": "Calculate Average Trade Receivables for Year 3." },
+                    { "subpart_id": "d", "text": "Suggest improvements for each ratio." }
+                  ]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "The Trial Balance for Gould Enterprises has been partially completed. The following ledger balances have still to be entered: Heat and Light £9,800, Inventory £12,000, Provision for Depreciation of Equipment £18,500, Trade Payables £39,000, Rent £28,400, Carriage In £3,200, Discount Received £1,900, Bad Debts £2,400, Loan £30,000, Purchases Returns £4,700, Equity? On the worksheet provided on page 15 of your workbook, you are required to: (a) Enter the above balances into the correct column of the Trial Balance. (b) Calculate and enter the Equity Balance. (c) Enter the Trial Balance Totals. (d) State the name of 2 types of error which would not be revealed by a Trial Balance.",
+                  "question_type": "bookkeeping",
+                  "tags": ["accounting", "trial_balance", "errors"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Enter balances into the correct column of the Trial Balance." },
+                    { "subpart_id": "b", "text": "Calculate and enter the Equity Balance." },
+                    { "subpart_id": "c", "text": "Enter the Trial Balance Totals." },
+                    { "subpart_id": "d", "text": "State 2 types of error not revealed by a Trial Balance." }
+                  ]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Use pages 16-17 of your workbook to answer this question. Sandra Love is a sole trader who produces 3 styles of wedding cake - Round, Oval and Square. They are all handmade and a total of 11,200 labour hours are available. Total fixed costs amount to £168,000. Demand for the products is expected to be: Round 2,500, Oval 1,200, Square 900. The following figures are also available: Per unit Round: Selling Price £140, Variable Costs £60, Labour 2 hours; Oval: Selling Price £265, Variable Costs £90, Labour 5 hours; Square: Selling Price £190, Variable Costs £55, Labour 3 hours. (a) Using the above information, calculate the: (i) labour hours required to meet current demand for each product, and in total (ii) contribution per unit for each product (iii) contribution per labour hour for each product. (b) State the order of priority to maximise profit. (c) (i) Calculate the hours that should be allocated to the production of each product to maximise profit. (ii) Calculate the maximum profit that can be made by Sandra.",
+                  "question_type": "calculation",
+                  "tags": ["accounting", "costing", "contribution", "profit_maximisation"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Calculate labour hours required, contribution per unit, and contribution per labour hour." },
+                    { "subpart_id": "b", "text": "State the order of priority to maximise profit." },
+                    { "subpart_id": "c", "text": "Calculate hours allocated to each product and maximum profit." }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Administration and IT",
+      "subject_code": "ADM",
+      "subject_category": "Vocational",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "30 April 2025",
+          "time": "10:00 AM - 12:00 NOON",
+          "duration_minutes": 120,
+          "instructions": "Before leaving the examination room, place this cover sheet and your printouts inside the clear envelope provided. Hand this envelope to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Cover sheet for Administration and IT exam. This is the front cover for the practical examination component rather than a question paper.",
+                  "question_type": "essay",
+                  "tags": ["administration", "IT", "cover_sheet"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Chemistry",
+      "subject_code": "CHE",
+      "subject_category": "STEM",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "1 May 2025",
+          "time": "1:00 PM – 3:30 PM",
+          "duration_minutes": 150,
+          "instructions": "Total marks - 100. SECTION 1 - 25 marks Attempt ALL questions. Instructions for the completion of Section 1 are given on page 02. SECTION 2 - 75 marks Attempt ALL questions. You may refer to the Chemistry Data Booklet for National 5. Write your answers clearly in the spaces provided in this booklet. Additional space for answers and rough work is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Any rough work must be written in this booklet. You should score through your rough work when you have written your final copy. Use blue or black ink. Before leaving the examination room you must give this booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "section_title": "Section 1 (Multiple Choice)",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1-25",
+                  "question_text": "Multiple choice questions on various chemistry topics. Answers to be recorded on the answer grid.",
+                  "question_type": "short_answer",
+                  "tags": ["chemistry", "multiple_choice", "atomic_structure", "bonding", "reactions"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "section_title": "Section 2",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "(a) The reaction of zinc with sulfuric acid, H2SO4(aq), is shown. (i) State the test, including the result, for hydrogen gas. (ii) A student was asked to draw a diagram of the apparatus used to collect and measure the volume of hydrogen gas produced during the reaction. Their diagram is shown. Describe one way in which the student's diagram is incorrect. (iii) Name the technique that could be used to obtain a dry sample of zinc(II) sulfate. (b) The volume of hydrogen gas collected over time when zinc powder is added to 100 cm3 of dilute sulfuric acid was recorded. (i) Calculate the average rate of reaction for the first 50 seconds. (ii) Add a curve to the graph to show the results that would be expected if the experiment was repeated using the same mass of zinc lumps. (iii) A similar experiment was carried out using the same mass of zinc powder and the same volume and concentration of hydrochloric acid in place of sulfuric acid. Predict the volume of gas produced.",
+                  "question_type": "calculation",
+                  "tags": ["chemistry", "rates", "hydrogen", "gas_collection"],
+                  "subparts": [
+                    { "subpart_id": "a", "text": "Test for hydrogen, apparatus correction, obtaining dry zinc sulfate." },
+                    { "subpart_id": "b", "text": "Rate calculation, graph prediction, gas volume prediction." }
+                  ]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Oxygen is an odourless, colourless gas that is present in the Earth's atmosphere. (a) Draw a diagram, showing all the outer electrons, to represent a molecule of oxygen, O2. (b) Name an element that has similar chemical properties to oxygen. (c) State the relationship between temperature and the solubility of the compound from the graph. (d) (i) State the name used to describe the shape of an oxygen fluoride molecule. (ii) Circle the correct words to complete the sentence.",
+                  "question_type": "short_answer",
+                  "tags": ["chemistry", "oxygen", "bonding", "solubility"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Plastics which soften when heated are classed as thermosoftening plastics. (a) (i) Draw the monomer used to make PVC. (ii) State the term used to describe a molecule containing only two atoms. (b) (i) Complete the graph to show the melting point for each of the plastics. (ii) Suggest why PVC could not be used as a container for boiling water.",
+                  "question_type": "short_answer",
+                  "tags": ["chemistry", "polymers", "PVC", "thermosoftening"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Many medicines are compounds that contain carbon atoms. (a) Name the functional group that is present in both L-DOPA and ibuprofen but is not present in dopamine. (b) (i) Name the type of addition reaction that involves the addition of hydrogen. (ii) State what is meant by the term catalyst. (c) Circle the chiral carbon in the ibuprofen structure. (d) Name the medicine from the table which would be described as an antagonist.",
+                  "question_type": "short_answer",
+                  "tags": ["chemistry", "medicines", "functional_groups", "chiral_carbon"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Petrol is a fuel used in some car engines. (a) State what is meant by the term fuel. (b) (i) Draw a structure for iso-octane. (ii) State the test, including the result, that could be used to distinguish between a sample of iso-butane and iso-butene. (c) (i) State the effect that increasing the number of branches in alkanes has on the flash point. (ii) Predict the flash point of the alkane shown. (d) (i) Suggest why oxygenates help petrol burn. (ii) Explain why ethanol has a higher boiling point than methanol.",
+                  "question_type": "short_answer",
+                  "tags": ["chemistry", "fuels", "hydrocarbons", "alkanes"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Fertilisers are substances which restore the elements essential for healthy plant growth to the soil. Using your knowledge of chemistry, describe the chemistry of fertilisers.",
+                  "question_type": "essay",
+                  "tags": ["chemistry", "fertilisers", "agriculture"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Radioactive decay occurs when unstable radioisotopes emit radiation to become more stable. (a) State the part of the atom involved in radioactive decay. (b) (i) Name the other elements present in sodium hydrogen phosphate. (ii) State how the half-life of phosphorus-32 present in sodium hydrogen phosphate compares to the half-life of a pure phosphorus-32 sample. (c) (i) Name the element represented by X in the beta decay equation. (ii) Calculate the half-life of iodine-131. (d) Complete the graph for cobalt-60 by adding the scale to the x-axis and the label to the x-axis.",
+                  "question_type": "calculation",
+                  "tags": ["chemistry", "radioactivity", "half_life", "isotopes"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Read the passage about The Mole. (a) State the meaning of the Latin term 'moles'. (b) Write the nuclide notation for the carbon atom used to define Avogadro's number. (c) Calculate the mass, in grams, of 6.02 × 10^23 water molecules. (d) Suggest why the number of electrons was not considered when calculating the mass of a carbon atom. (e) Complete the table for methane.",
+                  "question_type": "calculation",
+                  "tags": ["chemistry", "mole", "avogadro", "mass"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Propanol is an alcohol containing three carbon atoms. (a) (i) State the term used to describe the two possible structures of propanol. (ii) Draw and name one of the structures of propanol. (b) Balance the equation for the combustion of propanol. (c) (i) Explain why the use of a draught shield improves the accuracy of the student's results. (ii) Calculate the average temperature change and the average energy absorbed by the water.",
+                  "question_type": "calculation",
+                  "tags": ["chemistry", "alcohols", "combustion", "energy"]
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "Sodium carbonate, Na2CO3, is a white, water-soluble compound. (a) (i) State the term used to describe liquids in which substances dissolve to form solutions. (ii) (A) Name the monomer used to make poly(ethenol). (B) Suggest why ethanol could not be used as a monomer in an addition polymerisation reaction. (b) (i) State the name given to the titration technique. (ii) Suggest why an indicator is added to the flask. (iii) Calculate the concentration of the hydrochloric acid.",
+                  "question_type": "calculation",
+                  "tags": ["chemistry", "sodium_carbonate", "polymers", "titration"]
+                },
+                {
+                  "question_number": "11",
+                  "question_text": "A neutralisation reaction between lithium oxide and nitric acid is shown. (a) Name the salt produced. (b) Calculate the mass of lithium oxide required to prepare 250 cm3 of 0.5 mol/l solution. (c) Name substance X in the other neutralisation reaction. (d) (i) State the term used to describe any reaction that releases heat energy. (ii) Calculate the enthalpy change for the potential energy diagram. (iii) Circle the correct words to show the effect of a catalyst on activation energy and enthalpy change.",
+                  "question_type": "calculation",
+                  "tags": ["chemistry", "neutralisation", "enthalpy", "catalysts"]
+                },
+                {
+                  "question_number": "12",
+                  "question_text": "The reactivity series lists metals in order of reactivity. Using your knowledge of chemistry, suggest experiment(s) that a student could carry out to place calcium, copper, tin and zinc into a reactivity series.",
+                  "question_type": "essay",
+                  "tags": ["chemistry", "reactivity_series", "metals"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Design and Manufacture",
+      "subject_code": "DES",
+      "subject_category": "Vocational",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "2025",
+          "time": "N/A",
+          "duration_minutes": null,
+          "instructions": "Design brief 3 - relaxation station. Before you start to write your specification, you must select a brief and read the 'Instructions for candidates'. These give details of the skills you must demonstrate and the type of evidence you must provide. You should speak to your teacher before you start if you are unclear about what is required for this assessment. You should use information from the brief and findings from the research to complete the specification below. Design brief 3 - relaxation station: The company would like a proposal for a product that stores different items used when relaxing, such as books, drinks cups, snacks or candles. The product must be inspired by 'retro design', portable and easy to clean.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Research pro forma for Design brief 3 - relaxation station. Specification: The product must allow you to demonstrate appropriate practical skills.",
+                  "question_type": "essay",
+                  "tags": ["design", "manufacture", "research", "specification"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "English",
+      "subject_code": "ENG",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "6 May 2025",
+          "time": "9:00 AM - 10:00 AM",
+          "duration_minutes": 60,
+          "instructions": "Total marks - 30. Attempt ALL questions. Write your answers clearly in the answer booklet provided. In the answer booklet you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give your answer booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Look at lines 1-7. Using your own words as far as possible, explain what impression we are given of the writer. You should make two key points in your answer.",
+                  "question_type": "short_answer",
+                  "tags": ["english", "reading", "analysis"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Look at lines 8-12. By referring to one example of word choice and one example of sentence structure, explain how the writer makes it clear that writing can be difficult.",
+                  "question_type": "short_answer",
+                  "tags": ["english", "analysis", "word_choice", "sentence_structure"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Look at line 13 'I didn't feel like I was getting anywhere; then came Taylor.' By referring to any part of this sentence, explain how it helps to provide a link between the writer's ideas at this point in the passage.",
+                  "question_type": "short_answer",
+                  "tags": ["english", "analysis", "structure"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Look at lines 19-25. Using your own words as far as possible, summarise what the writer already knew about Taylor Swift. You should make four key points in your answer.",
+                  "question_type": "short_answer",
+                  "tags": ["english", "summary", "reading"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Look at lines 26-31. By referring to one example of language, explain how the writer makes it clear that Frankie is in control of the situation.",
+                  "question_type": "short_answer",
+                  "tags": ["english", "analysis", "language"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Look at lines 32-43. Using your own words as far as possible, explain which aspects of the song appealed to the writer. You should make six key points in your answer.",
+                  "question_type": "short_answer",
+                  "tags": ["english", "summary", "analysis"]
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "Look at lines 44-52. Using your own words as far as possible, explain how listening to Taylor Swift has affected the writer. You should make four key points in your answer.",
+                  "question_type": "short_answer",
+                  "tags": ["english", "summary", "analysis"]
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Look at lines 53-63. By referring to two examples of language, explain how the writer makes it clear that Taylor Swift is an exceptional artist.",
+                  "question_type": "short_answer",
+                  "tags": ["english", "analysis", "language"]
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "Look at lines 64-68. Select any expression from these lines and explain how it contributes to the passage's effective conclusion.",
+                  "question_type": "short_answer",
+                  "tags": ["english", "analysis", "conclusion"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "French Reading",
+      "subject_code": "FRE-R",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "20 May 2025",
+          "time": "1:00 PM - 2:30 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 30. Attempt ALL questions. Write your answers clearly, in English, in the spaces provided in this booklet. You may use a French dictionary. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. There is a separate question and answer booklet for Writing. You must complete your answer for Writing in the question and answer booklet for Writing. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Text 1",
+                  "question_text": "You read an article about working from home. [Text in French]. (a) Gaëtan says he was a little scared about working from home. What two reasons does he give for this? (b) He talks about how he now loves working from home. (i) Why is he less stressed? State any two things. (ii) He is able to organise his working life around his daily life. Give two examples of this. (iii) Gaëtan says he has saved money. Give any two examples of this. (c) What disadvantages does he mention? State any one thing. (d) Working from home suits Gaëtan. What does he say? Complete the sentence.",
+                  "question_type": "translation",
+                  "tags": ["french", "reading", "work_from_home"],
+                  "source_text": {
+                    "canonical": "Depuis 2020, le télétravail est devenu de plus en plus populaire. Gaëtan raconte son expérience : Lorsqu'on nous a dit qu'on devait travailler à la maison, j'avais un peu peur car je n'étais pas très doué en informatique et je n'avais jamais fait de réunions en ligne. Mais au bout de quelques semaines j'étais presque expert et maintenant j'adore travailler à domicile. D'abord je suis moins stressé car je peux me lever plus tard et comme je ne dois plus aller au bureau, je ne passe pas mon temps dans les embouteillages. Deuxièmement je peux organiser ma journée professionnelle en fonction de ma vie quotidienne. Par exemple, je peux faire les courses aux heures les moins fréquentées, et aller chercher mon fils après l'école. Finalement j'économise énormément d'argent. Je n'ai pas besoin de payer quelqu'un pour promener mon chien, et comme j'ai vendu ma voiture, je n'ai pas de frais d'essence. Les seuls inconvénients sont que je n'arrête pas de grignoter et j'ai pris du poids. Je viens de commencer à faire de la natation pour être plus actif. Je sais que le télétravail n'est pas pour tout le monde mais ça marche pour moi. Je suis plus détendu et je dépense moins d'argent.",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 2",
+                  "question_text": "You read an article about using mobile phones to learn new skills. [Text in French]. (a) Why did Axel not like his English lessons at school? Complete the sentence. (b) Why did he decide to learn Japanese? State two things. (c) Axel started to use an app to take lessons. In what ways does he use his phone to further develop his language skills? State any one thing. (d) Susana then talks about her experiences. Why is she interested in music? State two things. (e) She has been learning the guitar on YouTube for a few months. Why does she like this way of learning? State any two things. (f) Susana has made a lot of progress. What does she hope to be able to do in July?",
+                  "question_type": "translation",
+                  "tags": ["french", "reading", "learning", "technology"],
+                  "source_text": {
+                    "canonical": "On utilise de plus en plus les portables comme un outil d'apprentissage. Axel et Susana parlent de leurs expériences. Axel: A l'école je n'aimais vraiment pas les cours d'anglais. Ils étaient difficiles à suivre et on n'utilisait pas de technologie pendant les cours. J'ai décidé d'apprendre le japonais car j'avais visité le Japon quand j'étais petit et l'histoire de ce pays m'a toujours fasciné. J'ai donc commencé à utiliser une application pour prendre des leçons sur mon portable. Pour développer davantage mes compétences linguistiques, je me sers de dictionnaires en ligne et je fais des conversations-vidéo avec une personne japonaise. Pour moi, cette manière d'apprendre est plus amusante. Susana: Je m'intéresse à la musique car ma mère est chanteuse et mon frère joue de la batterie. De plus, j'ai toujours voulu apprendre à jouer d'un instrument, et ma tante m'a offert une guitare pour Noël. Depuis quelques mois je regarde des tutoriels de guitare sur YouTube. J'aime beaucoup cette façon d'apprendre car c'est moins cher que les cours traditionnels et je peux les faire chez moi. Je peux aussi revoir les clips à volonté. J'ai déjà fait beaucoup de progrès et au mois de juillet j'espère pouvoir jouer la chanson préférée de ma sœur à son mariage.",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 3",
+                  "question_text": "You read this article in a French magazine about the growing popularity of street art. [Text in French]. (a) You can see street art all over Europe. (i) What does street art allow artists to do? State any one thing. (ii) What do the artists often use? State two things. (b) The French street artist C215 has created a painting on a block of flats in Paris in support of Ukraine. What does this painting show? State any two things. (c) James Colomina is another French street artist. (i) What does the article say about him? Complete the sentence. (ii) Where did he display his first sculpture? (iii) The article talks about one of his most famous sculptures. What does it say? (d) Tvboy is an Italian street artist who has painted the Spanish footballer Alexia Putellas. (i) Where is the painting? Complete the sentence. (ii) What is the slogan on the painting?",
+                  "question_type": "translation",
+                  "tags": ["french", "reading", "street_art"],
+                  "source_text": {
+                    "canonical": "Le street art se voit partout en Europe. C'est un moyen pour les artistes de s'exprimer librement dans les espaces publics. Les artistes peuvent faire passer leurs messages à un grand nombre de personnes et ainsi les faire réfléchir. Les artistes utilisent souvent des couleurs vives et des images frappantes. C215 est un street artiste français qui exprime son soutien à l'Ukraine. C215 a fait une peinture sur un immeuble à Paris. Cette peinture représente le visage d'une petite fille qui est peinte aux couleurs du drapeau ukrainien. Elle porte aussi une couronne de fleurs ukrainiennes. James Colomina est un autre street artiste français. Il fait des sculptures de personnages tout en rouge. Il a installé sa première sculpture sur le toit de son atelier mais une de ses sculptures les plus célèbres est celle d'un homme avec une tête en forme de pomme ! Le street artiste italien, Tvboy, a réalisé une peinture rendant hommage à Alexia Putellas, une joueuse de football de l'équipe nationale d'Espagne. La peinture se trouve sur un mur dans un quartier animé de Barcelone. Il a peint la footballeuse avec une cape de super-héroïne accompagnée du slogan « suivez-vos rêves ».",
+                    "language": "French",
+                    "script": "Latin"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "French Writing",
+      "subject_code": "FRE-W",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "20 May 2025",
+          "time": "1:00 PM - 2:30 PM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 20. Write your answer clearly, in French, in the space provided in this booklet. You may use a French dictionary. Additional space for answers is provided at the end of this booklet. Use blue or black ink. There is a separate question and answer booklet for Reading. You must complete your answers for Reading in the question and answer booklet for Reading. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "You are preparing an application for the job advertised below and you write an e-mail in French to the company. [Job advertisement for a receptionist at Camping le beau lac]. To help you to write your e-mail, you have been given the following checklist. You must include all of these points: personal details (name, age, where you live), school/college/education experience until now, skills/interests you have which make you right for the job, related work experience, why you would like to work on a campsite, any links to a French-speaking country. Use all of the above to help you write the e-mail in French. The e-mail should be approximately 120-150 words. You may use a French dictionary.",
+                  "question_type": "essay",
+                  "tags": ["french", "writing", "application"],
+                  "target_language": "French"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Gàidhlig (Gaelic) Reading",
+      "subject_code": "GAL-R",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "2 May 2025",
+          "time": "1:00 PM – 2:40 PM",
+          "duration_minutes": 100,
+          "instructions": "Total marks - 30. Read the passage and attempt ALL questions. Write your answers clearly in the booklet. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. There is a separate answer booklet for Literature. Put your answers for Literature in the answer booklet for Literature. Before leaving the examination room, you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Dè am prìomh amas a tha aig a' bhuidheann charthannais seo? (What is the main aim of this charitable organisation?)",
+                  "question_type": "translation",
+                  "tags": ["gaelic", "reading", "comprehension"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Thoir geàrr-chunntas air na h-adhbharan a chaidh a' bhuidheann seo a stèidheachadh. (Summarise the reasons this organisation was established.)",
+                  "question_type": "translation",
+                  "tags": ["gaelic", "reading", "summary"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Ainmich dà dhòigh anns am bi a' bhuidheann ag obair san latha an-diugh. (Name two ways in which the organisation works today.)",
+                  "question_type": "translation",
+                  "tags": ["gaelic", "reading", "comprehension"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "Dè tha a' dearbhadh gu bheil an carthannas a' tairgsinn cothroman ionnsachaidh fad-bheatha? (What proves that the charity offers lifelong learning opportunities?)",
+                  "question_type": "translation",
+                  "tags": ["gaelic", "reading", "comprehension"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "(a) Carson a tha an carthannas a' cumail an aire gu sònraichte air daoine òga a tha a' fuireach an sgìre bochda? (b) Dè an dà dòigh-smaoineachaidh a tha aig daoine òga a tha a' fuireach anns na sgìrean seo? (c) Dè na faclan sònraichte a tha an sgrìobhadair a' cleachdadh gus dèanamh soilleir gur e obair fheumail a tha an carthannas a' dèanamh leotha?",
+                  "question_type": "translation",
+                  "tags": ["gaelic", "reading", "analysis"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Ainmich tri buannachdan a gheibh sgoilearan às na pròiseactan a bhios an carthannas a' ruith. (Name three benefits pupils get from the projects the charity runs.)",
+                  "question_type": "translation",
+                  "tags": ["gaelic", "reading", "comprehension"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "7",
+                  "question_text": "(a) Ainmich ceithir ceumannan a ghabh Daibhidh Maclain gus an duine air an t-sràid a chuideachdadh. (b) Dh'èigh e, 'an cluinn thu mi, an cluinn thu mi?' ach cha tàinig freagairt. Dè a' bhuaidh a tha aig faclan Dhàibhidh air an earrainn? (c) Dè tha a' dearbhadh gun do dhèilig Daibhidh ris an t-suidheachadh anns an dòigh cheart?",
+                  "question_type": "translation",
+                  "tags": ["gaelic", "reading", "analysis"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "8",
+                  "question_text": "Dè, nad bheachd-sa, an 'iomadh buannachd' a tha an sgrìobhadair a' ciallachadh? (In your opinion, what 'many benefits' does the writer mean?)",
+                  "question_type": "translation",
+                  "tags": ["gaelic", "reading", "opinion"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "9",
+                  "question_text": "A' smaoineachadh air na leugh thu san earrainn gu lèir, ainmich feartan a dh'fheumadh a bhith aig neach a bha airson a dhol an sàs ann an obair ciad chobhair. (Thinking about what you read in the whole passage, name qualities a person would need to get involved in first aid work.)",
+                  "question_type": "translation",
+                  "tags": ["gaelic", "reading", "evaluation"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "10",
+                  "question_text": "Dè cho soirbheachail 's a bha an sgrìobhadair ann a bhith gad bhrosnachadh a dhol an sàs ann an obair shaor-thoileach? Thoir adhbhar airson do bheachd le fianais bhon teacsa. (How successful was the writer in encouraging you to get involved in voluntary work? Give a reason for your opinion with evidence from the text.)",
+                  "question_type": "translation",
+                  "tags": ["gaelic", "reading", "evaluation"],
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "German Listening",
+      "subject_code": "GER-L",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "8 May 2025",
+          "time": "11:00 AM - 11:30 AM (approx)",
+          "duration_minutes": 30,
+          "instructions": "This paper must not be seen by any candidate. The material overleaf is provided for use in an emergency only (for example, the recording or equipment proving faulty) or where permission has been given in advance by SQA for the material to be read to candidates with additional support needs. The material must be read exactly as printed.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Item 1",
+                  "question_text": "You listen to a report about young people and what they do in their free time. [German text about stress, loneliness, and sport]. Questions based on the listening passage.",
+                  "question_type": "translation",
+                  "tags": ["german", "listening", "free_time"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Item 2",
+                  "question_text": "Martina and Thomas are discussing what they do in their free time. [German dialogue about hobbies, sport, and plans]. Questions based on the listening passage.",
+                  "question_type": "translation",
+                  "tags": ["german", "listening", "hobbies", "dialogue"],
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "German Writing",
+      "subject_code": "GER-W",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "8 May 2025",
+          "time": "9:00 AM - 10:30 AM",
+          "duration_minutes": 90,
+          "instructions": "Total marks - 20. Write your answer clearly, in German, in the space provided in this booklet. You may use a German dictionary. Additional space for answers is provided at the end of this booklet. Use blue or black ink. There is a separate question and answer booklet for Reading. You must complete your answers for Reading in the question and answer booklet for Reading. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "You are preparing an application for the job advertised below and you write an e-mail in German to the company. [Job advertisement for a holiday village worker with children]. To help you to write your e-mail, you have been given the following checklist. You must include all of these points: personal details (name, age, where you live), school/college/education experience until now, skills/interests you have which make you right for the job, related work experience, which activities you can do with the children, your experience of travelling abroad. Use all of the above to help you write the e-mail in German. The e-mail should be approximately 120-150 words. You may use a German dictionary.",
+                  "question_type": "essay",
+                  "tags": ["german", "writing", "application"],
+                  "target_language": "German"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Health and Food Technology",
+      "subject_code": "HFT",
+      "subject_category": "Vocational",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "26 May 2025",
+          "time": "1:00 PM - 2:50 PM",
+          "duration_minutes": 110,
+          "instructions": "Total marks - 60. Attempt ALL questions. Write your answers clearly in the spaces provided in this booklet. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give this booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "(a) State one food source for each of the following nutrients: Protein, Vitamin B group. (b) Explain the importance of each of the following nutrients in the diet of young children: Protein, Vitamin B group. (c) Explain two benefits of using organic produce in prepared fresh fruit bags. (d) Modified Atmosphere Packaging is used for the prepared fresh fruit bags. Identify one advantage and one disadvantage of this type of packaging. (e) Explain two ways in which using online shopping can help to reduce food waste.",
+                  "question_type": "short_answer",
+                  "tags": ["hft", "nutrition", "packaging", "food_waste"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "A 19-year-old male professional cyclist is a vegetarian. (a) Taking account of the dietary reference values (DRVs) for males aged 19-49 years old, evaluate the suitability of the cyclist's typical day's meals. (b) The cyclist has been suffering from anaemia. Identify two nutrients that may help reduce his risk of this dietary disease. (c) Explain how each of the following factors may impact the cyclist's choice of food: Nutritional knowledge, Budget.",
+                  "question_type": "short_answer",
+                  "tags": ["hft", "nutrition", "sports_nutrition", "vegetarian"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "A local cafe is developing takeaway picnic hampers. (a) Evaluate the suitability of the following picnic items in relation to current dietary advice: Smoked Salmon Pate, Chorizo Sausage Bites, Oatcakes, Reduced Fat Cream Cheese, Fresh Fruit Salad Pots. (b) The café provides freshly squeezed orange juice in the picnic hampers. Evaluate the suitability of the following bottle for the juice: available in 2 different sizes, made of glass, screw-top lid, deposit paid on return, peel-off paper label. (c) An Environmental Health Officer inspects the café and finds the following faults. Explain why each of these faults could cause food poisoning. Fault 1: Freezers are operating at -13°C. Fault 2: Open windows with no fly screens. (d) Apart from the Environmental Health Department, name two other organisations that protect the consumer.",
+                  "question_type": "essay",
+                  "tags": ["hft", "food_safety", "packaging", "consumer_protection"]
+                },
+                {
+                  "question_number": "4",
+                  "question_text": "(a) Explain the importance of each of the following stages in the development of a new plant-based ready meal: Prototype Production, First Production Run. (b) Identify two different types of sensory tests a food manufacturer could carry out on their new plant-based ready meal. Explain a different reason why they would carry out each of the sensory tests identified. (c) Describe the importance of the following pieces of information found on the label of the plant-based ready meal: Use-by Date, Cooking Instructions. (d) The ingredients in the plant-based ready meal include beans. Identify two nutrients found in beans.",
+                  "question_type": "short_answer",
+                  "tags": ["hft", "product_development", "sensory_testing", "food_labels"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "(a) A care home chef uses Ultra-Heat-Treated products (UHT). Describe the benefits to the care home of using UHT products. (b) The care home chef baked a quiche. Explain why each of the following faults occurred when he came to serve the quiche: The pastry was greasy, The filling was runny. (c) The care home has been advised to increase the amount of dietary fibre in the meals it provides to the elderly residents. Explain two ways increasing the consumption of dietary fibre would benefit the elderly residents. (d) Identify three foods the elderly residents of the care home should eat less of to help reduce the risk of each of the following dietary diseases: High Blood Pressure, Dental Caries, Coronary Heart Disease.",
+                  "question_type": "short_answer",
+                  "tags": ["hft", "care_home", "UHT", "dietary_fibre", "dietary_diseases"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "(a) Explain why food manufacturers use the following additives in food production: Preservatives, Colourings, Flavourings. (b) Explain one advantage and one disadvantage of using Fair Trade ingredients. (c) Name one food source of each of the following types of fat: Saturated fat, Unsaturated fat. (d) Explain why a diet high in fat can increase the risk of obesity. (e) Describe the benefits of following a vegetarian diet.",
+                  "question_type": "short_answer",
+                  "tags": ["hft", "food_additives", "fair_trade", "fats", "vegetarian"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Italian Listening",
+      "subject_code": "ITA-L",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "29 May 2025",
+          "time": "11:00 AM - 11:30 AM (approx)",
+          "duration_minutes": 30,
+          "instructions": "This paper must not be seen by any candidate. The material overleaf is provided for use in an emergency only (for example, the recording or equipment proving faulty) or where permission has been given in advance by SQA for the material to be read to candidates with additional support needs. The material must be read exactly as printed.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Item 1",
+                  "question_text": "Federica talks about her recent interview for a part-time job. [Italian text about a job interview]. Questions based on the listening passage.",
+                  "question_type": "translation",
+                  "tags": ["italian", "listening", "job_interview"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Item 2",
+                  "question_text": "Anna talks to Paolo about her recent work experience. [Italian dialogue about work experience]. Questions based on the listening passage.",
+                  "question_type": "translation",
+                  "tags": ["italian", "listening", "work_experience"],
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Mandarin (Traditional) Reading",
+      "subject_code": "MAN-TR",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "28 May 2025",
+          "time": "9:00 AM - 11:00 AM",
+          "duration_minutes": 120,
+          "instructions": "Total marks - 30. Attempt ALL questions. Write your answers clearly, in English, in the spaces provided in this booklet. You may use a Chinese dictionary. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. There is a separate question and answer booklet for Writing. You must complete your answer for Writing in the question and answer booklet for Writing. Before leaving the examination room you must give both booklets to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Text 1",
+                  "question_text": "You read an article in which three people talk about friendship. [Text in Traditional Chinese]. (a) What does Xiao Li say about her ideal friend? (b) Xiao Li talks about the kind of person she could not be friends with. (i) What does she say? (ii) Why? (c) What does Tingting say about how many friends people usually have? Complete the sentence. (d) What does Tingting say about her good friend? State any two things. (e) Why did Cameron go to China last year? (f) Cameron talks about his Chinese friend. (i) What did his Chinese friend help him to do? (ii) In what way did his friend do this?",
+                  "question_type": "translation",
+                  "tags": ["mandarin", "reading", "friendship"],
+                  "source_text": {
+                    "canonical": "小李: 我理想的朋友是一個和我一樣熱愛打篮球的人。我喜歡各種運動，比如打網球，游泳等等。因為我不喜歡那些每天只呆在家裡玩電腦，看電視的人，所以我一定不會和他們交朋友。我覺得這樣的人太無聊了！朋友之間有同樣的愛好很重要。婷婷: 有的人有很多朋友，有的人只有一，兩個很好的朋友。我為有一個好朋友就了！小學的時候，我和我的好朋友就識了。她是我的居，所以我們乎每天在一起玩。去年，我去中國參加了音樂夏令營，在那裡識了一個中國朋友。他幫了我提高我的中文水平，尤其是口語，因為他每天都用漢語和我聊天。我為和來自不同國家的人交朋友很有意思，因為你可以學習他們的文化。",
+                    "language": "Chinese Traditional",
+                    "script": "Traditional Chinese"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 2",
+                  "question_text": "You read an article about Singapore. [Text in Traditional Chinese]. (a) The writer went to Singapore. (i) When did she go? (ii) Who did she go with? (b) The writer goes on to describe Singapore. What does she say? Complete the sentence. (c) Why is the city clean? (d) What does the writer say about traffic in Singapore? Tick (✓) the correct statement. (e) The writer talks about the public transport system in Singapore. Are the following statements True or False? (f) What is on the roof of the hotel that the writer stayed in? (g) What does the writer say about the weather? State any one thing.",
+                  "question_type": "translation",
+                  "tags": ["mandarin", "reading", "singapore"],
+                  "source_text": {
+                    "canonical": "兩年前，我和朋友一起去了新加坡，我們玩得特别開心。我為這個地圖上的“小红點”是亞洲最理想的城市。首先，新加坡是一個現代化的國際城市。這裡空氣好，也很美麗。因為新加坡人一般不乱丢垃圾，所以城市裡很乾凈。第二，虽然城市裡的交通很忙，總是車水馬龍，但是這裡的公共交通非常好，坐公共汽車，出租車或者地鐵都很快，也很便宜。需要注意的是：地鐵里不可以吃東西，喝水。虽然新加坡不大，但是有很多又好玩又有趣的地方，比如博物馆，美術馆和動物園。我們酒店的屋頂有一個非常大的游泳池。新加坡的天氣好，乎每天都是晴天。",
+                    "language": "Chinese Traditional",
+                    "script": "Traditional Chinese"
+                  },
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Text 3",
+                  "question_text": "[Text in Traditional Chinese about student pressure]. (a) Students in China face a lot of pressure. Complete the following sentence. (b) The writer talks about students having the latest products. Tick (✓) True or False beside each statement. (c) What shows that students feel stressed about exams? State any two things. (d) What do some students do to be better at exams than others? State any two things. (e) According to the writer, what should students do to reduce their stress levels? State any two things.",
+                  "question_type": "translation",
+                  "tags": ["mandarin", "reading", "student_pressure"],
+                  "source_text": {
+                    "canonical": "中国學生有各種各樣的壓力。有些人看到朋友對日本漫畫有興趣，不管自己喜歡不喜歡，為了和朋友一樣，他們也會去買漫畫。有些學生總是要自己是班裡第一個有最新，最好的每一樣東西，比如手機，運動鞋，耳機，衣服等等。同時，學生也有考試壓力。有些學生然平時學習非常努力，成績也很好，可是考試的時候，他們就紧张，睡不好覺，也吃不好飯。還有些學生心其他的同學比自己考試成好，所以他們一天到晚把時間都花在學習上，來不運動，周末也不放。為了减少壓力，我為學生應該多锻身體，做户外活動，比如爬山，去公園散步，好好休息。",
+                    "language": "Chinese Traditional",
+                    "script": "Traditional Chinese"
+                  },
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Practical Metalworking",
+      "subject_code": "PMW",
+      "subject_category": "Vocational",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "20 May 2025",
+          "time": "9:00 AM - 10:00 AM",
+          "duration_minutes": 60,
+          "instructions": "Total marks - 60. Attempt ALL questions. You may use a calculator. Write your answers clearly in the spaces provided in this booklet. Additional space for answers is provided at the end of this booklet. If you use this space you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give this booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "A toilet roll holder, made of five parts, is shown below. (a) State the name of this tool used to cut the plinth. (b) Explain two reasons why the rough edges were removed before folding. (c) State one reason for using a hide mallet rather than a ball pein hammer. (d) Explain one reason why the fold was at the wrong angle when removed from the folding bars. (e) Explain two reasons why aluminium is a good choice of metal. (f) Describe a method to prevent aluminium from becoming dull. (g) (i) Describe how to accurately mark the centre of the leg prior to drilling the threaded hole. (ii) Identify the correct drill bit size for drilling a standard M6 internal thread. (iii) State the name of the final tap. (iv) Explain why it is important to occasionally remove cuttings from the hole when tapping. (h) (i) State the length of the M6 thread. (ii) Explain the purpose of showing the pictorial isometric view. (iii) State the name of the machining process used to remove the end cap from the excess material. (i) Explain the purpose of the symbol used in orthographic working drawings. (j) Explain two reasons why the surface finish was poor. (k) State the correct reading from the micrometer.",
+                  "question_type": "short_answer",
+                  "tags": ["metalworking", "tools", "aluminium", "tapping", "micrometer"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "An engineer's square made of three components joined by rivets is shown below. (a) Describe two ways an engineer's square is used. (b) State the name of a ferrous metal. (c) Complete the parts list using information from the orthographic drawing. (d) (i) State the purpose of part A on the pillar/pedestal drill. (ii) Explain why the engineer's square components must be clamped before drilling the holes. (iii) State two other personal health and safety precautions you should take while working on this machine. (e) State the purpose of the tool shown. (f) Explain one reason why smoke was coming from the drill bit. (g) Describe two methods of ensuring that the holes in the components line up accurately. (h) State one reason for using countersink rivets. (i) State the name of the tool used in the riveting process. (j) State two reasons why the blade is finished by surface grinding.",
+                  "question_type": "short_answer",
+                  "tags": ["metalworking", "engineers_square", "rivets", "drilling"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "A metal lamp made of three components is shown below. (a) Describe one disadvantage of mining metal. (b) (i) State the name of the tool used to cut the lamp material. (ii) Describe the purpose of feature A and part B. (iii) Identify the correct direction of the blade. (c) Describe two environmental benefits of recycling metal. (d) Describe two advantages of using a CNC milling machine instead of a manual milling machine. (e) (i) Describe how the foot is manufactured from a blank on the centre lathe. (ii) State the name of the part of the centre lathe that is used to hold the cutting tool. (iii) State one purpose of the headstock. (f) State two factors that will affect the selection of cutting feeds and speeds when using the centre lathe. (g) State the name of two machines that this tool can be used on. (h) (i) Describe how to prevent oxidation from occurring when brazing. (ii) State the name of one other type of thermal join.",
+                  "question_type": "short_answer",
+                  "tags": ["metalworking", "lathe", "CNC", "brazing", "recycling"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Psychology",
+      "subject_code": "PSY",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "25 April 2025",
+          "time": "1:30 PM - 3:30 PM",
+          "duration_minutes": 120,
+          "instructions": "Total marks - 70. SECTION 1 - INDIVIDUAL BEHAVIOUR - 35 marks Attempt Question 1 and EITHER Question 2 OR Question 3. SECTION 2 - SOCIAL BEHAVIOUR - 35 marks Attempt Question 4 and EITHER Question 5 OR Question 6. Write your answers clearly in the answer booklet provided. In the answer booklet you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give your answer booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": "1",
+              "section_title": "INDIVIDUAL BEHAVIOUR",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Individual behaviour — sleep and dreams. (a) Describe the method/procedure of the Dement and Kleitman (1957) study of sleep. (b) Using your knowledge of the Restoration Theory of Sleep (Oswald, 1966), explain the possible effects of sleep deprivation. (c) Explain one weakness of the Restoration Theory of Sleep. (d) Explain the role of the unconscious in the psychoanalytic (Freudian) theory of dreams.",
+                  "question_type": "essay",
+                  "tags": ["psychology", "sleep", "dreams", "dement_kleitman"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Personality (optional). (a) Describe what is meant by personality. (b) Describe the Eysenck Personality Questionnaire — revised (EPQ-r). (c) Explain biological causes of Anti-Social Personality Disorder (APD). You must refer to research evidence in your answer. (d) (i) Describe the aim(s) of a research study into the situational causes of APD. You must include the name of the researcher(s)/name of study. (ii) Explain one weakness of this study. (e) Calculate the mean number of people with a high kindness score across the three groups.",
+                  "question_type": "essay",
+                  "tags": ["psychology", "personality", "APD", "eysenck"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Phobias (optional). (a) Describe what is meant by phobias. (b) Explain systematic desensitisation as a therapy for phobias. (c) (i) Describe the aim(s) of a research study into the two-process model of phobias. You must include the name of the researcher(s)/name of study. (ii) Explain one weakness of this study. (d) Explain the role of genetic inheritance in the creation of phobias. You must refer to research evidence in your answer. (e) Calculate the mean number of people successfully treated across the three groups.",
+                  "question_type": "essay",
+                  "tags": ["psychology", "phobias", "systematic_desensitisation"]
+                }
+              ]
+            },
+            {
+              "section_identifier": "2",
+              "section_title": "SOCIAL BEHAVIOUR",
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "4",
+                  "question_text": "Social behaviour — conformity. (a) Explain what is meant by compliance. You must refer to research in your answer. (b) Read the scenario and explain why Janice decided to start wheelchair basketball. (c) Describe how the results of Mori and Arai's (2010) study differed from the results of Asch's research.",
+                  "question_type": "essay",
+                  "tags": ["psychology", "conformity", "compliance", "mori_arai"]
+                },
+                {
+                  "question_number": "5",
+                  "question_text": "Altruism (optional). (a) Describe diffusion of responsibility. (b) Explain cultural differences in altruism. (c) Describe the kin-selection theory of altruism. (d) Explain one weakness of a study relating to the kin-selection theory of altruism. (e) Explain the empathy-altruism theory of altruism. You must refer to research evidence in your answer.",
+                  "question_type": "essay",
+                  "tags": ["psychology", "altruism", "kin_selection", "empathy"]
+                },
+                {
+                  "question_number": "6",
+                  "question_text": "Non-Verbal Communication (NVC) (optional). (a) Describe status differences in NVC. (b) Describe gender differences in NVC. (c) Explain cultural differences in NVC. You must refer to research evidence in your answer. (d) (i) Describe the method/procedure of a research study relating to nature (innate) in NVC. (ii) Explain how the results of the study support the contribution of nature (innate) to NVC.",
+                  "question_type": "essay",
+                  "tags": ["psychology", "nonverbal_communication", "cultural_differences"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Sociology",
+      "subject_code": "SOC",
+      "subject_category": "Humanities",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "12 May 2025",
+          "time": "1:30 PM – 3:30 PM",
+          "duration_minutes": 120,
+          "instructions": "Total marks — 70. Attempt ALL questions. Write your answers clearly in the answer booklet provided. In the answer booklet you must clearly identify the question number you are attempting. Use blue or black ink. Before leaving the examination room you must give your answer booklet to the Invigilator; if you do not, you may lose all the marks for this paper.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "1",
+                  "question_text": "Human Society. (a) Describe two features of the common-sense approach to understanding human society. (b) Describe two features of questionnaires. (c) Describe two advantages of unstructured interviews. (d) Explain one advantage and one disadvantage of participant observation. (e) Describe three features of the structural perspective. (f) Use the action perspective to explain relationships among individuals, groups and institutions in society.",
+                  "question_type": "essay",
+                  "tags": ["sociology", "human_society", "research_methods"]
+                },
+                {
+                  "question_number": "2",
+                  "question_text": "Culture and Identity. (a) Explain how rules, norms and values are passed on during socialisation. (b) Describe three features of a subculture you have studied. (c) Explain what sociologists mean by the term diversity.",
+                  "question_type": "essay",
+                  "tags": ["sociology", "culture", "identity", "socialisation"]
+                },
+                {
+                  "question_number": "3",
+                  "question_text": "Social Issues. (a) Explain the role of research evidence in sociology. (b) Using a structural theory, explain the role that gender plays in differential achievement in education. (c) Choose a social issue you have studied, other than differential achievement in education. (i) Explain the social issue. (ii) Describe two findings from research evidence related to the social issue.",
+                  "question_type": "essay",
+                  "tags": ["sociology", "social_issues", "gender", "education"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_name": "Urdu Listening",
+      "subject_code": "URD-L",
+      "subject_category": "Modern Language",
+      "levels": [
+        {
+          "level": "National 5",
+          "level_rank": 1,
+          "date": "28 April 2025",
+          "time": "11:00 AM – 11:30 AM (approx)",
+          "duration_minutes": 30,
+          "instructions": "This paper must not be seen by any candidate. The material overleaf is provided for use in an emergency only (for example, the recording or equipment proving faulty) or where permission has been given in advance by SQA for the material to be read to candidates with additional support needs. The material must be read exactly as printed.",
+          "passage_for_dictation": null,
+          "sections": [
+            {
+              "section_identifier": null,
+              "min_questions_to_attempt": 0,
+              "questions": [
+                {
+                  "question_number": "Item 1",
+                  "question_text": "Hina talks about her home city, Inverness. [Urdu listening text]. Questions based on the listening passage.",
+                  "question_type": "translation",
+                  "tags": ["urdu", "listening", "inverness"],
+                  "target_language": "English"
+                },
+                {
+                  "question_number": "Item 2",
+                  "question_text": "Azeem talks to Fatima about visiting his grandparents, and his relationship with them. [Urdu listening dialogue]. Questions based on the listening passage.",
+                  "question_type": "translation",
+                  "tags": ["urdu", "listening", "family"],
+                  "target_language": "English"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": null,
+  "report": null
+}
